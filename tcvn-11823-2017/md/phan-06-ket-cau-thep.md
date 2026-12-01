@@ -5,7 +5,7 @@
 > công thức bị vỡ khi trích text (dấu căn, chỉ số, phân số).
 > Trước khi trích dẫn số liệu: mở đúng trang trong PDF gốc để đọc lại.
 >
-> PDF gốc: `tcvn-11823-2017-phan-06-ket-cau-thep.pdf` (243 trang) — https://chieund.github.io/tieu-chuan-cau-duong-viet-nam/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-06-ket-cau-thep.pdf
+> PDF gốc: `phan-06-ket-cau-thep.pdf` (243 trang) — https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-06-ket-cau-thep.pdf
 > Quy đổi: trang in = trang PDF + 1. Dấu `〔Trang in N · PDF M〕` đánh dấu đầu mỗi trang.
 
 ---
@@ -1464,7 +1464,7 @@ trong đó:
 
 - (∆F)n = sức chịu mỏi danh định quy định trong Điều 6.1.2.5 (MPa)
 
-##### 6.1.2.3 Phân lo�i các chi tiết
+##### 6.1.2.3 Phân loại các chi tiết
 
 Các bộ phận và các chi tiết phải được thiết kế để thỏa mãn các yêu cầu của các loại chi tiết tương ứng tóm tắt trong Bảng.3. Các lỗ bu lông được mô tả trong Bảng 3 phải được chế tạo phù hợp với quy định tại Điều 11.4.8.5 của Tiêu chuẩn kỹ thuật thi công cầu đường bộ AASHTO LRFD.  Trừ những quy định riêng, lỗ bu lông ở khung giằng ngang, dầm ngang và các cấu kiện giằng biên và những bản liên kết của nó phải được giả định đục lỗ kích thước đầy đủ khi thiết kế.
 
@@ -1812,7 +1812,7 @@ Hằng số Ngưỡng<br>           Mô tả Loại A  mỏi  Điểm  Thí dụ
 |E|3530|
 |E'|6485|
 
-##### 6.1.2.4 Cấu t�o chi tiết để giảm chịu lực cưỡng bức
+##### 6.1.2.4 Cấu tạo chi tiết để giảm chịu lực cưỡng bức
 
 Tận dụng tới mức cao nhất có thể của khả năng thi công để  thiết kế cấu tạo chi tiết kết cấu hàn sao cho tránh tạo ra mối nối bị cưỡng bức cao và kích thước hình học bị thay đổi đột ngột giống như khe nứt dẫn đến phá hoại nứt gẫy do ứng suất kiềm chế. Mối hàn song song với ứng suất chính nhưng bị gián đoạn bởi các cấu kiện nối trực giao nhau phải được cấu tạo chi tiết  để có một khe hở tối thiểu 25 mm giữa các chân mối hàn.
 
@@ -3873,7 +3873,7 @@ Các mối nối bu lông chịu lực trong cấu kiện chịu uốn hoặc n�
 
 #### 10.3.2 Sức kháng uốn
 
-##### 10.3.2.1 Bản cánh chịu nén được giằng gián đo�n
+##### 10.3.2.1 Bản cánh chịu nén được giằng gián đoạn
 
 Trong từng giai đoạn thi công, phải kiểm soát kết cấu theo các quy định sau. Với mặt cắt có bản bụng mảnh, không cần kiểm tra theo Phương trình 99 khi fι bằng không. Với mặt cắt có bản bụng đặc chắc hay không, phải kiểm tra theo Phương trình101.
 
@@ -3898,7 +3898,7 @@ Myc   =     mô men chảy tương ứng với bản cánh chịu nén xác dị
 
 - Sxc    =     mô đun mặt cắt đàn hồi theo trục chính của mặt cắt cho cánh chịu nén lấy bằng Myc/Fyc (mm<sup>3</sup> )
 
-##### 10.3.2.2 Bản cánh chịu kéo được giằng gián đo�n
+##### 10.3.2.2 Bản cánh chịu kéo được giằng gián đoạn
 
 Trong các giai đoạn thi công, ứng suất bản cánh phải thỏa mãn điều kiện sau:
 
@@ -4043,7 +4043,7 @@ Có thể sử dụng các phương pháp sau để tính ứng suất trong k�
 
 **TCVN 11823 - 6:2017**
 
-##### 10.4.2.2 Biến d�ng do uốn
+##### 10.4.2.2 Biến dạng do uốn
 
 Để ngăn ngừa các biến dạng không hồi phục do hoạt tải gây ra, các bản cánh phải thỏa mãn yêu cầu sau.
 
@@ -4344,7 +4344,7 @@ Dt = tổng chiều cao mặt cắt liên hợp (mm)
 
 #### 10.8.1 Tổng quát
 
-##### 10.8.1.1 Bản cánh chịu nén có giằng gián đo�n
+##### 10.8.1.1 Bản cánh chịu nén có giằng gián đoạn
 
 Ở trạng thái giới hạn cường độ, ứng suất bản cánh phải đạt được điều kiện sau:
 
@@ -4359,7 +4359,7 @@ Trong đó:
 
 - Fnc = sức kháng uốn danh định của bản cánh chịu kéo xác định theo Điều 10.8.2 (MPa)
 
-##### 10.8.1.2  Bản cánh chịu kéo có giằng gián đo�n
+##### 10.8.1.2  Bản cánh chịu kéo có giằng gián đoạn
 
 Ở trạng thái giới hạn cường độ, ứng suất bản cánh phải được thỏa mãn điều kiện sau:
 
@@ -6991,7 +6991,7 @@ Cự ly đầu ngoài cùng của hàng lỗ bu lông với mọi loại lỗ đ
 
 Khoảng cách ở đầu mút lớn nhất phải lấy bằng khoảng cách đến mép tối đa quy định trong Điều 13.2.6.6.
 
-##### 13.2.6.6 Các khoảng cách đến mép c�nh
+##### 13.2.6.6 Các khoảng cách đến mép cánh
 
 Khoảng cách đến mép tối thiểu theo quy định trong Bảng 14
 
@@ -7186,7 +7186,7 @@ Khi tính biên độ ứng suất bulông, phải sử dụng giá trị đư�
 
 Các bulông thép cácbon thấp ASTM 307 không được sử dụng trong các liên kết chịu mỏi.
 
-##### 13.2.10.4  Lực kéo do hiệu ứng c�y nắp mặt bích
+##### 13.2.10.4  Lực kéo do hiệu ứng cạy nắp mặt bích
 
 Các bu lông thường xuyên chịu tải trọng kéo như mối mối mặt bích hay các kết cấu tương đương. Các ví dụ điển hình cho loại mối nối này là mối liên kết ở đầu thanh treo, liên kết đầu thanh giằng chéo vào bản bụng dầm chủ và mối nối của dầm vào cột (tương tự đầu dầm dọc vào bụng dầm ngang hệ mặt cầu). Tùy thuộc vào chiều của mô men uốn mà phía trên hoặc phía dưới bản nối đầu mặt bích chịu kéo. Khi có lực kéo, do biến dạng bản nối mặt bích mà phát sinh thêm lực kéo trong bu lông. Hiệu ứng này gọi là hiệu ứng cạy nắp mặt bích.
 
@@ -7894,13 +7894,13 @@ Trong các cấu kiện chịu nén có mặt cắt không đối xứng, như c
 
 Phải tính kiểm tra để xem xét sự cần thiết bố trí các khung ngang thẳng đứng làm hệ liên kết giằng chống lắc ngang trong các giàn. Bất kỳ sự phân tích kết cấu đầy đủ nào khi có hoặc không có hệ giằng chống lắc ngang trung gian đều có thể được chấp nhận, với điều kiện là sự cân bằng, sự tương thích và sự ổn định đều thỏa mãn tất cả các trạng thái giới hạn.
 
-##### 14.2.7.2 Các nhịp giàn ch�y dưới
+##### 14.2.7.2 Các nhịp giàn chạy dưới
 
 Các nhịp giàn chạy dưới phải có hệ giằng ngang khung cổng cầu, hoặc cường độ và độ cứng của hệ giàn phải được chứng minh là đủ sức chịu  khi không có giằng cổng cầu. Nếu hệ giằng khung cổng cầu được sử dụng, thì hệ đó nên là kiểu hai mặt phẳng hoặc kiểu hộp, liên kết cứng vào trụ cổng cầu và các bản cánh của mạ trên, bố tri cấu tạo cho chiều cao tối đa đến mức mà tĩnh không cho phép. Nếu sử dụng khung cổng mặt phẳng đơn, thì cần đặt khung này trong mặt phẳng ngang trung tâm của các thanh cổng cầu, với các vách ngang giữa các bản bụng của các thanh cổng cầu để tạo sự phân bố các ứng suất cổng cầu.
 
 Cổng cầu, có hoặc không có hệ giằng liên kết , phải được thiết kế để tiếp nhận toàn bộ phản lực của hệ nằm ngang của mạ trên và các thanh cổng cầu phải được thiết kế để truyền phản lực này tới  các gối  của giàn.
 
-##### 14.2.7.3 Các nhịp giàn ch�y trên
+##### 14.2.7.3 Các nhịp giàn chạy trên
 
 Các nhịp giàn chạy trên phải có hệ giằng chống lắc ngang trong mặt phẳng của các thanh đứng đầu dàn, hoặc cường độ và độ cứng của hệ giàn phải được chứng minh là đủ. Ở nơi mà hệ giằng chống lắc ngang được sử dụng, thì hệ này phải kéo dài đủ chiều cao của các giàn ở bên dưới hệ dầm mặt cầu, và hệ liên kết tăng cường chống lắc ngang ở đầu nhịp dàn
 

@@ -5,7 +5,7 @@
 > công thức bị vỡ khi trích text (dấu căn, chỉ số, phân số).
 > Trước khi trích dẫn số liệu: mở đúng trang trong PDF gốc để đọc lại.
 >
-> PDF gốc: `tcvn-11823-2017-phan-13-lan-can.pdf` (28 trang) — https://chieund.github.io/tieu-chuan-cau-duong-viet-nam/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-13-lan-can.pdf
+> PDF gốc: `phan-13-lan-can.pdf` (28 trang) — https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-13-lan-can.pdf
 > Quy đổi: trang in = trang PDF + 1. Dấu `〔Trang in N · PDF M〕` đánh dấu đầu mỗi trang.
 
 ---
@@ -429,7 +429,7 @@ Trừ khi bản có độ dày nhỏ hơn được chứng minh trong thí nghi�
 
 #### 7.3.2 Kích thước hình học và các liên kết neo
 
-##### 7.3.2.1 Chi�u cao t��ng phòng hộ hoặc lan can đ��ng ô tô
+##### 7.3.2.1 Chiều cao tường phòng hộ hoặc lan can đường ô tô
 
 Chiều cao lan can phải nhỏ nhất 685mm đối với cấp thử nghiệm TL-3, 810mm đối với cấp thử nghiệm TL-4, 1070mm đối với cấp thử nghiệm TL-5
 
@@ -640,7 +640,7 @@ Sức kháng danh định giới hạn của lan can, R, với điều kiện va
 <!-- Start of picture text -->
 N<br> <br>2 M +2 P L i<br>p p   ∑  <br>R =  i =1         (12)<br>2 NL − Li<br><!-- End of picture text -->
 
-##### 7.3.4.3 Lan can dạng tổ hợp t��ng phòng hộ bê tông với thanh lan can kim loại
+##### 7.3.4.3 Lan can dạng tổ hợp tường phòng hộ bê tông với thanh lan can kim loại
 
 Sức kháng của từng bộ phận của tổ hợp lan can cầu phải được xác định theo quy định trong các Điều 7.3.4.1 và 7.3.4.2. Cường độ chịu uốn của thanh lan can phải được xác định trên một nhịp RR và trên hai nhịp R 'R . Sức kháng của cột trên đỉnh tường, Pp, phải được xác định cả sức kháng của các bu lông neo hoặc cột.
 
@@ -704,7 +704,7 @@ Rw =  sức kháng cực hạn hướng ngang của tường theo quy định tr
 
 **7.3.5 Thiết kế phần hẫng mặt cầu**
 
-##### 7.3.5.1 Các tr��ng hợp thiết kế
+##### 7.3.5.1 Các trường hợp thiết kế
 
 Phần hẫng của bản mặt cầu phải được thiết kế với các trường hợp được xem xét một cách riêng rẽ như sau:
 
@@ -735,7 +735,7 @@ Q = ΣηiγiQi                  (18)<br><!-- End of picture text -->
 
 Qi = ứng lực do các tải trọng quy định ở đây
 
-##### 7.3.5.2  Mặt cầu đỡ các lan can loại t��ng phòng hộ bê tông
+##### 7.3.5.2  Mặt cầu đỡ các lan can loại tường phòng hộ bê tông
 
 Đối với trường hợp thiết kế 1, phần hẫng bản mặt cầu có thể được thiết kế để tạo ra sức kháng uốn Ms tính theo N-mm/mm, tác động trùng với lực kéo T tính theo N/mm, theo quy định ở đây, lớn hơn Ms ở chân tường phòng hộ. Lực kéo dọc trục T, có thể lấy theo:
 

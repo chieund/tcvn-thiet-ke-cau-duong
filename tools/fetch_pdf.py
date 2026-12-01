@@ -21,6 +21,11 @@ REPO = pathlib.Path(__file__).resolve().parent.parent
 CATALOG = json.loads((REPO / "catalog.json").read_text(encoding="utf-8"))
 
 
+def std_dir(std_id: str) -> pathlib.Path:
+    """Thư mục của một tiêu chuẩn, theo trường folder trong catalog.json."""
+    return REPO / next(s["folder"] for s in CATALOG["standards"] if s["id"] == std_id)
+
+
 def sha256(path: pathlib.Path) -> str:
     h = hashlib.sha256()
     with path.open("rb") as f:
@@ -30,8 +35,8 @@ def sha256(path: pathlib.Path) -> str:
 
 
 def fetch_standard(std_id: str, check_only: bool) -> tuple[int, int]:
-    man = json.loads((REPO / std_id / "standards.json").read_text(encoding="utf-8"))
-    out = REPO / std_id / "pdf"
+    man = json.loads((std_dir(std_id) / "standards.json").read_text(encoding="utf-8"))
+    out = std_dir(std_id) / "pdf"
     out.mkdir(exist_ok=True)
     ok = 0
     for p in man["parts"]:

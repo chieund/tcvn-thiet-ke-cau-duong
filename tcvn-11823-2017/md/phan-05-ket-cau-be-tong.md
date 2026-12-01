@@ -5,7 +5,7 @@
 > công thức bị vỡ khi trích text (dấu căn, chỉ số, phân số).
 > Trước khi trích dẫn số liệu: mở đúng trang trong PDF gốc để đọc lại.
 >
-> PDF gốc: `tcvn-11823-2017-phan-05-ket-cau-be-tong.pdf` (192 trang) — https://chieund.github.io/tieu-chuan-cau-duong-viet-nam/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-05-ket-cau-be-tong.pdf
+> PDF gốc: `phan-05-ket-cau-be-tong.pdf` (192 trang) — https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-05-ket-cau-be-tong.pdf
 > Quy đổi: trang in = trang PDF + 1. Dấu `〔Trang in N · PDF M〕` đánh dấu đầu mỗi trang.
 
 ---
@@ -3168,7 +3168,7 @@ trong đó:
 
 **Bảng 5 - Giá trị** θ **và** β **với mặt cắt có ít hơn lượng cốt thép ngang yêu cầu tối thiểu**
 
-##### 8.3.4.3 _Phương pháp đơn giản hóa cho mặt c�t d� ứng l�c và không d� ứng l�c.
+##### 8.3.4.3 _Phương pháp đơn giản hóa cho mặt cắt dự ứng lực và không dự ứng lực.
 
 Với dầm bê tông không chịu lực kéo dọc trục lớn, có bố trí thép dự ứng lực,thép không dự ứng lực, và có lượng cốt thép ngang bằng lượng cốt thép ngang tối thiểu quy định trong Điều 8.2.5, Vn  trong Điều 8.3.3 có thể được xác định với Vp  lấy bằng 0 và Vc  lấy bằng giá trị nhỏ hơn của Vci và Vcw , trong đó:
 

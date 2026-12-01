@@ -1,0 +1,141 @@
+---
+title: "TCVN 11823-14:2017 Khe co giãn và gối cầu — Thiết kế cầu đường bộ (PDF)"
+description: "TCVN 11823-14:2017 Khe co giãn và gối cầu, bộ TCVN 11823:2017 Thiết kế cầu đường bộ. PDF 64 trang, mục lục các Điều kèm số trang: Tổng quát, Các yêu cầu thiết kế, Các yêu cầu chung, Lắp đặt, Đặc điểm thiết kế cho từng loại khe co giãn, Các đặc tính."
+---
+
+# TCVN 11823-14:2017 Khe co giãn và gối cầu
+
+Thuộc bộ **TCVN 11823:2017 Thiết kế cầu đường bộ**. Bản PDF 64 trang. Trang in = trang PDF + 1.
+
+- [Mở PDF](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf)
+- [Bản text để tra tìm (md)](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/md/phan-14-khe-co-gian-va-goi-cau.md)
+- [Các Phần khác của TCVN 11823:2017](./)
+
+## Mục lục các Điều
+
+Bấm vào tên Điều để mở PDF đúng trang.
+
+{% raw %}
+- [4.1 TỔNG QUÁT](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=11) — tr. 12
+- [4.2 CÁC YÊU CẦU THIẾT KẾ](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=14) — tr. 15
+  - [4.2.1 Gối tấm chất dẻo và gối chất dẻo cốt thép](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=14) — tr. 15
+  - [4.2.2 Gối xoay đa hướng chịu tải lớn (HLMR)](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=14) — tr. 15
+    - [4.2.2.1 Gối chậu và Gối có mặt trượt cong](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=14) — tr. 15
+    - [4.2.2.2 Gối đĩa](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=14) — tr. 15
+- [5.1 CÁC YÊU CẦU CHUNG](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=15) — tr. 16
+  - [5.1.1 Tổng quát](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=15) — tr. 16
+  - [5.1.2 Thiết kế kết cấu](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=15) — tr. 16
+  - [5.1.3 Kích thước hình học](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=16) — tr. 17
+  - [5.1.4 Vật liệu](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=16) — tr. 17
+  - [5.1.5 Bảo dưỡng](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=16) — tr. 17
+  - [5.2.1 Số lượng khe co giãn](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=16) — tr. 17
+  - [5.2.2 Vị trí của các khe co giãn](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=17) — tr. 18
+  - [5.3.1 Các chuyển vị trong khi thi công](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=17) — tr. 18
+  - [5.3.2 Các chuyển vị thiết kế](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=17) — tr. 18
+  - [5.3.3 Độ bền chịu xung lực](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=18) — tr. 19
+  - [5.3.4 Các tấm thép trượt và tấm thép răng lược](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=18) — tr. 19
+  - [5.3.5 Thép bọc  mép bê tông](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=19) — tr. 20
+  - [5.3.6 Các neo thép bọc](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=19) — tr. 20
+  - [5.3.7 Các bulông neo](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=19) — tr. 20
+- [5.5 LẮP ĐẶT](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=20) — tr. 21
+  - [5.5.1 Hiệu chỉnh chiều rộng khe co giãn](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=20) — tr. 21
+  - [5.5.2 Các thanh định cữ, chống đỡ tạm](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=20) — tr. 21
+  - [5.5.3 Các mối nối hiện trường](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=20) — tr. 21
+- [5.6 ĐẶC ĐIỂM THIẾT KẾ CHO TỪNG LOẠI KHE CO GIÃN](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=21) — tr. 22
+  - [5.6.1 Khe co giãn hở](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=21) — tr. 22
+  - [5.6.2 Khe co giãn kín nước](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=21) — tr. 22
+  - [5.6.3 Khe co giãn phòng nước](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=21) — tr. 22
+  - [5.6.4 Các mối bịt kín nước khe co giãn](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=22) — tr. 23
+  - [5.6.5 Khe co giãn kín nước bằng rót đổ vật liệu bịt trám](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=22) — tr. 23
+  - [5.6.6 Mối bịt kín nước bằng ống chất dẻo hoặc thanh hộp chất dẻo có nhiều ngăn rỗng chịu nén](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=22) — tr. 23
+  - [5.6.7 Các mối bịt kín bằng tấm và dải chất dẻo](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=23) — tr. 24
+  - [5.6.8 Các mối bịt kín kiểu tấm ván chất dẻo](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=23) — tr. 24
+  - [5.6.9 Khe co giãn kiểu hệ Mô Đun (MBJS)](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=23) — tr. 24
+    - [5.6.9.1 Tổng quát](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=23) — tr. 24
+    - [5.6.9.2 Các yêu cấu vị công năng](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=24) — tr. 25
+    - [5.6.9.3 Các yêu cấu kiểm tra và tính toán](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=24) — tr. 25
+    - [5.6.9.4 Tải trọng và hệ số tải trọng](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=24) — tr. 25
+    - [5.6.9.5 Phân bố tải trọng bánh xe](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=25) — tr. 26
+    - [5.6.9.6 Thiết kế trạng thái giới hạn cường độ](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=25) — tr. 26
+    - [5.6.9.7 Thiết kế trạng thái giới hạn mỏi](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=26) — tr. 27
+- [6.1 TỔNG QUÁT](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=30) — tr. 31
+- [6.2 CÁC ĐẶC TÍNH](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=30) — tr. 31
+- [6.3 CÁC TÁC ĐỘNG LỰC DO SỰ KIỀM CHẾ CHUYỂN VỊ Ở GỐI](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=32) — tr. 33
+  - [6.3.1 Lực và chuyển vị nằm ngang](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=32) — tr. 33
+  - [6.3.2 Mô men](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=33) — tr. 34
+- [6.4 CHẾ TẠO, LẮP ĐẶT, THỬ  NGHIỆM VÀ VẬN CHUYỂN](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=33) — tr. 34
+- [6.5 CÁC QUY ĐỊNH VỀ ĐỘNG ĐẤT ĐỐI VỚI GỐI](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=34) — tr. 35
+  - [6.5.1 Tổng quát](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=34) — tr. 35
+  - [6.5.2 Tiêu chí thiết kế](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=34) — tr. 35
+- [7.1 CÁC GỐI TRỤC QUAY VÀ GỐI CON LĂN BẰNG KIM LOẠI](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=35) — tr. 36
+  - [7.1.1 Tổng quát](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=35) — tr. 36
+  - [7.1.2 Vật liệu](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=35) — tr. 36
+  - [7.1.3 Các yêu cầu về hình học](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=35) — tr. 36
+  - [7.1.4 Các ứng suất tiếp xúc](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=35) — tr. 36
+- [7.2 CÁC MẶT TRƯỢT PTFE](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=36) — tr. 37
+  - [7.2.1 Mặt PTFE](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=36) — tr. 37
+  - [7.2.2 Mặt đối tiếp](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=37) — tr. 38
+  - [7.2.3 Chiều dày nhỏ nhất](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=37) — tr. 38
+    - [7.2.3.1 PTFE](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=37) — tr. 38
+    - [7.2.3.2 Các mặt đối tiếp bằng thép không gỉ](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=37) — tr. 38
+  - [7.2.4 Áp lực tiếp xúc](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=37) — tr. 38
+  - [7.2.5 Hệ số ma sát](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=38) — tr. 39
+  - [7.2.6 Gắn kết các cấu kiện](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=39) — tr. 40
+    - [7.2.6.1 PTFE](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=39) — tr. 40
+    - [7.2.6.2 Mặt đối tiếp](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=39) — tr. 40
+- [7.3 GỐI CÓ CÁC MẶT TRƯỢT CONG](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=40) — tr. 41
+  - [7.3.1 Tổng quát](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=40) — tr. 41
+  - [7.3.2 Sức kháng ép mặt](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=40) — tr. 41
+  - [7.3.3 Sức kháng tải trọng ngang](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=40) — tr. 41
+  - [7.4.1 Tổng quát](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=41) — tr. 42
+  - [7.4.2 Vật liệu](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=41) — tr. 42
+  - [7.4.3 Các yêu cầu về hình học](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=42) — tr. 43
+  - [7.4.4 Đĩa đệm chất dẻo](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=42) — tr. 43
+  - [7.4.5 Các vòng đai bịt](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=42) — tr. 43
+    - [7.4.5.1 Tổng quát](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=42) — tr. 43
+    - [7.4.5.2 Các vòng đai có các mặt cắt ngang hình chữ nhật](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=43) — tr. 44
+    - [7.4.5.3 Các vòng có các mặt cắt ngang hình tròn](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=43) — tr. 44
+  - [7.4.6 Chậu gối](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=43) — tr. 44
+  - [7.4.7 Pittông](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=44) — tr. 45
+  - [7.5.1 Tổng quát](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=45) — tr. 46
+  - [7.5.2 Các tính chất vật liệu](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=46) — tr. 47
+  - [7.5.3 Các yêu cầu thiết kế](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=46) — tr. 47
+    - [7.5.3.1 Kiểm soát chất lượng theo yêu cấu thiết kế](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=46) — tr. 47
+    - [7.5.3.2 Biến dạng cắt](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=46) — tr. 47
+    - [7.5.3.4 Tính ổn định của gối bằng chất dẻo](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=49) — tr. 50
+    - [7.5.3.5 Cốt thép](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=51) — tr. 52
+    - [7.5.3.6 Độ lún do nén](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=51) — tr. 52
+    - [7.5.3.7 Các quy định vị cấu tạo chống động đất và sự cố đặc biệt khác](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=52) — tr. 53
+  - [7.5.4 Neo cho gối không dán với tấm thép bên ngoài](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=52) — tr. 53
+  - [7.6.1 Tổng quát](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=53) — tr. 54
+  - [7.6.2 Các tính chất vật liệu](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=54) — tr. 55
+  - [7.6.3 Các yêu cầu thiết kế](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=55) — tr. 56
+    - [7.6.3.1 Yêu cấu chung](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=55) — tr. 56
+    - [7.6.3.2 ng suất nén](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=55) — tr. 56
+    - [7.6.3.3 Độ lún do nén](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=56) — tr. 57
+    - [7.6.3.4 Cắt](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=56) — tr. 57
+    - [7.6.3.5 Chuyển vị xoay](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=57) — tr. 58
+    - [7.6.3.6 Độ ổn định](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=58) — tr. 59
+    - [7.6.3.7 Cốt tăng cường](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=58) — tr. 59
+    - [7.6.3.8 Động đất và sự cố đặc biệt khác](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=58) — tr. 59
+  - [7.7.1 Vật liệu](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=58) — tr. 59
+  - [7.7.2 Hệ số ma sát](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=59) — tr. 60
+  - [7.7.3 Giới hạn về tải trọng](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=59) — tr. 60
+  - [7.7.4 Các khe hở và mặt đối tiếp](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=59) — tr. 60
+  - [7.8.1 Tổng quát](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=59) — tr. 60
+  - [7.8.2 Vật liệu](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=60) — tr. 61
+  - [7.8.3 Đĩa chất dẻo](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=60) — tr. 61
+  - [7.8.4 Cơ cấu chịu cắt](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=60) — tr. 61
+  - [7.8.5 Các tấm thép](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=61) — tr. 62
+  - [7.9.1 Tổng quát](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=61) — tr. 62
+  - [7.9.2 Các tải trọng thiết kế](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=61) — tr. 62
+  - [7.9.3 Vật liệu](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=61) — tr. 62
+  - [7.9.4 Các yêu cầu về hình học](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=61) — tr. 62
+  - [7.9.5 Căn cứ thiết kế](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=62) — tr. 63
+    - [7.9.5.1 Vị trí tải trọng](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=62) — tr. 63
+    - [7.9.5.2 ng suất tiếp xúc](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=62) — tr. 63
+  - [7.9.6 Sự gắn kết của vật liệu ma sát thấp](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=62) — tr. 63
+- [8.1 CÁC TẤM ĐỆM PHÂN BỐ TẢI TRỌNG](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=63) — tr. 64
+  - [8.3.1 Tổng quát](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=63) — tr. 64
+  - [8.3.2 Thiết kế chịu động đất và các sự cố đặc biệt khác, yêu cầu về cấu tạo chi tiết](https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-14-khe-co-gian-va-goi-cau.pdf#page=64) — tr. 65
+{% endraw %}

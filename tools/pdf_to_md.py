@@ -29,6 +29,11 @@ except ImportError:
 REPO = pathlib.Path(__file__).resolve().parent.parent
 CATALOG = json.loads((REPO / "catalog.json").read_text(encoding="utf-8"))
 
+
+def std_dir(std_id: str) -> pathlib.Path:
+    """Thư mục của một tiêu chuẩn, theo trường folder trong catalog.json."""
+    return REPO / next(s["folder"] for s in CATALOG["standards"] if s["id"] == std_id)
+
 HEADER = """\
 # {code} Phần {part}: {title} — bản text để tra tìm
 
@@ -119,17 +124,19 @@ def printed_page_ok(text: str, printed: int) -> bool:
 
 
 def convert(std_id: str) -> int:
-    man = json.loads((REPO / std_id / "standards.json").read_text(encoding="utf-8"))
+    man = json.loads((std_dir(std_id) / "standards.json").read_text(encoding="utf-8"))
     offset = man.get("page_offset", 1)
-    src, out = REPO / std_id / "pdf", REPO / std_id / "md"
+    src, out = std_dir(std_id) / "pdf", std_dir(std_id) / "md"
     missing = [p["file"] for p in man["parts"] if not (src / p["file"]).is_file()]
     if missing:
         print(f"{std_id}: thiếu PDF. Chạy trước: python3 tools/fetch_pdf.py {std_id}",
               file=sys.stderr)
         return 1
     out.mkdir(exist_ok=True)
-    fx = REPO / std_id / "font-fixes.json"
-    fixes = json.loads(fx.read_text(encoding="utf-8"))["files"] if fx.is_file() else {}
+    fx = std_dir(std_id) / "font-fixes.json"
+    fdata = json.loads(fx.read_text(encoding="utf-8")) if fx.is_file() else {}
+    fixes = fdata.get("files", {})
+    text_fixes = fdata.get("text_fixes", {})
     for p in man["parts"]:
         pdf = src / p["file"]
         doc = pymupdf.open(pdf)
@@ -152,8 +159,14 @@ def convert(std_id: str) -> int:
             left += text.count("�")
             chunks.append(f"\n---\n\n〔Trang in {printed} · PDF {i + 1}〕\n\n"
                           f"{normalize_headings(text)}\n")
+        body = "".join(chunks)
+        for bad, good in text_fixes.get(p["file"], []):
+            n = body.count(bad)
+            if n == 0:
+                print(f"  cảnh báo: không thấy {bad!r} trong {p['file']}", file=sys.stderr)
+            body = body.replace(bad, good)
         dst = out / (pdf.stem + ".md")
-        dst.write_text("".join(chunks), encoding="utf-8")
+        dst.write_text(body, encoding="utf-8")
         note = (f"  (không thấy số trang in ở PDF {mismatch[:6]}{'…' if len(mismatch) > 6 else ''})"
                 if mismatch else "")
         note += f"  [còn {left} ký tự lỗi font]" if left else ""

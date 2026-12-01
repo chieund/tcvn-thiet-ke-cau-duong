@@ -117,7 +117,7 @@ def standard_index(man: dict) -> str:
 
 def main() -> int:
     for s in CATALOG["standards"]:
-        d = REPO / s["id"]
+        d = REPO / s["folder"]
         man = json.loads((d / "standards.json").read_text(encoding="utf-8"))
         (d / "index.md").write_text(standard_index(man), encoding="utf-8")
         for p in man["parts"]:

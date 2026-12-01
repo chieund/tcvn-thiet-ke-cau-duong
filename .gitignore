@@ -1,2 +1,6 @@
 # Python
 __pycache__/
+
+# fetch_pdf.py: file tải dở và file lệch sha256
+*.part
+*.mismatch.pdf

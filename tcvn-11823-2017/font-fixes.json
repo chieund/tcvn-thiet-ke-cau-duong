@@ -1,7 +1,7 @@
 {
  "_ghi_chu": "Vá lỗi font trong PDF gốc: một số font nhúng (chủ yếu Arial,BoldItalic ở tiêu đề Điều) mất bảng mã, chữ có dấu bị lưu thành ký tự điều khiển. Bảng: file PDF -> xref font -> mã -> chữ đúng. Học tự động từ mục lục + so khớp hình glyph giữa các file; mã còn lại đọc bằng mắt trên ảnh trang. Chỉ đúng với PDF có sha256 trong standards.json.",
  "files": {
-  "tcvn-11823-2017-phan-02-tong-the-va-dac-diem-vi-tri-cau.pdf": {
+  "phan-02-tong-the-va-dac-diem-vi-tri-cau.pdf": {
    "76": {
     "0x1": "ả",
     "0x10": "ạ",
@@ -27,7 +27,7 @@
     "0xf": "ố"
    }
   },
-  "tcvn-11823-2017-phan-03-tai-trong-va-he-so-tai-trong.pdf": {
+  "phan-03-tai-trong-va-he-so-tai-trong.pdf": {
    "108": {
     "0x1": "ố",
     "0x10": "ầ",
@@ -59,7 +59,7 @@
     "0x7": "ọ"
    }
   },
-  "tcvn-11823-2017-phan-04-phan-tich-va-danh-gia-ket-cau.pdf": {
+  "phan-04-phan-tich-va-danh-gia-ket-cau.pdf": {
    "96": {
     "0x1": "ổ",
     "0x10": "ụ",
@@ -90,7 +90,7 @@
     "0xe": "ả"
    }
   },
-  "tcvn-11823-2017-phan-05-ket-cau-be-tong.pdf": {
+  "phan-05-ket-cau-be-tong.pdf": {
    "138": {
     "0x4": "ờ"
    },
@@ -111,7 +111,7 @@
     "0xf": "ỉ"
    }
   },
-  "tcvn-11823-2017-phan-06-ket-cau-thep.pdf": {
+  "phan-06-ket-cau-thep.pdf": {
    "867": {
     "0x10": "ứ",
     "0x11": "ằ",
@@ -141,7 +141,7 @@
     "0xf": "ỡ"
    }
   },
-  "tcvn-11823-2017-phan-09-mat-cau-va-he-mat-cau.pdf": {
+  "phan-09-mat-cau-va-he-mat-cau.pdf": {
    "113": {
     "0x1": "ổ",
     "0x2": "ế",
@@ -149,7 +149,7 @@
     "0x5": "ộ"
    }
   },
-  "tcvn-11823-2017-phan-10-nen-mong.pdf": {
+  "phan-10-nen-mong.pdf": {
    "84": {
     "0x1": "ứ",
     "0x10": "ặ",
@@ -177,7 +177,7 @@
     "0xf": "ỏ"
    }
   },
-  "tcvn-11823-2017-phan-11-mo-tru-va-tuong-chan.pdf": {
+  "phan-11-mo-tru-va-tuong-chan.pdf": {
    "135": {
     "0x1": "ấ",
     "0x2": "ặ",
@@ -193,7 +193,7 @@
     "0x8": "⁴"
    }
   },
-  "tcvn-11823-2017-phan-12-ket-cau-vui-va-ao-ham.pdf": {
+  "phan-12-ket-cau-vui-va-ao-ham.pdf": {
    "93": {
     "0x1": "ổ",
     "0x10": "ể",
@@ -222,7 +222,7 @@
     "0xf": "ặ"
    }
   },
-  "tcvn-11823-2017-phan-13-lan-can.pdf": {
+  "phan-13-lan-can.pdf": {
    "89": {
     "0x1": "ụ",
     "0x10": "ắ",
@@ -242,7 +242,7 @@
     "0xf": "ầ"
    }
   },
-  "tcvn-11823-2017-phan-14-khe-co-gian-va-goi-cau.pdf": {
+  "phan-14-khe-co-gian-va-goi-cau.pdf": {
    "82": {
     "0x1": "ố",
     "0x10": "ế",
@@ -271,5 +271,185 @@
     "0xf": "ệ"
    }
   }
+ },
+ "text_fixes": {
+  "phan-02-tong-the-va-dac-diem-vi-tri-cau.pdf": [
+   [
+    "Tiêu chu�n hình h�c",
+    "Tiêu chuẩn hình học"
+   ],
+   [
+    "Tiêu chu�n về độ võng",
+    "Tiêu chuẩn về độ võng"
+   ],
+   [
+    "Tiêu chu�n tùy ch�n",
+    "Tiêu chuẩn tùy chọn"
+   ]
+  ],
+  "phan-03-tai-trong-va-he-so-tai-trong.pdf": [
+   [
+    "Ch�t tải",
+    "Chất tải"
+   ],
+   [
+    "đ�t đắp",
+    "đất đắp"
+   ],
+   [
+    "Đ�t rời",
+    "Đất rời"
+   ],
+   [
+    "Đ�t dính",
+    "Đất dính"
+   ],
+   [
+    "�10<sup>-6</sup>",
+    "×10<sup>-6</sup>"
+   ]
+  ],
+  "phan-04-phan-tich-va-danh-gia-ket-cau.pdf": [
+   [
+    "đơn c�ng chịu xoắn",
+    "đơn cứng chịu xoắn"
+   ],
+   [
+    "nối c�ng với",
+    "nối cứng với"
+   ],
+   [
+    "�ng lực",
+    "ứng lực"
+   ],
+   [
+    "�ng khung",
+    "ứng khung"
+   ],
+   [
+    "�ng động học",
+    "ứng động học"
+   ],
+   [
+    "ph�c (đa mốt)",
+    "phức (đa mốt)"
+   ]
+  ],
+  "phan-05-ket-cau-be-tong.pdf": [
+   [
+    "mặt c�t d� ứng l�c và không d� ứng l�c",
+    "mặt cắt dự ứng lực và không dự ứng lực"
+   ]
+  ],
+  "phan-06-ket-cau-thep.pdf": [
+   [
+    "Phân lo�i",
+    "Phân loại"
+   ],
+   [
+    "Cấu t�o",
+    "Cấu tạo"
+   ],
+   [
+    "đo�n",
+    "đoạn"
+   ],
+   [
+    "Biến d�ng",
+    "Biến dạng"
+   ],
+   [
+    "mép c�nh",
+    "mép cánh"
+   ],
+   [
+    "hiệu ứng c�y nắp",
+    "hiệu ứng cạy nắp"
+   ],
+   [
+    "giàn ch�y",
+    "giàn chạy"
+   ]
+  ],
+  "phan-10-nen-mong.pdf": [
+   [
+    "Tr�ng thái giới h�n s� dụng",
+    "Trạng thái giới hạn sử dụng"
+   ],
+   [
+    "giới h�n",
+    "giới hạn"
+   ],
+   [
+    "s� dụng",
+    "sử dụng"
+   ],
+   [
+    "Th� tải",
+    "Thử tải"
+   ],
+   [
+    "Lo�i nền",
+    "Loại nền"
+   ],
+   [
+    "đo�n",
+    "đoạn"
+   ]
+  ],
+  "phan-11-mo-tru-va-tuong-chan.pdf": [
+   [
+    "�3000",
+    "≥3000"
+   ],
+   [
+    "tan(�)x",
+    "tan(β)x"
+   ],
+   [
+    "4,45x10<sup>�</sup> 10 N",
+    "4,45x10<sup>4</sup> 10 N"
+   ],
+   [
+    "4,45x10<sup>�</sup> N",
+    "4,45x10<sup>4</sup> N"
+   ]
+  ],
+  "phan-12-ket-cau-vui-va-ao-ham.pdf": [
+   [
+    "đặt đ�p",
+    "đặt đắp"
+   ],
+   [
+    "trước đ�p nền",
+    "trước đắp nền"
+   ],
+   [
+    "Bảo vệ đặt l�p",
+    "Bảo vệ đặt lắp"
+   ],
+   [
+    "phương pháp l�p đặt",
+    "phương pháp lắp đặt"
+   ]
+  ],
+  "phan-13-lan-can.pdf": [
+   [
+    "Chi�u cao",
+    "Chiều cao"
+   ],
+   [
+    "đ��ng ô tô",
+    "đường ô tô"
+   ],
+   [
+    "t��ng",
+    "tường"
+   ],
+   [
+    "tr��ng hợp",
+    "trường hợp"
+   ]
+  ]
  }
 }

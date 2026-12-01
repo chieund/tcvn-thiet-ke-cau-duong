@@ -1,5 +1,5 @@
 {
-  "repo": "https://github.com/chieund/tieu-chuan-cau-duong-viet-nam",
+  "repo": "https://github.com/chieund/tcvn-thiet-ke-cau-duong",
   "standards": [
     {
       "id": "tcvn-11823-2017",
@@ -11,5 +11,5 @@
       "folder": "tcvn-11823-2017/"
     }
   ],
-  "site": "https://chieund.github.io/tieu-chuan-cau-duong-viet-nam"
+  "site": "https://chieund.github.io/tcvn-thiet-ke-cau-duong"
 }

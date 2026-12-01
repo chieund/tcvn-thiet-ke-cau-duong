@@ -5,7 +5,7 @@
 > công thức bị vỡ khi trích text (dấu căn, chỉ số, phân số).
 > Trước khi trích dẫn số liệu: mở đúng trang trong PDF gốc để đọc lại.
 >
-> PDF gốc: `tcvn-11823-2017-phan-03-tai-trong-va-he-so-tai-trong.pdf` (97 trang) — https://chieund.github.io/tieu-chuan-cau-duong-viet-nam/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-03-tai-trong-va-he-so-tai-trong.pdf
+> PDF gốc: `phan-03-tai-trong-va-he-so-tai-trong.pdf` (97 trang) — https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-03-tai-trong-va-he-so-tai-trong.pdf
 > Quy đổi: trang in = trang PDF + 1. Dấu `〔Trang in N · PDF M〕` đánh dấu đầu mỗi trang.
 
 ---
@@ -844,7 +844,7 @@ Trên bề mặt bị gián đoạn, phân bố đều trên diện tích tiếp
 
 Đối với thiết kế mặt cầu bản trực hướng và lớp phủ mặt cầu bản trực hướng, các bánh xe phía trước phải được giả định là một hình chữ nhật đơn có chiều rộng và chiều dài là 250 mm quy định tại Điều 6.1.4.1.
 
-##### 6.1.2.6 Phân bố tải trọng bánh xe qua đ�t đắp
+##### 6.1.2.6 Phân bố tải trọng bánh xe qua đất đắp
 
 ###### 6.1.2.6.1  Tổng quát
 
@@ -978,7 +978,7 @@ Cả tải trọng làn và vị trí của bề rộng 3000mm của mỗi làn 
 
 Trừ khi có quy định khác, chiều dài của làn xe thiết kế hoặc  một phần của nó mà gây ra ứng lực lớn nhất phải được chất tải trọng làn thiết kế.
 
-##### 6.1.3.2 Ch�t tải để đánh giá độ võng do hoạt tải
+##### 6.1.3.2 Chất tải để đánh giá độ võng do hoạt tải
 
 Nếu có yêu cầu kiểm soát độ võng do hoạt tải theo qui định của Điều 5.2.6.2 Phần 2 bộ tiêu chuẩn này thì độ võng cần  lấy theo trị số lớn hơn của:
 
@@ -2228,7 +2228,7 @@ cường độ cắt không thoát nước.  Với trường hợp sau,  có th�
 
 - Tỷ số của tổng áp lực đất với cường độ chống cắt không thoát nước, Ns (theo Điều10.5.7.2), nên nhỏ hơn 3 ở đáy tường.
 
-- Áp lực đất ngang chủ động không được nhỏ hơn 0,25 lần áp lực đất thẳng đứng có hiệu tại bất kỳ chiều sâu nào, hoặc 5,5 �10<sup>-6</sup> MPa của chiều cao tường, lấy giá trị nào lớn hơn.
+- Áp lực đất ngang chủ động không được nhỏ hơn 0,25 lần áp lực đất thẳng đứng có hiệu tại bất kỳ chiều sâu nào, hoặc 5,5 ×10<sup>-6</sup> MPa của chiều cao tường, lấy giá trị nào lớn hơn.
 
 Với tường chắn tạm thời làm bằng các cấu kiện thẳng đứng riêng lẻ chôn trong đất rời hoặc đá, có thể sử dụng Hình 9 và 10 để xác định áp lực đất bị động và Hình 12 và 13 để xác định áp lực đất chủ động do nền đắp.
 
@@ -2330,7 +2330,7 @@ Với tường neo vòng vây hố đào, thi công theo phương pháp từ tr�
 
 Khi xác định các mức áp lực đất thiết kế cho tường neo, phải xét đến chuyển vị tường có thể ảnh hưởng đến công trình lân cận hoặc các tiện ích ngầm.
 
-##### 10.5.7.1 Đ�t rời
+##### 10.5.7.1 Đất rời
 
 Áp lực đất lên tường chắn neo tạm hoặc vĩnh cửu trong đất rời có thể xác định theo Hình 16, trong đó giá trị lớn nhất, Pa, trên biểu đồ áp lực có thể tính như sau:
 
@@ -2386,7 +2386,7 @@ Thi
 
 **Hình 16 - Phân bố áp lực đất bề ngoài cho tường neo thi công theo phương pháp từ trên xuống (top-down)**
 
-##### 10.5.7.2 Đ�t dính
+##### 10.5.7.2 Đất dính
 
 Phân bố áp lực đất biểu kiến cho đất dính liên quan đến số ổn định, Ns, xác định như sau:
 

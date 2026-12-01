@@ -5,7 +5,7 @@
 > công thức bị vỡ khi trích text (dấu căn, chỉ số, phân số).
 > Trước khi trích dẫn số liệu: mở đúng trang trong PDF gốc để đọc lại.
 >
-> PDF gốc: `tcvn-11823-2017-phan-12-ket-cau-vui-va-ao-ham.pdf` (83 trang) — https://chieund.github.io/tieu-chuan-cau-duong-viet-nam/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-12-ket-cau-vui-va-ao-ham.pdf
+> PDF gốc: `phan-12-ket-cau-vui-va-ao-ham.pdf` (83 trang) — https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-12-ket-cau-vui-va-ao-ham.pdf
 > Quy đổi: trang in = trang PDF + 1. Dấu `〔Trang in N · PDF M〕` đánh dấu đầu mỗi trang.
 
 ---
@@ -760,7 +760,7 @@ Tiêu chuẩn chuyển vị cho phép của kết cấu vùi phải được xá
 
 Có thể quy định độ vồng thi công để đảm bảo thoát nước dòng chảy trong tuổi thọ khai thác của kết cấu.
 
-##### 6.2.2.3 Chênh lệch độ lún giữa kết cầu và đặt đ�p
+##### 6.2.2.3 Chênh lệch độ lún giữa kết cầu và đặt đắp
 
 Ở nơi có thể phát sinh lún khác nhau giữa kết cấu vòm và đất đắp ở bên của kết cấu vòm, móng cần được thiết kế phòng lún có chú ý tới đất lấp.
 
@@ -1358,7 +1358,7 @@ Nếu kết cấu đặt chéo với nền đắp, phần đất đắp phải �
 
 Phải tuân thủ các quy định bảo vệ kết cấu về phương diện thuỷ lực, bao gồm bảo vệ phần đất lấp bao kết cấu, móng và vỏ kết cấu cũng như các vật liệu đắp khác trong phạm vi chịu ảnh hưởng của kết cấu.
 
-##### 8.6.4.2 Bảo vệ đặt l�p
+##### 8.6.4.2 Bảo vệ đặt lắp
 
 Khi thiết kế hay lựa chọn cấp phối đất đắp, phải xét đến các tổn thất tính nguyên vẹn của đất lấp do việc đặt cống, Nếu dùng vật liệu dễ trôi thì kết cấu và phần đầu của đất bao phải đảm bảo được cách ly đầy đủ để khống chế việc đất di chuyển và/hoặc thẩm thấu.
 
@@ -2409,7 +2409,7 @@ Lực xung kích đối với kết cấu vùi phải theo qui định của Đi
 
 **11.2.2 Điều chỉnh tải trọng đất do sự làm việc tương tác đất - kết cấu**
 
-##### 11.2.2.1 Trường h p thi công theo phương pháp l�p đặt trước đ�p nền và đào hào
+##### 11.2.2.1 Trường h p thi công theo phương pháp lắp đặt trước đắp nền và đào hào
 
 Thay cho việc phân tích chính xác, có thể tính toàn bộ tải trọng đất chưa nhân hệ số WE tác dụng lên cống như sau:
 

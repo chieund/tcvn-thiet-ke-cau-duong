@@ -5,7 +5,7 @@
 > công thức bị vỡ khi trích text (dấu căn, chỉ số, phân số).
 > Trước khi trích dẫn số liệu: mở đúng trang trong PDF gốc để đọc lại.
 >
-> PDF gốc: `tcvn-11823-2017-phan-04-phan-tich-va-danh-gia-ket-cau.pdf` (79 trang) — https://chieund.github.io/tieu-chuan-cau-duong-viet-nam/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-04-phan-tich-va-danh-gia-ket-cau.pdf
+> PDF gốc: `phan-04-phan-tich-va-danh-gia-ket-cau.pdf` (79 trang) — https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-04-phan-tich-va-danh-gia-ket-cau.pdf
 > Quy đổi: trang in = trang PDF + 1. Dấu `〔Trang in N · PDF M〕` đánh dấu đầu mỗi trang.
 
 ---
@@ -964,7 +964,7 @@ Khi phân tích phải xem xét việc định hướng gối và neo giữ gố
 
 Sự vặn của mặt cắt ngang không cần phải được xem xét trong phân tích kết cấu. Tác dụng lực ly tâm sẽ được xem xét theo Điều 6.3 Phần 3 bộ tiêu chuẩn này.
 
-##### 6.1.2.2 Kết cấu nhịp dầm đơn c�ng chịu xoắn
+##### 6.1.2.2 Kết cấu nhịp dầm đơn cứng chịu xoắn
 
 Trừ các cầu dầm hộp bê tông cốt thép, kết cấu nhịp dầm đơn cong trong mặt bằng, cứng chịu xoắn thoả mãn điều kiện của Điều 6.1.1, có thể được phân tích nội lực kết cấu tổng thể theo mô hình dầm đốt sống cong.
 
@@ -1156,7 +1156,7 @@ S = khoảng cách giữa các cấu kiện đỡ (mm)
 
 〔Trang in 35 · PDF 34〕
 
-##### 6.2.1.6 Tính toán các hiệu �ng lực
+##### 6.2.1.6 Tính toán các hiệu ứng lực
 
 Các dải bản mặt cầu phải được coi như các dầm liên tục hoặc dầm đơn giản. Chiều dài nhịp phải được lấy bằng khoảng cách tim đến tim giữa các cấu kiện đỡ. Nhằm xác định hiệu ứng lực trong các dải, các cấu kiện đỡ phải được giả thiết là cứng vô hạn.
 
@@ -1174,7 +1174,7 @@ Mặt cắt thiết kế cho các mô men âm và lực cắt có thể được
 
 Đối với các dầm hộp hở, mỗi vách hộp phải được coi như là một gối đỡ riêng biệt của bản mặt cầu. Khoảng cách giữa tim mỗi vách đến các mặt cắt thiết kế mô men âm liền kề sẽ được xác định dựa trên biện pháp thi công hộp và hình dạng mặt đỉnh của vách để theo cách sử dụng các yêu cầu nêu trên.
 
-##### 6.2.1.7 Hiệu �ng khung của mặt cắt ngang
+##### 6.2.1.7 Hiệu ứng khung của mặt cắt ngang
 
 Khi mặt cầu là một phần không tách rời của mặt cắt nhiều ngăn hoặc mặt cắt hình hộp, thì độ cứng uốn hoặc xoắn của các thành phần đỡ của mặt cắt, tức là các bản bụng dầm và bản đáy dầm có thể gây ra các nội lực đáng kể trong bản mặt cầu. Phải đưa các thành phần đó vào trong tính toán bản mặt cầu.
 
@@ -1896,7 +1896,7 @@ bod =  Bề rộng có hiệu của bản trực hướng  (mm)
 
 Khi tính mô men uốn dương hoặc mô men uốn âm trạng thái giới hạn cường độ hay tính theo trạng thái giới hạn sử dụng và giới hạn mỏi trong vùng có lực cắt lớn thì chiều rộng có hiệu được xác định bằng các phương pháp chính xác hoặc các phương pháp gần đúng được chấp nhận.
 
-##### 6.2.6.5 Dầm ngang mặt cầu và xà mũ trụ khung nối c�ng với kết cấu phần trên
+##### 6.2.6.5 Dầm ngang mặt cầu và xà mũ trụ khung nối cứng với kết cấu phần trên
 
 Đối với dầm ngang mặt cầu và xà mũ trụ khung có nối cứng với bản bê tông mặt cầu thì chiều rộng có hiệu của bản hẫng về mỗi phía lấy không lớn hơn sáu lần chiều dầy nhỏ nhất của bản hoặc bằng 1/10 chiều dài nhịp. Đối với phần hẫng của dầm ngang mặt cầu hoặc xà mũ của trụ khung thì chiều dài nhịp lấy bằng hai lần chiều dài của phần hẫng.
 
@@ -2313,7 +2313,7 @@ Trong mọi trường hợp, độ gia tăng tải trọng động sử dụng t
 
 Đối với các kết cấu quan trọng nhạy cảm với các tác động của gió, vị trí và độ lớn của các giá trị về áp lực cực trị và sức hút phải được xác định bằng các thí nghiệm trong hầm gió.
 
-##### 7.2.2.2 Các hiệu �ng động học
+##### 7.2.2.2 Các hiệu ứng động học
 
 Các kết cấu nhạy cảm với gió phải được phân tích về các hiệu ứng động học như sự lắc do gió xoáy hoặc gió giật, và tác động tương hỗ gió - kết cấu không ổn định như rung giật và
 
@@ -2436,7 +2436,7 @@ Phương pháp dạng đơn để phân tích phổ dựa trên dạng dao độ
 
 Phương pháp tải trọng rải đều được dựa trên dạng dao động cơ bản theo phương dọc hoặc phương ngang. Chu kỳ của dạng dao động này phải được lấy bằng chu kỳ của một bộ chấn động khối - lò xo đơn tương đương. Để tính độ cứng của lò xo tương đương này phải sử dụng chuyển vị cực đại phát sinh khi cầu chịu tác dụng của một tải trọng ngang rải đều bất kỳ. Hệ số ứng xử động đất đàn hồi Csm quy định trong Điều 9.6 Phần 3 bộ tiêu chuẩn này phải được sử dụng để tính tải trọng rải đều tương đương do động đất mà từ đó tính được các hiệu ứng lực do động đất.
 
-##### 7.4.3.3 Phương pháp phân tích phổ dạng ph�c (đa mốt)
+##### 7.4.3.3 Phương pháp phân tích phổ dạng phức (đa mốt)
 
 Phải sử dụng phương pháp phân tích phổ dạng phức đối với cầu trong đó có kết hợp xét 2 hay 3 hướng toạ độ trong mỗi dạng dao động. ít nhất thì phép phân tích động học tuyến tính với mô hình không gian 3 chiều phải được sử dụng để thể hiện kết cấu.
 

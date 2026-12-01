@@ -5,7 +5,7 @@
 > công thức bị vỡ khi trích text (dấu căn, chỉ số, phân số).
 > Trước khi trích dẫn số liệu: mở đúng trang trong PDF gốc để đọc lại.
 >
-> PDF gốc: `tcvn-11823-2017-phan-11-mo-tru-va-tuong-chan.pdf` (71 trang) — https://chieund.github.io/tieu-chuan-cau-duong-viet-nam/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-11-mo-tru-va-tuong-chan.pdf
+> PDF gốc: `phan-11-mo-tru-va-tuong-chan.pdf` (71 trang) — https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-11-mo-tru-va-tuong-chan.pdf
 > Quy đổi: trang in = trang PDF + 1. Dấu `〔Trang in N · PDF M〕` đánh dấu đầu mỗi trang.
 
 ---
@@ -1648,7 +1648,7 @@ trong đó:
 
    - pH = 5 đến10
 
-   - Điện trở suất �3000 ohm-cm
+   - Điện trở suất ≥3000 ohm-cm
 
    - Clo hóa ≤  100 ppm
 
@@ -1950,7 +1950,7 @@ PIR của đất đắp gia tải có máI dốcđược xác định như sau:
 
 trong đó:
 
-Pir = 0,5γEQAmg γs H2Hx 10<sup>-9</sup> (23) Pis = 0,125γEQAmg γs (H2)<sup>2</sup> tan(�)x 10<sup>-9</sup> (24)
+Pir = 0,5γEQAmg γs H2Hx 10<sup>-9</sup> (23) Pis = 0,125γEQAmg γs (H2)<sup>2</sup> tan(β)x 10<sup>-9</sup> (24)
 
 trong đó:
 
@@ -2208,9 +2208,9 @@ Hình 17 minh họa cách tổng hợp tải trọng theo nguyên lý cộng tá
 
 #### 10.10.2 Tải trọng giao thông và rào chắn lan can
 
-Tải trọng giao thông phải được tính như tải trọng chất thêm rải đều theo các tiêu chí được qui định trong Điều 10.6.2 Phần 3 bộ tiêu chuẩn này. Chiều cao đất tính đổi của áp lực hoạt tải không được nhỏ hơn 600 mm. Lan can và các rào chắn xe, được lắp phía trên hoặc dọc theo mặt tường, nên được thiết kế theo dạng chữ L để chống lại momen lật bằng trọng lượng bản thân của chúng. Bản đáy không được có mối nối ngang, ngoại trừ các mối nối thi công, phần bản nằm ngang được liên kết bằng các chốt chịu cắt giữa các đoạn phân khối theo chiều dọc. Lớp cốt gia cường trên cùng phải có khả năng chịu kéo để chịu một tải trọng ngang tập trung có giá trị γPH với PH = 4,45x10<sup>�</sup> 10 N phân bố trên 1500 mm chiều dài rào chắn. Sự phân bố lực này được coi là có các đỉnh cục bộ trong các cốt gia cường ở vùng lân cận của tải trọng tập trung. Lực phân bố này sẽ bằng  γPH1với PH1 = 29,2 N/mm và được áp dụng như trong Hình 28(a) Phần 3 bộ tiêu chuẩn này.  γPH1 sẽ được phân bố cho cốt gia cường trong phạm vi bf bằng chiều rộng của bản đáy. Phải bố trí khoảng trống thích hợp cần thiết theo chiều ngang giữa mặt sau của tấm mặt tường và các rào chắn giao thông để cho phép các rào chắn giao thông chịu tác động trượt, lật của tải trọng mà không truyền trực tiếp tới các đơn nguyên đỉnh của mặt tường.
+Tải trọng giao thông phải được tính như tải trọng chất thêm rải đều theo các tiêu chí được qui định trong Điều 10.6.2 Phần 3 bộ tiêu chuẩn này. Chiều cao đất tính đổi của áp lực hoạt tải không được nhỏ hơn 600 mm. Lan can và các rào chắn xe, được lắp phía trên hoặc dọc theo mặt tường, nên được thiết kế theo dạng chữ L để chống lại momen lật bằng trọng lượng bản thân của chúng. Bản đáy không được có mối nối ngang, ngoại trừ các mối nối thi công, phần bản nằm ngang được liên kết bằng các chốt chịu cắt giữa các đoạn phân khối theo chiều dọc. Lớp cốt gia cường trên cùng phải có khả năng chịu kéo để chịu một tải trọng ngang tập trung có giá trị γPH với PH = 4,45x10<sup>4</sup> 10 N phân bố trên 1500 mm chiều dài rào chắn. Sự phân bố lực này được coi là có các đỉnh cục bộ trong các cốt gia cường ở vùng lân cận của tải trọng tập trung. Lực phân bố này sẽ bằng  γPH1với PH1 = 29,2 N/mm và được áp dụng như trong Hình 28(a) Phần 3 bộ tiêu chuẩn này.  γPH1 sẽ được phân bố cho cốt gia cường trong phạm vi bf bằng chiều rộng của bản đáy. Phải bố trí khoảng trống thích hợp cần thiết theo chiều ngang giữa mặt sau của tấm mặt tường và các rào chắn giao thông để cho phép các rào chắn giao thông chịu tác động trượt, lật của tải trọng mà không truyền trực tiếp tới các đơn nguyên đỉnh của mặt tường.
 
-Để kiểm tra an toàn chịu nhổ của các cốt gia cường, tải trọng giao thông tác động nằm ngang sẽ được phân bố cho lớp cốt gia cường phía trên theo Hình 28 (a) Phần 3 bộ tiêu chuẩn này, trong phạm vi bf bằng  chiều rộng của bản đáy. Toàn bộ chiều dài của cốt gia cường được coi là có hiệu khi tính chịu nhổ do tải trọng va chạm. Lớp trên của cốt gia cường có khả năng chịu lực nhổ đủ để chịu tải trọng ngang γPH1 với PH1 = 4,45x10<sup>�</sup> N phân bố trên một chiều dài bản đáy là 6000 mm.
+Để kiểm tra an toàn chịu nhổ của các cốt gia cường, tải trọng giao thông tác động nằm ngang sẽ được phân bố cho lớp cốt gia cường phía trên theo Hình 28 (a) Phần 3 bộ tiêu chuẩn này, trong phạm vi bf bằng  chiều rộng của bản đáy. Toàn bộ chiều dài của cốt gia cường được coi là có hiệu khi tính chịu nhổ do tải trọng va chạm. Lớp trên của cốt gia cường có khả năng chịu lực nhổ đủ để chịu tải trọng ngang γPH1 với PH1 = 4,45x10<sup>4</sup> N phân bố trên một chiều dài bản đáy là 6000 mm.
 
 65
 

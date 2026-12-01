@@ -5,7 +5,7 @@
 > công thức bị vỡ khi trích text (dấu căn, chỉ số, phân số).
 > Trước khi trích dẫn số liệu: mở đúng trang trong PDF gốc để đọc lại.
 >
-> PDF gốc: `tcvn-11823-2017-phan-02-tong-the-va-dac-diem-vi-tri-cau.pdf` (26 trang) — https://chieund.github.io/tieu-chuan-cau-duong-viet-nam/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-02-tong-the-va-dac-diem-vi-tri-cau.pdf
+> PDF gốc: `phan-02-tong-the-va-dac-diem-vi-tri-cau.pdf` (26 trang) — https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-02-tong-the-va-dac-diem-vi-tri-cau.pdf
 > Quy đổi: trang in = trang PDF + 1. Dấu `〔Trang in N · PDF M〕` đánh dấu đầu mỗi trang.
 
 ---
@@ -341,7 +341,7 @@ Trong trường hợp cầu di động, các biển báo nguy hiểm, đèn, chu
 
 **TCVN 11823 -2: 2017**
 
-##### 3.2.2.3 Tiêu chu�n hình h�c
+##### 3.2.2.3 Tiêu chuẩn hình học
 
 Tiêu chuẩn hình học phải theo qui định của TCVN 4054: 2005, trường hợp đặc biệt, có thay đổi phải được chứng minh với luận cứ rõ ràng. Chiều rộng của lề đường và kích thước của rào chắn giao thông phải đáp ứng các yêu cầu của TCVN 4054: 2005.
 
@@ -551,7 +551,7 @@ Với cầu thép chéo thẳng, cầu thép cong trên mặt bằng với các 
 
 Biểu đồ độ vồng phải thỏa mãn các yêu cầu ở Điều 7.2 Phần 6 của bộ tiêu chuẩn này và có thể phản ánh độ võng cộng dồn theo giai đoạn thi công đã qui định trong thiết kế .
 
-##### 5.2.6.2 Tiêu chu�n về độ võng
+##### 5.2.6.2 Tiêu chuẩn về độ võng
 
 Các tiêu chuẩn ở phần này được xem như là tuỳ chọn, trừ các trường hợp sau:
 
@@ -621,7 +621,7 @@ Các quy định sau đây được dùng cho mặt cầu bằng bản trực h�
 
 - lớn nhất giữa 2 sườn cạnh nhau) .......................................................................... 2,5mm
 
-##### 5.2.6.3 Tiêu chu�n tùy ch�n cho tỷ lệ chiều dài nhịp với chiều cao dầm
+##### 5.2.6.3 Tiêu chuẩn tùy chọn cho tỷ lệ chiều dài nhịp với chiều cao dầm
 
 Trừ khi được quy định khác trong tiêu chuẩn này, nếu có yêu cầu kiểm soát tỷ lệ chiều dài nhịp với chiều cao dầm, có thể xem xét dùng các giới hạn ở Bảng 2 Tiêu chuẩn này khi thiếu các tiêu chuẩn khác, trong đó S là chiều dài nhịp của bản và L là chiều dài của nhịp, đơn vị đều là mm. Nếu dùng, các giới hạn trong Bảng 2  phải tính cho toàn chiều cao, nếu không có ghi chú.
 

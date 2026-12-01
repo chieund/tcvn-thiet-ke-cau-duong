@@ -5,7 +5,7 @@
 > công thức bị vỡ khi trích text (dấu căn, chỉ số, phân số).
 > Trước khi trích dẫn số liệu: mở đúng trang trong PDF gốc để đọc lại.
 >
-> PDF gốc: `tcvn-11823-2017-phan-10-nen-mong.pdf` (150 trang) — https://chieund.github.io/tieu-chuan-cau-duong-viet-nam/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-10-nen-mong.pdf
+> PDF gốc: `phan-10-nen-mong.pdf` (150 trang) — https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-11823-2017/pdf/phan-10-nen-mong.pdf
 > Quy đổi: trang in = trang PDF + 1. Dấu `〔Trang in N · PDF M〕` đánh dấu đầu mỗi trang.
 
 ---
@@ -1132,7 +1132,7 @@ Móng phải được thiết kế theo trạng thái giới hạn đặc biệt
 
 ### 5.5 CÁC HỆ SỐ SỨC KHÁNG
 
-#### 5.5.1 Tr�ng thái giới h�n s� dụng
+#### 5.5.1 Trạng thái giới hạn sử dụng
 
 Hệ số sức kháng khi thiết kế theo trạng thái giới hạn sử dụng phải lấy bằng 1,0 trừ trường hợp tính ổn định tổng thể như qui định trong Điều 6.2.3 Phần 11 bộ tiêu chuẩn này.
 
@@ -1325,7 +1325,7 @@ Thiết kế nền móng phải có được sức kháng danh định sau xói 
 
 Kết cấu móng không chỉ tính với các loại tải trọng đặt trên kết cấu mà bất cứ loại tải trọng va do vật trôi nào xảy ra trong lũ.
 
-##### 5.5.3.3 Các trọng thái giới h�n đặc biệt khác.
+##### 5.5.3.3 Các trọng thái giới hạn đặc biệt khác.
 
 Hệ số sức kháng cho trạng thái giới hạn đặc biệt khác bao gồm thiết kế móng chịu động đất, lực va trôi do tàu thủy, xe cộ, sẽ lấy bằng 1,0. Trong trường hợp xét sức kháng chịu nhổ của cọc, cọc khoan, hệ số sức kháng lấy bằng 0,8 hoặc nhỏ hơn.
 
@@ -1714,7 +1714,7 @@ Phải kiểm soát ổn định tổng thể của móng nông với tổ hợp
 
 #### 6.2.6 Ứng suất chịu tải ở trạng thái giới hạn sử dụng
 
-##### 6.2.6.1 Các giá trị giới h�n sức kháng của nền ở trọng thái giới h�n s� dụng
+##### 6.2.6.1 Các giá trị giới hạn sức kháng của nền ở trọng thái giới hạn sử dụng
 
 Khi thiết kế cầu nhỏ, không có những số liệu khảo sát địa chất đủ chi tiết, có thể sử dụng các số liệu cho trong Bảng 14 để khống chế ứng suất đáy móng chịu lực ở trạng thái giới hạn sử dụng. CHÚ THÍCH **:**
 
@@ -2124,7 +2124,7 @@ Sức kháng chịu nén danh định của nền đá nên xác định bằng 
 
 Sức kháng chịu nén danh định của nền đá được xác định bằng các nguyên lý cơ học đá đã được xác lập dựa trên các thông số sức kháng của khối đá. Ảnh hưởng của mức độ không liên tục của nền đá tới dạng thức phá hoại của nền đá sẽ được xem xét.
 
-##### 6.3.2.4 Th� tải
+##### 6.3.2.4 Thử tải
 
 Khi có điều kiện thích hợp, có thể dùng phương pháp thử tải để xác định sức kháng chịu nén danh định của móng trên đá.
 
@@ -3550,7 +3550,7 @@ CHÚ DẪN
 
 ## Hình 37 - Quan hệ truyền tải trọng lên đất nền chân cọc chống lại lún cọc khoan trên nền đất rời (O’Neill và Reese năm 1999)
 
-##### 8.2.2.3 Lo�i nền có đặc tính trung gian giữa đá và đất (đá mềm IGMs)
+##### 8.2.2.3 Loại nền có đặc tính trung gian giữa đá và đất (đá mềm IGMs)
 
 Xác định lún của cọc khoan trong nền đá mềm IGMs nên theo phương pháp đề xuất của Brown và cộng sự (2010), chỉ dẫn trong Phụ lục B. Đá mềm IGMs là các loại đá phiến sét và đá trầm tích hạt mịn có giá trị cường độ kháng cắt không thoát nước, Su, từ 0,25 MPa đến 2,5 MPa.
 
@@ -3911,7 +3911,7 @@ Có thể không tính đến ma sát thành bên khi xác định sức kháng 
 
 Xác định sức kháng của cọc khoan trong nền có đặc điểm địa chất trung gian giữa đất và đá (đá mềm IGM) theo phương pháp của Brown và cộng sự đề xuất (năm 2010) chỉ dẫn trong Phụ lục B.
 
-##### 8.3.5.6 Th� tải cọc khoan
+##### 8.3.5.6 Thử tải cọc khoan
 
 Nếu thực hiện thử tải cọc khoan tiến hành trong điều kiện đất đại diện cho vùng đất sẽ thi công cọc khoan, các vật liệu dùng cho cọc cùng loại vật liệu sẽ sử dụng để thi công. Phương pháp thử thực hiện theo các qui định của ASTM D 1143. Thử tải cọc theo phương pháp thử nhanh, trừ khi cần lấy số liệu chi tiết quan hệ Biến dạng - Tải trọng theo thời gian dài thì tiến hành thử theo phương pháp tiêu chuẩn.
 
@@ -4018,7 +4018,7 @@ Theo các qui định của Điều 7.3.11
 
 **TCVN 11823 - 10: 2017**
 
-##### 8.3.7.4 Th� tải cọc khoan chịu nhổ
+##### 8.3.7.4 Thử tải cọc khoan chịu nhổ
 
 Áp dụng các qui định của Điều 7.3.10
 
@@ -4356,7 +4356,7 @@ Cần đánh giá độ chắc của khối đá theo các quy định của Đi
 
 Đối với cọc siêu nhỏ đặt trên đá, sức kháng mũi cọc có thể được tính theo Điều 8.3.5.4.3.
 
-##### 9.3.5.4 Th� tải cọc siêu nhỏ
+##### 9.3.5.4 Thử tải cọc siêu nhỏ
 
 Thử tải phải thực hiện theo các phương pháp quy định trong ASTM D1143 cho nén và ASTM D3689 cho kéo. Nên thực hiện thử tải theo phương pháp thử tải nhanh, trừ khi cần các số liệu chi tiết về quan hệ tải trọng - độ lún dài hạn, thì thực hiện theo phương pháp thử tải tiêu chuẩn. Sức kháng dọc trục của cọc được xác định từ kết quả thí nghiệm theo phương pháp Davisson như qui định ở Điều 7.3.8.2.
 
@@ -4534,7 +4534,7 @@ _fy_ = Cường độ chảy tối thiểu quy định của thanh cốt thép (
 
 _Ab_ = Diện tích mặt cắt của thanh cốt thép (mm2)
 
-##### 9.3.10.4 Tải trọng truyền vào đất qua đo�n ống vách ng!p trong đất cứng
+##### 9.3.10.4 Tải trọng truyền vào đất qua đoạn ống vách ng!p trong đất cứng
 
 Tải trọng dọc trục tính toán truyền vào đất xung quanh cọc siêu nhỏ qua chiều dài phần ngập vào đất cứng của ống vách cọc siêu nhỏ, Pt tính bằng N, được tính như sau:
 
