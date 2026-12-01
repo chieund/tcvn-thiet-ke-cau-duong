@@ -54,10 +54,9 @@ li { margin: 4px 0; }
 a { color: var(--accent); }
 a:hover { text-decoration-thickness: 2px; }
 
-/* Tables: scroll on narrow screens */
+/* Tables: full width; cells wrap on narrow screens */
 table {
-  display: block; overflow-x: auto; width: 100%;
-  border-collapse: collapse; margin: 16px 0; font-size: 15px;
+  width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 15px;
 }
 th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
 th { background: var(--head-bg); color: var(--brand); font-weight: 600; }
