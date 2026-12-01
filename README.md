@@ -47,12 +47,6 @@ sha256sum -c ../SHA256SUMS
 3. Tạo `README.md`, `SHA256SUMS` và `standards.json` cho tiêu chuẩn.
 4. Thêm một dòng vào bảng Danh mục ở trên. Thêm một mục vào `catalog.json`.
 5. Cập nhật `index.md` ở gốc repo.
-6. Cài thư viện: `pip install pymupdf4llm`.
-7. Sinh bản text: `python3 tools/pdf_to_md.py <loại>-<số>-<năm>`.
-   Đối số là mã thư mục, không phải đường dẫn.
-   Nếu PDF có lỗi font, thêm `font-fixes.json` vào thư mục tiêu chuẩn trước bước này.
-8. Sinh trang web: `python3 tools/build_pages.py`.
-   Lệnh này ghi đè `index.md` và các trang `.md` của từng Phần trong mọi tiêu chuẩn. Không sửa tay các file đó.
 
 ## Giới hạn
 
