@@ -5,7 +5,8 @@ Bộ tiêu chuẩn quốc gia **TCVN 11823:2017 *Thiết kế cầu đường b�
 
 - Công bố theo Quyết định **3859/QĐ-BKHCN** ngày 29-12-2017 của Bộ Khoa học và Công nghệ.
 - Bộ tiếng Việt gồm **12 Phần**: 1, 2, 3, 4, 5, 6, 9, 10, 11, 12, 13, 14. Không có Phần 7 và Phần 8.
-- File PDF nằm ở mục **[Releases](https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/releases/tag/tcvn-11823-2017)**, không nằm trong mã nguồn.
+- File PDF nằm trong thư mục [`pdf/`](pdf/). Bấm link trong bảng để mở xem ngay trên trình duyệt.
+- Bản text để tra tìm (sinh tự động từ PDF) nằm trong thư mục [`md/`](md/).
 
 ## Danh sách 12 Phần
 
@@ -26,25 +27,25 @@ Bộ tiêu chuẩn quốc gia **TCVN 11823:2017 *Thiết kế cầu đường b�
 
 Quy đổi trang: **trang in = trang PDF + 1** (đã kiểm cả 12 file).
 
-[p01]: https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/releases/download/tcvn-11823-2017/tcvn-11823-2017-phan-01-yeu-cau-chung.pdf
-[p02]: https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/releases/download/tcvn-11823-2017/tcvn-11823-2017-phan-02-tong-the-va-dac-diem-vi-tri-cau.pdf
-[p03]: https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/releases/download/tcvn-11823-2017/tcvn-11823-2017-phan-03-tai-trong-va-he-so-tai-trong.pdf
-[p04]: https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/releases/download/tcvn-11823-2017/tcvn-11823-2017-phan-04-phan-tich-va-danh-gia-ket-cau.pdf
-[p05]: https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/releases/download/tcvn-11823-2017/tcvn-11823-2017-phan-05-ket-cau-be-tong.pdf
-[p06]: https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/releases/download/tcvn-11823-2017/tcvn-11823-2017-phan-06-ket-cau-thep.pdf
-[p09]: https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/releases/download/tcvn-11823-2017/tcvn-11823-2017-phan-09-mat-cau-va-he-mat-cau.pdf
-[p10]: https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/releases/download/tcvn-11823-2017/tcvn-11823-2017-phan-10-nen-mong.pdf
-[p11]: https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/releases/download/tcvn-11823-2017/tcvn-11823-2017-phan-11-mo-tru-va-tuong-chan.pdf
-[p12]: https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/releases/download/tcvn-11823-2017/tcvn-11823-2017-phan-12-ket-cau-vui-va-ao-ham.pdf
-[p13]: https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/releases/download/tcvn-11823-2017/tcvn-11823-2017-phan-13-lan-can.pdf
-[p14]: https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/releases/download/tcvn-11823-2017/tcvn-11823-2017-phan-14-khe-co-gian-va-goi-cau.pdf
+[p01]: https://chieund.github.io/tieu-chuan-cau-duong-viet-nam/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-01-yeu-cau-chung.pdf
+[p02]: https://chieund.github.io/tieu-chuan-cau-duong-viet-nam/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-02-tong-the-va-dac-diem-vi-tri-cau.pdf
+[p03]: https://chieund.github.io/tieu-chuan-cau-duong-viet-nam/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-03-tai-trong-va-he-so-tai-trong.pdf
+[p04]: https://chieund.github.io/tieu-chuan-cau-duong-viet-nam/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-04-phan-tich-va-danh-gia-ket-cau.pdf
+[p05]: https://chieund.github.io/tieu-chuan-cau-duong-viet-nam/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-05-ket-cau-be-tong.pdf
+[p06]: https://chieund.github.io/tieu-chuan-cau-duong-viet-nam/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-06-ket-cau-thep.pdf
+[p09]: https://chieund.github.io/tieu-chuan-cau-duong-viet-nam/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-09-mat-cau-va-he-mat-cau.pdf
+[p10]: https://chieund.github.io/tieu-chuan-cau-duong-viet-nam/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-10-nen-mong.pdf
+[p11]: https://chieund.github.io/tieu-chuan-cau-duong-viet-nam/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-11-mo-tru-va-tuong-chan.pdf
+[p12]: https://chieund.github.io/tieu-chuan-cau-duong-viet-nam/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-12-ket-cau-vui-va-ao-ham.pdf
+[p13]: https://chieund.github.io/tieu-chuan-cau-duong-viet-nam/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-13-lan-can.pdf
+[p14]: https://chieund.github.io/tieu-chuan-cau-duong-viet-nam/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-14-khe-co-gian-va-goi-cau.pdf
 
 ## Kiểm tra file sau khi tải
 
-Tải `SHA256SUMS` vào cùng thư mục với các file PDF, rồi chạy:
+Trong thư mục `pdf/`, chạy:
 
 ```bash
-sha256sum -c SHA256SUMS
+sha256sum -c ../SHA256SUMS
 ```
 
 Thuộc kho [Tiêu chuẩn cầu đường Việt Nam](../README.md).

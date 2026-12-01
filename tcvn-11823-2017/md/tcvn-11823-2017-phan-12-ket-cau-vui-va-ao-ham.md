@@ -5,7 +5,7 @@
 > công thức bị vỡ khi trích text (dấu căn, chỉ số, phân số).
 > Trước khi trích dẫn số liệu: mở đúng trang trong PDF gốc để đọc lại.
 >
-> PDF gốc: `tcvn-11823-2017-phan-12-ket-cau-vui-va-ao-ham.pdf` (83 trang) — https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/releases/download/tcvn-11823-2017/tcvn-11823-2017-phan-12-ket-cau-vui-va-ao-ham.pdf
+> PDF gốc: `tcvn-11823-2017-phan-12-ket-cau-vui-va-ao-ham.pdf` (83 trang) — https://chieund.github.io/tieu-chuan-cau-duong-viet-nam/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-12-ket-cau-vui-va-ao-ham.pdf
 > Quy đổi: trang in = trang PDF + 1. Dấu `〔Trang in N · PDF M〕` đánh dấu đầu mỗi trang.
 
 ---
@@ -744,7 +744,7 @@ Tiêu chuẩn chuyển vị cho phép của kết cấu vùi phải được xá
 
 #### 6.2.2 Độ lún
 
-## _6.2.2.1 T�ng quát_
+##### 6.2.2.1 Tổng quát
 
 Độ lún phải được xác định theo qui định ở Điều 6.2 Phần 10 bộ tiêu chuẩn này. Phải xem xét tới các chuyển vị có thể xảy ra do:
 
@@ -754,19 +754,19 @@ Tiêu chuẩn chuyển vị cho phép của kết cấu vùi phải được xá
 
 - • Lún của móng và lún do tải trọng không cân bằng ở đoạn dưới mái ta luy nền đắp của cống chéo.
 
-## _6.2.2.2 Chênh  lêch lún theo chi�u d�c_
+##### 6.2.2.2 Chênh  lêch lún theo chiều dọc
 
 Độ lún khác nhau dọc theo chiều dài kết cấu vùi phải được xác định theo qui định của Điều 6.2.4 Phần 10 bộ tiêu chuẩn này. Ống cống và dạng cống khác dễ bị lún khác nhau theo chiều dọc phải được nối ghép bằng mối nối dương để ngăn ngừa lực làm tách rời mối nối theo các qui định của Phần 26 và 27, Tiêu chuẩn kỹ thuật thi công cầu AASHTO LRFD.
 
 Có thể quy định độ vồng thi công để đảm bảo thoát nước dòng chảy trong tuổi thọ khai thác của kết cấu.
 
-## _6.2.2.3 Chênh l�ch đ� lún gi�a k�t c�u và đ�t đ�p_
+##### 6.2.2.3 Chênh lệch độ lún giữa kết cầu và đặt đ�p
 
 Ở nơi có thể phát sinh lún khác nhau giữa kết cấu vòm và đất đắp ở bên của kết cấu vòm, móng cần được thiết kế phòng lún có chú ý tới đất lấp.
 
 Ống có vòm ngược không được đặt trên móng có độ lún ít hơn độ lún của đất lấp bên cạnh, cần làm nền đồng nhất bằng vật liệu hạt được đầm nén vừa phải.
 
-## _6.2.2.4 Đ� Lún c�a móng_
+##### 6.2.2.4 Độ Lún của móng
 
 Móng phải được thiết kế cho lún đồng đều theo chiều dọc và chiều ngang. Lún của móng cần đủ lớn để bảo vệ chống lực kéo xuống có thể có do lún của đất lấp bên cạnh gây nên. Nếu
 
@@ -786,7 +786,7 @@ Phải xác định phản lực móng của kết cấu cống hộp kim loại
 
 Các hiệu ứng của chiều sâu móng phải được xét đến trong thiết kế móng vòm. Phản lực móng phải được coi là tác dụng theo hướng tiếp tuyến với vòm tại điểm liên kết giữa vòm với móng và phản lực này phải bằng lực nén của vòm ở móng.
 
-## _6.2.2.5 T�i tr�ng không cân b�ng_
+##### 6.2.2.5 Tải trọng không cân bằng
 
 Kết cấu vùi chéo góc với tuyến đường và kéo dài qua nền đắp phải được thiết kế có xét đến ảnh hưởng của tải trọng không đối xứng lên mặt cắt kết cấu.
 
@@ -1052,7 +1052,7 @@ Kích thước và đặc trưng của mặt cắt kết cấu, chiều dài n�
 
 #### 8.3.1 Đặc trưng mặt cắt
 
-## _8.3.1.1 M�t c�t_
+##### 8.3.1.1 Mặt cốt
 
 Phải  áp dụng các quy định của Điều 7 trừ các quy định của Điều này.
 
@@ -1104,11 +1104,11 @@ Cần áp dụng các giới hạn hình học dưới đây:
 ||6,32||600|600|750|900|1200|
 ||7,11||600|600|750|900|1200|
 
-## _8.3.1.2 Ki�m soát hình d�ng_
+##### 8.3.1.2 Kiểm soát hình dạng
 
 Không áp dụng các qui định của Điều 7.2.4 và 7.2.6 cho thiết kế kết cấu bản mỏng nhịp lớn.
 
-## _8.3.1.3 Các yêu c�u v� c� h�c và hoá h�c_
+##### 8.3.1.3 Các yêu cầu về cơ học và hoá học
 
 Áp dụng các qui định ở Bảng A3, A8 và A10 Phụ lục A.
 
@@ -1134,11 +1134,11 @@ Xác định lực nén tính toán ở vách theo Phương trình 2, với đi�
 
 #### 8.3.5 Yêu cầu thiết kế với các chi tiết đặc biệt
 
-## _8.3.5.1 Các thanh tăng c�ng d�c liên t�c_
+##### 8.3.5.1 Các thanh tăng cứng dọc liên tục
 
 Các thanh tăng cứng dọc liên tục phải được liên kết với bản gợn sóng ở hai chân đỉnh vòm. Thanh tăng cứng có thể làm bằng kim loại hoặc bê tông riêng lẻ hoặc tổ hợp.
 
-## _8.3.5.2 Sư�n tăng cư�ng_
+##### 8.3.5.2 Sườn tăng cường
 
 Sườn tăng cường gắn theo các dạng kết cấu có thể làm cứng kết cấu bản kim loại. Cấu tạo sườn tăng cường cần được:
 
@@ -1354,11 +1354,11 @@ Nếu kết cấu đặt chéo với nền đắp, phần đất đắp phải �
 
 #### 8.6.4 Bảo vệ kết cấu chịu tác động thủy lực
 
-## _8.6.4.1 T�ng quát_
+##### 8.6.4.1 Tổng quát
 
 Phải tuân thủ các quy định bảo vệ kết cấu về phương diện thuỷ lực, bao gồm bảo vệ phần đất lấp bao kết cấu, móng và vỏ kết cấu cũng như các vật liệu đắp khác trong phạm vi chịu ảnh hưởng của kết cấu.
 
-## _8.6.4.2 B�o v� đ�t l�p_
+##### 8.6.4.2 Bảo vệ đặt l�p
 
 Khi thiết kế hay lựa chọn cấp phối đất đắp, phải xét đến các tổn thất tính nguyên vẹn của đất lấp do việc đặt cống, Nếu dùng vật liệu dễ trôi thì kết cấu và phần đầu của đất bao phải đảm bảo được cách ly đầy đủ để khống chế việc đất di chuyển và/hoặc thẩm thấu.
 
@@ -1370,17 +1370,17 @@ Khi thiết kế hay lựa chọn cấp phối đất đắp, phải xét đến
 
 **TCVN 11823 - 12:2017**
 
-## _8.6.4.3 Các tư�ng chân khay_
+##### 8.6.4.3 Các tường chân khay
 
 Mọi kết cấu dùng thoát nước có bản đáy kiểu vòm ngược hoàn toàn phải được thiết kế và cấu tạo có các tường chân khay ở thượng lưu và hạ lưu. Các tấm bản vòm ngược phải được liên kết bu lông với các tường chân khay bằng bu lông φ 20mm với cự ly tim đến tim là 500mm.
 
 Phải khai triển tường chân khay tới chiều sâu thích đáng để giới hạn thẩm thấu thuỷ lực để khống chế lực đẩy nâng theo quy định của Điều 8.6.4.4 và xói lở theo Điều 8.6.4.5.
 
-## _8.6.4.4 L�c nâng thu� l�c_
+##### 8.6.4.4 Lực nâng thuỷ lực
 
 Phải xét lực nâng đối với các kết cấu thuỷ lực có bản đáy vòm ngược hoàn toàn khi mức nước thiết kế trong ống có thể hạ đột ngột. Thiết kế phải có các giải pháp để giới hạn gradien thuỷ lực khi mực nước ở phần đất lấp cao hơn ở trong cống, đảm bảo cho bản đáy vòm ngược không bị oằn và giữ cho kết cấu không bị nổi lên. Có thể tính oằn theo quy định trong Điều 7.2.4 với khẩu độ kết cấu bằng hai lần bán kính của bản đáy vòm ngược.
 
-## _8.6.4.5 Xói l�_
+##### 8.6.4.5 Xói lở
 
 Thiết kế chống xói lở phải theo quy định của Điều 6.5. Nếu gặp phải loại đất dễ bị xói, có thể dùng các phương tiện chống xói lở truyền thống để thoả mãn các yêu cầu này.
 
@@ -1873,7 +1873,7 @@ Khi hồ sơ thiết kế quy định dùng lưới cốt 1/4 vòng tròn, cốt
 
 #### 10.4.2 Phương pháp thiết kế trực tiếp
 
-## _10.4.2.1 T�i tr�ng và phân b� áp l�c_
+##### 10.4.2.1 Tải trọng và phân bố áp lực
 
 Tổng tải trọng thẳng đứng tác động lên ống cống phải được xác định theo Điều 10.2.1.
 
@@ -1892,11 +1892,11 @@ Phân bố áp lực lên ống cống do tải trọng và phản lực móng p
 
 **Hình 9 - Phân bố áp lực thiết kế quanh ống bê tông vùi để phân tích theo thiết kế trực tiếp**
 
-## _10.4.2.2 Phân tích hi�u �ng l�c vòng �ng_
+##### 10.4.2.2 Phân tích hiệu ứng lực vòng ống
 
 Phải xác định hiệu ứng lực trong ống cống bằng phân tích đàn hồi của vòng ống dưới tác dụng áp lực phân bố được giả định hoặc phân tích tương tác đất - kết cấu.
 
-## _10.4.2.3 H� s� ch� t�o và v�t li�u_
+##### 10.4.2.3 Hệ số chế tạo và vật liệu
 
 Hệ số chế tạo và vật liệu, FrP cho kéo hướng tâm và FvP cho cường độ cắt được lấy bằng 1,0 cho thiết kế ống cống bê tông cốt thép chế tạo tại nhà máy. Có thể dùng các trị số lớn hơn nếu có đủ số liệu thí nghiệm phù hợp với AASHTO M 242 M (ASTM C 655M).
 
@@ -1908,9 +1908,9 @@ Hệ số chế tạo và vật liệu, FrP cho kéo hướng tâm và FvP cho c
 
 **TCVN 11823 - 12:2017**
 
-## _10.4.2.4 S�c kháng u�n � tr�ng thái gi�i h�n cư�ng đ�_
+##### 10.4.2.4 Sức kháng uốn ở trạng thái giới hạn cường độ
 
-## _10.4.2.4.1 Cốt thép theo vòng tròn_
+###### 10.4.2.4.1 Cốt thép theo vòng tròn
 
 Cốt thép chịu uốn trên đơnvị mm chiều dài ống phải thỏa mãn:
 
@@ -2009,7 +2009,7 @@ trong đó:
 
 **TCVN 11823 - 12:2017**
 
-## _10.4.2.4.4 Cốt thép khống chế bề rộng vết nứt_
+###### 10.4.2.4.4 Cốt thép khống chế bề rộng vết nứt
 
 Hệ số bề rộng vết nứt, Fcr, có thể xác định theo:
 
@@ -2053,7 +2053,7 @@ e  =  M s + d − h (40)<br>N s 2<br>1<br>B1   =   ( 254, ) t  b S  l  
 
 Với cốt thép loại 2 trong Bảng 17 có t<sup>2</sup> b<sup>S</sup> i<sup>/n > 50000 thì hệ số chiều rộng vết nứt F</sup> cr<sup>cũng</sup> phải khảo sát bằng các hệ số B1 và C1 quy định cho loại 3 và phải dùng trị số Fcr nào lớn hơn.
 
-## _10.4.2.4.5 Lớp bê tông bảo vệ tối thiểu_
+###### 10.4.2.4.5 Lớp bê tông bảo vệ tối thiểu
 
 Ap dụng các quy định của Điều 5.12.3 Phần 5 bộ tiêu chuẩn này về lớp bê tông bảo vệ tối thiểu, trừ các quy định sau :
 
@@ -2061,7 +2061,7 @@ Ap dụng các quy định của Điều 5.12.3 Phần 5 bộ tiêu chuẩn này
 
 - Nếu chiều dày vách ống không nhỏ hơn 63 mm, lớp bảo vệ không mỏng hơn 26 mm.
 
-## _10.4.2.5 S�c kháng c�t không có c�t đai hư�ng tâm_
+##### 10.4.2.5 Sức kháng cốt không có cốt đai hướng tâm
 
 Phải kiểm soát sức kháng chịu lực cắt ở mặt cắt nguy hiểm khi Mn / (Vud) = 3,0. Sức kháng cắt tính toán không có cốt đai hướng tâm Vr được tính bằng:
 
@@ -2120,7 +2120,7 @@ Dấu đại số ở Phương trình 49 lấy là dương khi mặt bên trong 
 
 Nếu sức kháng cắt tính toán ở đây không đủ thì phải làm các cốt đai hướng tâm theo qui định của Điều 10.4.2.6.
 
-## _10.4.2.6 S�c kháng c�t có c�t đai hư�ng tâm_
+##### 10.4.2.6 Sức kháng cốt có cốt đai hướng tâm
 
 Cốt thép chịu kéo và thép cốt đai chịu cắt hướng tâm không được nhỏ hơn:
 
@@ -2193,9 +2193,9 @@ Vc =  M 4 nuVr + 1 ≤ ,0166φ vd f c ' (55)<br>Vu d<br><!-- End of picture text
 
 - hệ số độ cong xác định theo Phương trình 49
 
-## _10.4.2.7 Neo c�t thép đai_
+##### 10.4.2.7 Neo cốt thép đai
 
-## _10.4.2.7.1 Neo cốt đai chịu kéo hướng tâm_
+###### 10.4.2.7.1 Neo cốt đai chịu kéo hướng tâm
 
 Khi bố trí các cốt đai chịu kéo hướng tâm, phải neo các cốt đai vòng quanh từng đường chu vi của lồng cốt thép bên trong để khai triển sức kháng của cốt đai và cũng phải neo chúng xung quanh lồng ngoài hoặc phải được chôn vào vùng chịu nén một đoạn dài đủ để phát huy sức kháng cần thiết của cốt đai.
 
@@ -2207,17 +2207,17 @@ Khi bố trí các cốt đai chịu kéo hướng tâm, phải neo các cốt �
 
 **TCVN 11823 - 12:2017**
 
-## _10.4.2.7.2 Neo cốt đai chịu cắt_
+###### 10.4.2.7.2 Neo cốt đai chịu cắt
 
 Trong trường hợp không yêu cầu cốt đai chịu kéo hướng tâm mà chỉ yêu cầu chịu cắt thì cự ly theo chiều dọc của chúng phải đảm bảo sao cho chúng được neo quanh từng vòng chu vi chịu kéo hoặc từng vòng chu vi chịu kéo xen kẽ. Cự ly giữa các cốt đai này không được vượt quá 150mm.
 
-## _10.4.2.7.3 Độ chôn sâu của các đai_
+###### 10.4.2.7.3 Độ chôn sâu của các đai
 
 Các cốt đai dùng để chống lại các lực ở các vùng bản đáy vòm ngược và vùng đỉnh vòm phải được neo đầy đủ vào phía đối diện của vách ống cống để khai triển được sức kháng cần thiết của cốt đai.
 
 #### 10.4.3 Phương pháp thiết kế gián tiếp
 
-## _10.4.3.1 S�c kháng ép_
+##### 10.4.3.1 Sức kháng ép
 
 Phải xác định tải trọng đất và hoạt tải trên cống theo Điều 10.2 và so sánh với cường độ chịu ép trên ba gờ tựa của ống cống xác định thông qua tải trọng thử D. Phải áp dụng trạng thái giới hạn sử dụng với các tiêu chuẩn bề rộng vết nứt cho phép quy địnhtại Điều này.
 
@@ -2240,7 +2240,7 @@ Sức kháng ép trên ba gờ tựa của ống cống bê tông cốt thép t�
 
 Đối với cống lắp đặt theo chuẩn loại 1 (xem Bảng 14,15), các tải trọng D tính ở trên phải được nhân với hệ số lắp đặt bằng 1,10
 
-## _10.4.3.2 H� s� n�n_
+##### 10.4.3.2 Hệ số nền
 
 Trong hồ sơ thiết kế phải yêu cầu độ chặt tối thiểu quy định trong các Bảng 14 và 15.
 
@@ -2252,7 +2252,7 @@ Trong hồ sơ thiết kế phải yêu cầu độ chặt tối thiểu quy đ�
 
 **TCVN 11823 - 12:2017**
 
-## _10.4.3.2.1 Hệ số nền cho tải trọng đất đắp trên ống tròn_
+###### 10.4.3.2.1 Hệ số nền cho tải trọng đất đắp trên ống tròn
 
 Các hệ số nền cho tải trọng đất, BFE dùng cho ống cống tròn có đường kính liệt kê trong Bảng 18.
 
@@ -2269,7 +2269,7 @@ Các hệ số nền cho tải trọng đất, BFE dùng cho ống cống tròn 
 |1800|3,8|2,8|2,2|1,7|
 |3600|3,6|2,8|2,2|1,7|
 
-## _10.4.3.2.2 Hệ số nền cho tải trọng đất đối với vòm và cống ống ellip_
+###### 10.4.3.2.2 Hệ số nền cho tải trọng đất đối với vòm và cống ống ellip
 
 Phải tính hệ số nền cho lắp đặt vòm và ellip theo Phương trình sau:
 
@@ -2319,7 +2319,7 @@ p B c <br>q = 0,4 8 1 + 0,73p  (59)<br>Fe  H <br><!-- End of p
 
 - p = tỷ số hình chiếu, tỷ số của khoảng cách thẳng đứng tính từ đỉnh ngoài của ống đến mặt lớp lót nền với chiều cao phía ngoài thẳng đứng của ống,
 
-## _10.4.3.2.3. Các hệ số nền cho hoạt tải_
+###### 10.4.3.2.3. Các hệ số nền cho hoạt tải
 
 Các hệ số nền BFLL cho hoạt tải WL dùng cho cả ống tròn, vòm và ống ellip được lấy trị số qui định trong Bảng 20.  Đối với ống có đường kính không được liệt kê trong Bảng 20, có thể xác định hệ số nền theo cách nội suy.
 
@@ -2335,7 +2335,7 @@ Các hệ số nền BFLL cho hoạt tải WL dùng cho cả ống tròn, vòm v
 
 #### 10.4.4 Khai triển lưới cốt thép vòng bổ sung tại vùng chịu kéo
 
-## _10.4.4.1 L�ng c�t thép t�i thi�u_
+##### 10.4.4.1 Lồng cốt thép tối thiểu
 
 Thay cho việc phân tích chi tiết, khi bố trí cấu tạo lưới cốt thép vòng bổ sung ở vùng chịu kéo, thì diện tích của lồng cốt thép chủ không được nhỏ hơn 25 phần trăm của diện tích yêu cầu ở điểm có mômen cực đại.
 
@@ -2347,11 +2347,11 @@ Thay cho việc phân tích chi tiết, khi bố trí cấu tạo lưới cốt 
 
 **TCVN 11823 - 12:2017**
 
-## _10.4.4.2 Chi�u dài khai tri�n c�a lư�i c�t s i  hàn_
+##### 10.4.4.2 Chiều dài khai triển của lưới cốt s i  hàn
 
 Phải áp dụng qui định cuẩ Điều 11.2.5 Phần 5 bộ tiêu chuẩn này.
 
-## _10.4.4.3 Khai tri�n lư�i c�t thép vòng b� sung vùng ch!u kéo b�ng lư�i c�t s i tr�n hàn_
+##### 10.4.4.3 Khai triển lưới cốt thép vòng bổ sung vùng ch!u kéo bằng lưới cốt s i trơn hàn
 
 Chiều dài neo ở mỗi đầu của cuộn vòng không được nhỏ hơn:
 
@@ -2363,7 +2363,7 @@ Lưới sợi phải chứa không ít hơn 2 cốt dọc với khoảng cách �
 
 Điểm neo sâu dọc theo phía ngoài cùng của lưới sợi ít nhất phải đảm bảo một khoảng cách được xác định bởi góc ở tâm và vượt qua điểm tại đó lượng cốt thép được tiếp tục kéo dài không ít hơn hai lần diện tích yêu cầu chịu uốn.
 
-## _10.4.4.4 Khai tri�n lư�i c�t thép vòng b� sung vùng ch!u kéo b�ng các thanh có g�, s i thép có g� hay lư�i c�t s i có g�_
+##### 10.4.4.4 Khai triển lưới cốt thép vòng bổ sung vùng ch!u kéo bằng các thanh có gờ, s i thép có gờ hay lưới cốt s i có gờ
 
 Khi dùng các thanh có gờ, sợi có gờ hay lưới cốt sợi có gờ thì các thanh uốn tròn trong lưới cốt thép vòng bổ sung vùng chịu kéo phải thoả mãn các điều kiện sau:
 
@@ -2409,7 +2409,7 @@ Lực xung kích đối với kết cấu vùi phải theo qui định của Đi
 
 **11.2.2 Điều chỉnh tải trọng đất do sự làm việc tương tác đất - kết cấu**
 
-## _11.2.2.1 Trư�ng h p thi công theo phư�ng pháp l�p đ�t trư�c đ�p n�n và đào hào_
+##### 11.2.2.1 Trường h p thi công theo phương pháp l�p đặt trước đ�p nền và đào hào
 
 Thay cho việc phân tích chính xác, có thể tính toàn bộ tải trọng đất chưa nhân hệ số WE tác dụng lên cống như sau:
 
@@ -2488,7 +2488,7 @@ K vµ  '<br>µ Kµ   =0.1924 (min ®èi<br>víi mÆt vËt l iÖu h¹t kh«ng<br>
 
 **Hình 12 - Hệ số Cd dùng cho trường hợp thi công đào hào**
 
-## _11.2.2.2 Các bi�n pháp thi công khác_
+##### 11.2.2.2 Các biện pháp thi công khác
 
 Đối với các phương pháp thi công khác với biện pháp đắp nền hay đào hào cũng có thể được chiết giảm tải trọng tác dụng lên cống, bao gồm các phương pháp lắp đặt ống cống nhô cao trên mặt đất tự nhiên một phần, không nhô (0,0), nhô âm, hố dẫn và kích đẩy.
 
@@ -2526,11 +2526,11 @@ Khi mà nách của kết cấu liền khối được quy định vát 45<sup>0
 
 #### 11.4.3 Cốt thép tối thiểu
 
-## _11.4.3.1 K�t c�u đúc t�i ch"_
+##### 11.4.3.1 Kết cầu đúc tại ch"
 
 Cốt thép ở tất cả các mặt cắt chịu uốn, bao gồm mặt trong của tường, không được ít hơn quy định trong Điều 7.3.3.2 Phần 5 bộ tiêu chuẩn này. Cốt thép chịu co ngót và nhiệt độ phải được đặt gần mặt trong của tường và bản theo qui định cuả Điều 10.8 Phần 5 bộ tiêu chuẩn này.
 
-## _11.4.3.2 K�t c�u h�p đúc s#n_
+##### 11.4.3.2 Kết cầu hộp đúc s#n
 
 Ở tất cả các mặt chịu kéo uốn, diện tích cốt thép tối thiểu phải không được nhỏ hơn 0,002 lần diện tích nguyên của mặt cắt bê tông.
 
@@ -2741,7 +2741,7 @@ Trong trường hợp không có dữ liệu hiện trường tiêu chuẩn, mô
 
 #### 12.3.5 Sức kháng của vách ống cống
 
-## _12.3.5.1 T�ng quát_
+##### 12.3.5.1 Tổng quát
 
 Sức kháng tính toán chịu kéo của vách đối với lực đẩy, Rr, được tính như sau:
 
@@ -2771,7 +2771,7 @@ Phải kiểm soát cả giới hạn ứng biến kết hợp theo quy định 
 
 Nếu đánh giá khả năng mất ổn định cục bộ theo Điều 12.3.5.3 có kết quả tổng diện tích có hiệu bị giảm, thì diện tích có hiệu sẽ được sử dụng trong việc đánh giá sức kháng tính toán.
 
-## _12.3.5.1 $n đ!nh o�n_
+##### 12.3.5.1 $n đ!nh oằn
 
 Phải kiểm soát ổn định oằn đối với vách ống cống. Nếu fcr < Fu thì phải tính lại trị số Rr theo giá trị fcr thay cho Fu.
 
@@ -2818,13 +2818,13 @@ Rw = 1− ,03 3 hh w (73)<br><!-- End of picture text -->
 
 - I **=** mô men quán tính (mm<sup>4</sup> /mm)
 
-## _12.3.5.3 S�c kháng o�n c�c b� c�a vách �ng_
+##### 12.3.5.3 Sức kháng oằn cục bộ của vách ống
 
-## _12.3.5.3.1 Tổng quát_
+###### 12.3.5.3.1 Tổng quát
 
 Các chi tiết của vách ống cống có gờ tăng cứng bao ngoài được thiết kế để chống oằn cục bộ theo các quy định sau đây.
 
-## _12.3.5.3.2 Mô hình tính  vách của ống định dạng_
+###### 12.3.5.3.2 Mô hình tính  vách của ống định dạng
 
 Để xác định sức kháng oằn, vách ống sẽ được mô hình hóa thành các chi tiết thẳng. Mỗi chi tiết được định một bề rộng dựa trên khoảng cách tịnh giữa các chi tiết liền kề và bề dày dựa trên bề dày ở tim của chi tiết. Xem hình 13 mô tả mô hình tính cho một vách có gờ điển hình của ống.
 
@@ -2838,7 +2838,7 @@ Các chi tiết của vách ống cống có gờ tăng cứng bao ngoài đư�
 
 **Hình 13 -  Mặt cắt ngang thực tế và mô hình tính của vách ống có gờ**
 
-## _12.3.5.3.3 Độ mảnh và bề rộng có hiệu_
+###### 12.3.5.3.3 Độ mảnh và bề rộng có hiệu
 
 Bề rộng hữu hiệu của từng cấu kiện cho ổn định oằn được xác định như sau:
 
@@ -2889,9 +2889,9 @@ Aeff = ∑ ( w − be ) t (77)<br>ω<br><!-- End of picture text -->
 
 - Ag **=** diện tích mặt cắt nguyên của vách ống trên đơn vị chiều dài (mm<sup>2</sup> /mm)
 
-## _12.3.5.4  %ng  bi�n k�t h p_
+##### 12.3.5.4  %ng  biến kết h p
 
-## _12.3.5.4.1 Tổng quát_
+###### 12.3.5.4.1 Tổng quát
 
 Tổng ứng biến tính toán nén trong vách ống do lực nén và uốn kết hợp không được vượt quá giới hạn ứng biến nén tổng hợp, εcu, xác định như sau :
 
@@ -2928,7 +2928,7 @@ Tổng ứng biến kéo tính toán trong vách ống cống do lực nén và 
 
 - εyt **=** giới hạn ứng biến kéo sử dụng trong Bảng 21 (mm/mm)
 
-## _12.3.5.4.2 ứng biến dạng uốn_
+###### 12.3.5.4.2 ứng biến dạng uốn
 
 Trong trường hợp không có phân tích chi tiết hơn, ứng biến uốn có thể được tính toán dựa trên quan hệ thực nghiệm giữa biến dạng và độ võng được lấy như sau :
 

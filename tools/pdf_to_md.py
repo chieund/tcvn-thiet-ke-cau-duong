@@ -52,12 +52,64 @@ def normalize_headings(md: str) -> str:
     for line in md.splitlines():
         m = HEADING.match(line)
         if m:
-            text = m.group(1).replace("**", "").strip()
+            text = m.group(1).replace("**", "").strip().strip("_").strip()
             c = CLAUSE.match(text)
             level = min(6, 1 + c.group(1).count(".") + 1) if c else 2
             line = "#" * level + " " + text
         out.append(line.rstrip())
     return re.sub(r"\n{3,}", "\n\n", "\n".join(out)).strip()
+
+
+BAD = re.compile(r"[\x00-\x08\x0b-\x1f�]")
+TOKEN = re.compile(r"[^\s*_|`<>]*�[^\s*_|`<>]*")
+
+
+def page_fix_pairs(page, fixes: dict) -> list[tuple[str, str]]:
+    """Các cặp (từ lỗi, từ đúng) theo thứ tự xuất hiện trên trang.
+
+    Từ lỗi viết với U+FFFD thay cho mỗi ký tự hỏng, giống cách pymupdf4llm xuất ra.
+    """
+    if not fixes:
+        return []
+    by_name: dict[str, list[str]] = {}
+    for x in page.get_fonts(full=True):
+        by_name.setdefault(x[3].split("+")[-1], []).append(str(x[0]))
+    pairs = []
+    for b in page.get_text("dict")["blocks"]:
+        for l in b.get("lines", []):
+            raw, good = [], []
+            for s in l["spans"]:
+                t = s["text"]
+                if not BAD.search(t):
+                    raw.append(t); good.append(t)
+                    continue
+                codes = {hex(ord(c)) for c in BAD.findall(t)}
+                table = next((fixes[x] for x in by_name.get(s["font"], [])
+                              if x in fixes and codes <= fixes[x].keys()), None)
+                if table is None:  # thiếu mã: lấy bảng phủ nhiều nhất
+                    cands = [fixes[x] for x in by_name.get(s["font"], []) if x in fixes]
+                    table = max(cands, key=lambda m: len(codes & m.keys()), default={})
+                raw.append(BAD.sub("�", t))
+                good.append("".join(table.get(hex(ord(c)), "�") if BAD.match(c) else c
+                                    for c in t))
+            r, g = "".join(raw), "".join(good)
+            for m in TOKEN.finditer(r):
+                pairs.append((m.group(0), g[m.start():m.end()]))
+    return pairs
+
+
+def apply_fixes(md: str, pairs: list[tuple[str, str]], fallback: dict[str, str]) -> str:
+    queue = list(pairs)
+
+    def repl(m: re.Match) -> str:
+        t = m.group(0)
+        for i, (bad, good) in enumerate(queue):
+            if bad == t:
+                del queue[i]
+                return good
+        return fallback.get(t, t)
+
+    return TOKEN.sub(repl, md)
 
 
 def printed_page_ok(text: str, printed: int) -> bool:
@@ -76,23 +128,35 @@ def convert(std_id: str) -> int:
               file=sys.stderr)
         return 1
     out.mkdir(exist_ok=True)
+    fx = REPO / std_id / "font-fixes.json"
+    fixes = json.loads(fx.read_text(encoding="utf-8"))["files"] if fx.is_file() else {}
     for p in man["parts"]:
         pdf = src / p["file"]
         doc = pymupdf.open(pdf)
         chunks = [HEADER.format(code=man["standard"], part=p["part"], title=p["title"],
                                 pdf=p["file"], pages=len(doc), offset=offset,
-                                url=man["release_base_url"] + p["file"])]
+                                url=man["base_url"] + p["file"])]
         mismatch = [i + 1 for i, pg in enumerate(doc)
                     if not printed_page_ok(pg.get_text(), i + 1 + offset)]
+        file_fixes = fixes.get(p["file"], {})
+        page_pairs = [page_fix_pairs(pg, file_fixes) for pg in doc]
+        seen: dict[str, set[str]] = {}
+        for bad, good in (x for pp in page_pairs for x in pp):
+            seen.setdefault(bad, set()).add(good)
+        fallback = {b: next(iter(g)) for b, g in seen.items() if len(g) == 1}
         pages = pymupdf4llm.to_markdown(doc, page_chunks=True, show_progress=False)
+        left = 0
         for i, chunk in enumerate(pages):
             printed = i + 1 + offset
+            text = apply_fixes(BAD.sub("�", chunk["text"]), page_pairs[i], fallback)
+            left += text.count("�")
             chunks.append(f"\n---\n\n〔Trang in {printed} · PDF {i + 1}〕\n\n"
-                          f"{normalize_headings(chunk['text'])}\n")
+                          f"{normalize_headings(text)}\n")
         dst = out / (pdf.stem + ".md")
         dst.write_text("".join(chunks), encoding="utf-8")
         note = (f"  (không thấy số trang in ở PDF {mismatch[:6]}{'…' if len(mismatch) > 6 else ''})"
                 if mismatch else "")
+        note += f"  [còn {left} ký tự lỗi font]" if left else ""
         print(f"{dst.relative_to(REPO)}  {len(doc)} trang{note}")
     return 0
 

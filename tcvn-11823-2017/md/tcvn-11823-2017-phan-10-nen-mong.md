@@ -5,7 +5,7 @@
 > công thức bị vỡ khi trích text (dấu căn, chỉ số, phân số).
 > Trước khi trích dẫn số liệu: mở đúng trang trong PDF gốc để đọc lại.
 >
-> PDF gốc: `tcvn-11823-2017-phan-10-nen-mong.pdf` (150 trang) — https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/releases/download/tcvn-11823-2017/tcvn-11823-2017-phan-10-nen-mong.pdf
+> PDF gốc: `tcvn-11823-2017-phan-10-nen-mong.pdf` (150 trang) — https://chieund.github.io/tieu-chuan-cau-duong-viet-nam/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-10-nen-mong.pdf
 > Quy đổi: trang in = trang PDF + 1. Dấu `〔Trang in N · PDF M〕` đánh dấu đầu mỗi trang.
 
 ---
@@ -681,7 +681,7 @@ Xác định các đặc trưng của đá dùng cho thiết kế phải xét đ
 
 #### 4.6.2 Sức kháng của đất
 
-## _4.6.2.1 Khái quát_
+##### 4.6.2.1 Khái quát
 
 Lựa chọn sức kháng cắt của đất, phải xem xét tối thiểu các điều kiện sau:
 
@@ -693,7 +693,7 @@ Lựa chọn sức kháng cắt của đất, phải xem xét tối thiểu các
 
 - Tác dụng của trình tự thi công.
 
-## _4.6.2.2 S�c kháng c�t không thoát nư�c c�a đ�t dính_
+##### 4.6.2.2 Sức kháng cắt không thoát nước của đất dính
 
 Khi có thể, nên tiến hành thí nghiệm trong phòng mẫu thu thập các chỉ tiêu cố kết không thoát nước (CU) và không cố kết không thoát nước (UU) để xác định sức kháng chịu cắt không thoát nước, Su là sự bổ sung cần thiết cho các trị số xác định bằng thí nghiệm tại hiện trường. Nếu việc lấy mẫu nguyên dạng dùng cho thí nghiệm trong phòng gặp khó khăn thì có thể dùng kết quả thí nghiệm tại hiện trường. Đối với các địa tầng có lớp đất dính với chiều dày lớn, thì nên xây dựng biên dạng của Su là hàm số của chiều sâu để chắc chắn có được qui luật ứng suất của lớp đất và các đặc trưng của nó.
 
@@ -705,11 +705,11 @@ Khi có thể, nên tiến hành thí nghiệm trong phòng mẫu thu thập cá
 
 **TCVN 11823 - 10: 2017**
 
-## _4.6.2.3 S�c kháng c�t thoát nư�c c�a đ�t dính_
+##### 4.6.2.3 Sức kháng cắt thoát nước của đất dính
 
 Các thông số cường độ ứng suất có hiệu trong dài hạn, c<sup>’</sup> và φ<sup>’</sup> f<sup>của đất sét được đánh giá bằng</sup> hộp thí nghiệm cắt chậm trực tiếp cố kết thoát nước, thí nghiệm cố kết thoát nước 3 trục (CD) hoặc thí nghiệm cố kết không thoát nước 3 trục (CU) cùng với đo áp lực lỗ rỗng. Khi thí nghiệm trong phòng, tốc độ cắt phải đủ chậm để đảm bảo hoàn toàn phá hủy áp lực dư lỗ rỗng trong thí nghiệm thoát nước, còn trong thí nghiệm không thoát nước tạo ra cân bằng áp lực lỗ rỗng trên toàn bộ mẫu.
 
-## _4.6.2.4 S�c kháng c�t thoát nư�c c�a đ�t r�i_
+##### 4.6.2.4 Sức kháng cắt thoát nước của đất rời
 
 Góc ma sát thoát nước của đất hạt rời sẽ được xác định nhờ tương quan kết quả thí nghiệm xuyên tiêu chuẩn SPT, CPT hoặc các thí nghiệm hiện trường khác. Thí nghiệm kháng cắt trong phòng thí nghiệm trên các mẫu nguyên dạng nếu có thể nhận được, hoặc các mẫu tái tạo do bị hỏng cũng có thể được dùng để xác định sức kháng cắt của đất rời.
 
@@ -1132,7 +1132,7 @@ Móng phải được thiết kế theo trạng thái giới hạn đặc biệt
 
 ### 5.5 CÁC HỆ SỐ SỨC KHÁNG
 
-## _5.5.1 Tr�ng thái gi�i h�n s� d�ng_
+#### 5.5.1 Tr�ng thái giới h�n s� dụng
 
 Hệ số sức kháng khi thiết kế theo trạng thái giới hạn sử dụng phải lấy bằng 1,0 trừ trường hợp tính ổn định tổng thể như qui định trong Điều 6.2.3 Phần 11 bộ tiêu chuẩn này.
 
@@ -1140,13 +1140,13 @@ Dùng hệ số sức kháng bằng 1,0 để đánh giá khả năng của món
 
 #### 5.5.2 Trạng thái giới hạn cường độ
 
-## _5.5.2.1 T�ng quát_
+##### 5.5.2.1 Tổng quát
 
 Các hệ số sức kháng cho các loại nền móng khác nhau theo trạng thái giới cường độ sẽ được lấy theo qui định ở các Điều 5.5.2.2, 5.5.2.3 và 5.5.2.4 trừ khi có các giá trị qui định khác..
 
 Khả năng chịu lực của móng sau xói do lũ thiết kế phải có khả năng chịu lực thích hợp với các hệ số sức kháng như qui định tại Điều này.
 
-## _5.5.2.2 Móng nông_
+##### 5.5.2.2 Móng nông
 
 Hệ số sức kháng qui định trong Bảng 8 dùng để thiết kế trạng thái giới hạn cường độ cho móng nông với các ngoại lệ xét đến sai khác cho phép của thi công và các điều kiện cụ thể của hiện trường trong Điều 10.5.5.2
 
@@ -1174,7 +1174,7 @@ Hệ số sức kháng qui định trong Bảng 8 dùng để thiết kế trạ
 ||Đất trênđất<br>|0.90|
 ||φ ep<br>Thànhphầnáplực đất bị động của sứckháng trượt|0.50|
 
-## _5.5.2.3 C�c đóng_
+##### 5.5.2.3 Cọc đóng
 
 Các hệ số sức kháng được lấy theo Bảng 9 tùy theo phương pháp dùng để xác định tiêu chí đóng cọc cần thiết để đạt được sức chịu lực dọc trục danh định theo yêu cầu của cọc.
 
@@ -1224,7 +1224,7 @@ Chú ý rằng vị trí địa chất được qui định ở đây có thể 
 |Các trạng thái<br>giới hạn kết cấu|Cọc thép    -         Xem quiđịnhở Điều 5.4.2 Phần 6 bộtiêu  chuẩ<br>Cọc bê tông cốt thép -  Xem quiđịnhở điều 5.4.2.1 Phần 5 bộtiê<br>này|n này<br>u chuẩn|
 |Phân tích khả<br>năngđóng cọc<br>φda|Cọc thép                                   Xem quiđịnhở Điều 5.4.2 Phần 6<br>Cọc bê tông cốt thép                Xem quiđịnhở điều 5.4.2.1 Phần<br>Trong cácđiều quiđịnh trên giá trị φ được gắn với sức kháng<br>trìnhđóng cọc.|<br>5<br>trong quá|
 
-## _5.5.2.4 C�c khoan nh�i_
+##### 5.5.2.4 Cọc khoan nhồi
 
 Hệ số sức kháng phải được lựa chọn tùy theo phương pháp xác định sức kháng danh định của cọc. Khi lựa chọn hệ số sức kháng cho cọc khoan trong đất sét và các loại đất được hình thành dễ bị xáo trộn cần phải chú ý xem xét đến các kinh nghiệm địa phương về kiến tạo địa chất cũng như thực tế đã thi công.
 
@@ -1270,7 +1270,7 @@ Số lượng thí nghiệm tĩnh phải thực hiện để điều chỉnh h�
 |Thửtải tĩnh (Chịu nén) φload|Tất cả|các loạiđất|0.70|
 |Thửtải tĩnh (Chịu nhổ)φupload|Tất cả|các loạiđất|0.60|
 
-## _5.5.2.5 C�c siêu nh�_
+##### 5.5.2.5 Cọc siêu nhỏ
 
 Hệ số sức kháng được lựa chọn các giá trị qui định trong Bảng 11 tùy theo phương pháp xác định sức kháng dọc trục danh định của cọc. Đối với các cọc trong vùng đất có tiềm ẩn từ biến, đất có độ dẻo lớn, đá mềm hoặc các loại đất có đặc tính hiếm khác, thì hệ số sức kháng trong Bảng 11 giảm đi 20% để phản ánh độ tin cậy thiết kế cao hơn.
 
@@ -1307,11 +1307,11 @@ Hệ số sức kháng được lựa chọn các giá trị qui định trong B
 
 #### 5.5.3 Trạng thái giới hạn đặc biệt
 
-## _5.5.3.1 T�ng quát_
+##### 5.5.3.1 Tổng quát
 
 Thiết kế nền móng ở trạng thái giới hạn đặc biệt phải đảm bảo cho kết cấu không đổ sập và đảm bảo an toàn tính mạng của người sử dụng.
 
-## _5.5.3.2 Xói_
+##### 5.5.3.2 Xói
 
 Thiết kế nền móng phải có được sức kháng danh định sau xói do lũ tính toán kiểm tra theo các Điều 6.4.4.2 Phần 2 bộ tiêu chuẩn này và 7.5 Phần 3 bộ tiêu chuẩn này và đảm bảo có sức kháng sau xói chịu được tải trọng tổ hợp cường độ không có hệ số và các hệ số sức kháng bằng. Với sức kháng chịu nhổ của cọc và cọc khoan, hệ số sức kháng lấy bằng 0,8 hoặc nhỏ hơn.
 
@@ -1325,7 +1325,7 @@ Thiết kế nền móng phải có được sức kháng danh định sau xói 
 
 Kết cấu móng không chỉ tính với các loại tải trọng đặt trên kết cấu mà bất cứ loại tải trọng va do vật trôi nào xảy ra trong lũ.
 
-## _5.5.3.3 Các tr�ng thái gi�i h�n đ�c bi�t khác._
+##### 5.5.3.3 Các trọng thái giới h�n đặc biệt khác.
 
 Hệ số sức kháng cho trạng thái giới hạn đặc biệt khác bao gồm thiết kế móng chịu động đất, lực va trôi do tàu thủy, xe cộ, sẽ lấy bằng 1,0. Trong trường hợp xét sức kháng chịu nhổ của cọc, cọc khoan, hệ số sức kháng lấy bằng 0,8 hoặc nhỏ hơn.
 
@@ -1431,7 +1431,7 @@ Khi tính lún tức thời dùng tải trọng theo tổ hợp trạng thái gi
 
 #### 6.2.4 Tính lún
 
-## _6.2.4.1 T�ng quát_
+##### 6.2.4.1 Tổng quát
 
 Tính lún theo các phương pháp tính dựa trên số liệu thí nghiệm trong phòng hoặc thí nghiệm tại hiện trường hoặc cả hai. Các thông số của đất dùng cho tính toán nên được chọn sao cho  phản ánh được quá trình chịu tải của đất, trình tự thi công và hiệu ứng của sự phân tầng các lớp đất.
 
@@ -1469,7 +1469,7 @@ Sự phân bố ứng suất thẳng đứng tăng lên trong phạm vi móng h�
 
 **vô hạn và móng vuông chỉnh lý theo Sowers (1979)**
 
-## _6.2.4.2 Lún c�a móng trên đ�t r�i_
+##### 6.2.4.2 Lún của móng trên đất rời
 
 Lún của móng nông trên đất rời sẽ được xác định như là một hàm số của bề rộng có hiệu của móng và phải xét đến hiệu ứng của hình dạng móng và sự phân tầng của đất đá theo chiều sâu.
 
@@ -1545,7 +1545,7 @@ Trong Hình 5, N1 phải được lấy bằng N160 là sức kháng xuyên tiê
 
 **Hình 5 - Chỉ số khả năng chịu ép theo tương quan với chỉ số SPT đã hiệu chỉnh**
 
-## _6.2.4.3 Lún c�a móng trên đ�t dính_
+##### 6.2.4.3 Lún của móng trên đất dính
 
 Móng đặt trên nền mà đất dính nằm trong vùng ảnh hưởng ứng suất thì phải xét đến độ lún cố kết. Lún đàn hồi và lún thứ cấp cũng sẽ được xem xét tùy theo thời điểm và trình tự đặt tải thi công và sự chênh lệch độ lún cho phép.
 
@@ -1667,7 +1667,7 @@ cαε = Chỉ số nén thứ cấp điều chỉnh lấy từ kết quả thí 
 
 ## Hình 9 - Số phần trăm của lún cố kết là hàm số của hệ số thời gian, T, (theo EPRI, 1983)
 
-## _6.2.4.4 Lún c�a móng trên n�n đá_
+##### 6.2.4.4 Lún của móng trên nền đá
 
 Đối với móng đặt trên nền đá loại từ trung bình tới rất tốt theo hệ thống phân loại nền đá (RMR) và thiết kế theo các qui định của điều khoản này thì có thể giả thiết độ lún đàn hồi có trị số nhỏ hơn 15mm. Nếu với trị số lún này không chấp nhận được hoặc đá không đủ chịu thì cần tính độ lún đàn hồi của nền dựa trên các đặc trưng của khối đá.
 
@@ -1714,7 +1714,7 @@ Phải kiểm soát ổn định tổng thể của móng nông với tổ hợp
 
 #### 6.2.6 Ứng suất chịu tải ở trạng thái giới hạn sử dụng
 
-## _6.2.6.1 Các giá tr� gi�i h�n s�c kháng c�a n�n � tr�ng thái gi�i h�n s� d�ng_
+##### 6.2.6.1 Các giá trị giới h�n sức kháng của nền ở trọng thái giới h�n s� dụng
 
 Khi thiết kế cầu nhỏ, không có những số liệu khảo sát địa chất đủ chi tiết, có thể sử dụng các số liệu cho trong Bảng 14 để khống chế ứng suất đáy móng chịu lực ở trạng thái giới hạn sử dụng. CHÚ THÍCH **:**
 
@@ -1750,7 +1750,7 @@ Các giá trị ứng này là để giới hạn độ lún dưới 25mm và ch
 |Sét vô cơ đồng nhất, sét cát hay sét bùn (CL, CH )|Trung bình-chặt<br>xốp rời|0,19-0,29<br>0,048- 0,0960.|0,19<br>0,048|
 |Bùn vô cơ,bùn sét hoặc bùn cát, cát hạt nhỏpha sét trầm<br>tích  (ML, MH )|sệt quánh tới<br>cứng<br>sệt trung bình<br>tới sệt quánh<br>Mềm|0,19-0,38<br>0,096- 0,29<br>0,048-0,096|0,29<br>0,14<br>0,048|
 
-## _6.2.6.2 Phương pháp bán th�c nghi�m xác đ�nh s�c kháng n�n_
+##### 6.2.6.2 Phương pháp bán thực nghiệm xác định sức kháng nền
 
 Sức kháng của nền đá sẽ được xác định bằng cách dùng tương quan thực nghiệm theo hệ thống phân loại nền đá RMR.
 
@@ -1770,7 +1770,7 @@ cường độ nén nở hông của đá hay sức kháng danh định của b�
 
 #### 6.3.1 Sức kháng nén của nền đất
 
-## _6.3.1.1 T�ng quát_
+##### 6.3.1.1 Tổng quát
 
 Sức kháng nén của nền đất dưới móng nông được xác định dựa trên cao độ dự kiến mực nước ngầm cao nhất ở vị trí đặt móng.
 
@@ -1785,7 +1785,7 @@ Trong đó:
 
 Khi có tải trọng lệch tâm thì dùng các kích thước móng có hiệu L’ và B’ theo qui định trong Điều 6.1.3 thay cho các kích thước thực của móng L và B trong tất cả các Phương trình, Bảng và Hình vẽ liên quan đến sức kháng.
 
-## _6.3.1.2 Xác đ�nh s�c kháng nén c�a n�n theo lý thuy�t_
+##### 6.3.1.2 Xác định sức kháng nén của nền theo lý thuyết
 
 ###### 6.3.1.2.1 Phương trình cơ sở
 
@@ -1917,7 +1917,7 @@ C*= 0,67c                                                                       
 
 φ* = tan<sup>-1</sup> (0,67tan Фf ) (38)
 
-## _Trong đó :_
+## Trong đó :
 
 C* =   Cường độ dính của đất với ứng suất có hiệu chiết giảm cho chịu cắt chọc thủng (MPa) φ*= Góc ma sát với ứng suất chiết giảm có hiệu cho chịu cắt chọc thủng (độ)
 
@@ -2045,7 +2045,7 @@ Khi móng đặt trên nền 2 lớp đất chịu tải thoát nước, sức k
 <!-- Start of picture text -->
 '   B   '  H <br>q n = q 2 +  1  cotφ1'  e 21+   L    K tanφ1   B   −  1  c 1' cotφ1' (46)<br>  K 1   K <br>K 1− sin22 φ1 '' (47)<br>= 1+sin φ1<br><!-- End of picture text -->
 
-## _Trong đó_
+## Trong đó
 
 c’1= Sức kháng cắt của lớp đất phía trên như miêu tả ở Hình 12 (MPa)
 
@@ -2053,7 +2053,7 @@ q2  = Sức kháng nén danh định của đất dưới móng giả định c�
 
 ' φ1<sup>= góc ma sát trong với ứng suất có hiệu của lớp đất phía trên (độ).</sup>
 
-## _6.3.1.3  Các phương pháp bán th�c nghi�m_
+##### 6.3.1.3  Các phương pháp bán thực nghiệm
 
 Sức kháng nén danh định của đất dưới móng có thể xác định dựa trên kết quả thí nghiệm tại chỗ hoặc bằng quan sát sức kháng của các lớp đất tương tự. Việc sử dụng thí nghiệm tại chỗ và sự thể hiện của kết quả thí nghiệm cần phải xem xét cả kinh nghiệm tại chỗ. Các thí nghiệm tại chỗ sau có thể được dùng:
 
@@ -2090,7 +2090,7 @@ Trong đó :
 
 Cwq, Cwγ = Các hệ số điều chỉnh xét đến vị trí mực nước ngầm như qui định trong Bảng 18 Df = Chiều sâu đặt móng tính đến đáy móng (mm)
 
-## _6.3.1.4 Thí nghi�m bàn nén_
+##### 6.3.1.4 Thí nghiệm bàn nén
 
 Sức kháng nén danh định có thể được xác định bằng phương pháp thí nghiệm bàn nén, miễn là tiến hành khảo sát thích hợp để có thể xác định mặt cắt phân tầng lớp đất dưới móng. Thí nghiệm bàn nén cần thực hiện theo qui định AASHTO T235 Và ASTM D 1194.
 
@@ -2098,7 +2098,7 @@ Việc xác định sức kháng danh định chịu nén từ kết quả thí 
 
 #### 6.3.2 Sức kháng nén của đá
 
-## _6.3.2.1 T�ng quát_
+##### 6.3.2.1 Tổng quát
 
 Các phương pháp dùng để thiết kế móng trên nền đá phải xem xét tình trạng của nền đá, hướng và sự không liên tục cũng như mức độ phong hóa của nền đá và các mặt cắt lớp đá khác tương tự như lớp đá tại vị trí xem xét.
 
@@ -2106,7 +2106,7 @@ Các phương pháp dùng để thiết kế móng trên nền đá phải xem x
 
 Người thiết kế đánh giá độ bền chắc của nền đá bằng cả tính chất tự nhiên của đá nguyên dạng và hướng phân mảng, tình trạng không liên tục của toàn bộ nền đá. Khi không đánh giá độ bền chắc của nền đá được bằng kỹ thuật thì độ bền chắc của nền đá sẽ được đánh giá theo phân loại nền đá RMR (xem Phụ lục C).
 
-## _6.3.2.2 Các phương pháp bán th�c nghi�m_
+##### 6.3.2.2 Các phương pháp bán thực nghiệm
 
 Sức kháng chịu nén danh định của nền đá nên xác định bằng đối chiếu thực nghiệm với hệ thống phân loại nền đá RMR. Các kinh nghiệm địa phương cần được xem xét khi sử dụng phương pháp này.
 
@@ -2120,11 +2120,11 @@ Sức kháng chịu nén danh định của nền đá nên xác định bằng 
 
 **TCVN 11823 - 10: 2017**
 
-## _6.3.2.3 Phương pháp gi�i tích_
+##### 6.3.2.3 Phương pháp giải tích
 
 Sức kháng chịu nén danh định của nền đá được xác định bằng các nguyên lý cơ học đá đã được xác lập dựa trên các thông số sức kháng của khối đá. Ảnh hưởng của mức độ không liên tục của nền đá tới dạng thức phá hoại của nền đá sẽ được xem xét.
 
-## _6.3.2.4 Th� t�i_
+##### 6.3.2.4 Th� tải
 
 Khi có điều kiện thích hợp, có thể dùng phương pháp thử tải để xác định sức kháng chịu nén danh định của móng trên đá.
 
@@ -2306,11 +2306,11 @@ Việc thiết kế cọc phải chú trọng giải quyết những vấn đề
 
 #### 7.1.6 Xác định tải trọng cọc
 
-## _7.1.6.1 T�ng quát_
+##### 7.1.6.1 Tổng quát
 
 Các tải trọng và hệ số tải trọng được dùng để thiết kế móng cọc sẽ phải theo qui định ở Phần 3 bộ tiêu chuẩn này. Các giả thiết tính toán để xác định tải trọng riêng biệt của các cọc được qui định ở Phần 4 bộ tiêu chuẩn này.
 
-## _7.1.6.2 L�c kéo xu�ng_
+##### 7.1.6.2 Lực kéo xuống
 
 Xác định tải trọng kéo xuống do sức kháng ma sát âm theo các qui định của Điều 10.8 Phần 3 bộ tiêu chuẩn này.
 
@@ -2328,11 +2328,11 @@ Sức kháng danh định của cọc để đủ khả năng chịu lực tác 
 
 **TCVN 11823 - 10: 2017**
 
-## _7.1.6.3 L�c nh� do đ�t trương n�_
+##### 7.1.6.3 Lực nhổ do đất trương nở
 
 Cọc được đóng vào đất trương nở sẽ phải đạt tới độ sâu vào lớp đất có độ ẩm ổn định để có thể có đủ lực neo chống lại sự nhổ lên. Phải hoạch định một khoảng không bên dưới bệ cọc hoặc dầm nối các cọc đến mặt đất đủ cho lực kéo nhổ do đất trương nở tạo ra.
 
-## _7.1.6.4 K�t c�u li�n k�_
+##### 7.1.6.4 Kết cấu liền kề
 
 Khi kết cấu móng cọc được đặt ở gần các kết cấu hiện có, cần phải xem xét ảnh hưởng của các kết cấu hiện có tới tính chất của kết cấu móng mới xây dựng và ảnh hưởng của móng mới tới móng hiện có bao gồm tác động của chấn động do đóng cọc.
 
@@ -2358,7 +2358,7 @@ Các lực mất cân bằng ngang gây ra mất ổn định tổng thể hoặ
 
 #### 7.2.3 Tính lún
 
-## _7.2.3.1 Móng tương đương_
+##### 7.2.3.1 Móng tương đương
 
 Để tính lún của một nhóm cọc sẽ giả thiết rằng tải trọng tác dụng trên một móng tương đương theo độ sâu cọc đóng vào trong đất chịu lực như qui định trong Hình 15 và 16.
 
@@ -2396,7 +2396,7 @@ Khi dùng móng tương đương cho móng cọc không áp dụng chiết giả
 
 **HÌnh 16 - Vị trí móng tương đương theo Duncan và Buchignani (1976)**
 
-## _7.2.3.2 Tính đ� lún c�a nhóm c�c trong đ�t dính_
+##### 7.2.3.2 Tính độ lún của nhóm cọc trong đất dính
 
 Dùng phương pháp xác định độ lún của móng nông để tính độ lún của nhóm cọc trong đất dính theo mô hình qui đổi ra móng tương đương như miêu tả trong Hình 15 và 16.
 
@@ -2464,7 +2464,7 @@ Hiệu ứng tương tác của nhóm cọc cần được xem xét khi đánh g
 
 **TCVN 11823 - 10: 2017**
 
-## _B�ng 21 - H� s� Pm xét đ�n s� �nh hư�ng c�n ngang c�a hàng nhi�u c�c_
+## Bảng 21 - Hệ số Pm xét đến sự ảnh hưởng cản ngang của hàng nhiều cọc
 
 |**Khoảng cách giữa các tim**||**Hệ số **|**Pm**|
 |---|---|---|---|
@@ -2526,15 +2526,15 @@ Khi thiết kế theo trạng thái giới hạn cường độ, những vấn �
 
 #### 7.3.2 Cọc tựa trên đá
 
-## _7.3.2.1 T�ng quát_
+##### 7.3.2.1 Tổng quát
 
 Như áp dụng đối với sức kháng nén cọc, điều khoản này phải được xem xét áp dụng cho đá mềm, đá cứng và đất rất cứng như sét lẫn cuội mà chúng tạo cho cọc có sức kháng ép rất lớn với chiều sâu cọc xuyên rất nhỏ.
 
-## _7.3.2.2 C�c đóng vào đá m�m_
+##### 7.3.2.2 Cọc đóng vào đá mềm
 
 Khi đá mềm có thể đóng xuyên cọc, thì việc thiết kế cọc xử lý như đối với đất theo qui định ở Điều 7.3.8.
 
-## _7.3.2.3 C�c đóng vào đá c�ng_
+##### 7.3.2.3 Cọc đóng vào đá cứng
 
 Sức kháng danh định của cọc đóng trên đá cứng, mũi cọc ngậm vào trong đá nhỏ sẽ bị khống chế bởi trạng thái giới hạn kết cấu. Sức kháng danh định của cọc thép không được vượt quá giá trị lấy theo Điều 9.4.1 Phần 6 bộ tiêu chuẩn này với hệ số sức kháng qui định trong Điều 5.4.2 và Điều 15 Phần 6 bộ tiêu chuẩn này với các điều kiện sử dụng của cọc đóng. Phải qui định tiêu chuẩn chấp thuận cho cọc đóng để ngăn ngừa sự hư hỏng cọc. Nên có đo động để quan trắc sự hư hỏng cọc.
 
@@ -2544,7 +2544,7 @@ Các thông tin về điều kiện địa chất cùng với phương pháp gi�
 
 #### 7.3.4 Sự thay đổi sức kháng dọc trục danh định sau khi đóng cọc.
 
-## _7.3.4.1 T�ng quát_
+##### 7.3.4.1 Tổng quát
 
 Cần phải xem xét khả năng thay đổi sức kháng dọc trục danh định của cọc sau khi kết thúc công việc thi công cọc. Cần xem xét đến hiệu ứng hóa mềm hoặc ép chặt của đất khi xác định sức
 
@@ -2558,11 +2558,11 @@ Cần phải xem xét khả năng thay đổi sức kháng dọc trục danh đ�
 
 kháng dọc trục danh định của cọc khi hạ vào các lớp đất có hiện tượng nêu trên.
 
-## _7.3.4.2 Thay đ�i s�c kháng c�c do đ�t b� hóa m�m_
+##### 7.3.4.2 Thay đổi sức kháng cọc do đất bị hóa mềm
 
 Sự hóa mềm của đất khi đóng cọc làm giảm sức kháng dọc trục danh định của cọc theo đất nền. Nếu đất ở vị trí cọc có khả năng hóa mềm thì đợi sau một thời gian đủ cho việc hóa mềm hồi phục phải tiến hành thử cọc bằng đóng vỗ lại cọc.
 
-## _7.3.4.3 Thay đ�i s�c kháng c�c do đ�t b� nén ch�t_
+##### 7.3.4.3 Thay đổi sức kháng cọc do đất bị nén chặt
 
 Sự nén chặt của đất khi đóng cọc làm tăng sức kháng dọc trục danh định của cọc. Khi xét đến tình trạng nén chặt của đất làm tăng sức kháng của cọc thì phải đánh giá sức kháng cọc do ảnh hưởng sự nén chặt đất bằng cách thử cọc đóng vỗ lại cọc sau thời gian nghỉ phù hợp với từng loại đất.
 
@@ -2594,11 +2594,11 @@ tính toán tác dụng kể cả lực kéo xuống, thì kết cấu cần đ�
 
 #### 7.3.8 Xác định sức kháng chịu nén danh định theo đất nền của cọc
 
-## _7.3.8.1 T�ng quát_
+##### 7.3.8.1 Tổng quát
 
 Sức kháng chiụ nén danh định của cọc nên được xác minh lại tại hiện trường trong quá trình hạ cọc, thử tĩnh, thử động, phương pháp phương trình sóng hoặc công thức động. Lựa chọn hệ số sức kháng cho thiết kế dựa vào phương pháp tiến hành xác minh sức kháng chiụ nén của cọc tại hiện trường như qui định ở Điều 5.5.2.3. Cọc đóng thử phải được đóng tới độ chối với số nhát búa tối thiểu xác định từ kết quả thử tải trọng tĩnh, thử động, hoặc các công thức giải tích trừ khi có độ ngàm sâu hơn theo yêu cầu cọc chịu nhổ để phòng xói, chịu lực ngang hoặc các yêu cầu khác như qui định ở Điều 7.6. Nếu xác định được việc thử tải trọng tĩnh không khả thi, và các phương pháp thử động không thích hợp cho việc xác minh sức kháng danh định của cọc tại hiện trường thì cọc phải được đóng đến cao độ mũi cọc xác định theo giải tích và đáp ứng các trạng thái giới hạn khác như yêu cầu của Điều 7.6
 
-## _7.3.8.2 Xác đ�nh s�c kháng c�a c�c b�ng thí nghi�m t�i tr�ng tĩnh_
+##### 7.3.8.2 Xác định sức kháng của cọc bằng thí nghiệm tải trọng tĩnh
 
 Khi xác định sức kháng dọc trục danh định của cọc bằng phương pháp thí nghiệm tải trọng tĩnh thì việc thí nghiệm cọc không được tiến hành sớm hơn 5 ngày sau khi cọc thử được đóng xong. Các bước thí nghiệm cọc phải theo qui định của TCVN 9393: 2012 đối chiếu với Tiêu chuẩn ASTM D1143, và đặt tải theo phương pháp thử tải trọng nhanh trừ khi các số liệu Tải trọng- Biến dạng lâu dài cần thiết, trong trường hợp này sẽ dùng phương pháp đặt tải chuẩn.
 
@@ -2634,11 +2634,11 @@ Q   : Tải trọng thử (N)
 
 Tiêu chuẩn đóng cọc sẽ được thiết lập trên cơ sở xem xét kết quả thử tải trọng tĩnh
 
-## _7.3.8.3 Xác đ�nh s�c kháng c�a c�c b�ng thí nghi�m đ�ng_
+##### 7.3.8.3 Xác định sức kháng của cọc bằng thí nghiệm động
 
 Thí nghiệm động phải được tiến hành theo các bước qui định trong ASTM D 4945. Khi cần thiết, thí nghiệm động sẽ thực hiện bằng cách vỗ lại cọc do đánh giá điều kiện đất nền cho thấy có thay đổi sức kháng một cách đáng kể theo thời gian vì đất hóa mềm hay nén chặt. Sức kháng dọc trục danh định của cọc được xác định bằng giải tích tín hiệu ghi được của số liệu thí nghiệm cọc động, nếu thí nghiệm động được thiết lập cho tiêu chuẩn đóng cọc.
 
-## _7.3.8.4 Xác đ�nh s�c kháng c�a c�c b�ng phân tích phương trình sóng_
+##### 7.3.8.4 Xác định sức kháng của cọc bằng phân tích phương trình sóng
 
 Nếu dùng phân tích phương trình sóng để thiết lập tiêu chuẩn đóng cọc, thì việc phân tích phương trình sóng phải dựa trên hệ cọc và búa đóng dùng để hạ cọc.
 
@@ -2646,7 +2646,7 @@ Nếu phân tích phương trình sóng dùng để xác định sức kháng da
 
 Nếu phương pháp phân tích phương trình sóng dùng để đánh giá khả năng hư hại cọc, ứng suất đóng cọc không được vượt quá giá trị qui định ở Điều 7.8, với hệ số sức kháng theo qui định ở Bảng 9. Số nhát búa cần thiết để có được sức kháng lớn nhất dự đoán của cọc đóng phải nhỏ hơn giá trị lớn nhất tính theo qui định của Điều 7.8.
 
-## _7.3.8.5  Xác đ�nh s�c kháng c�a c�c b�ng công th�c đ�ng_
+##### 7.3.8.5  Xác định sức kháng của cọc bằng công thức động
 
 Nếu dùng công thức động để thiết lập tiêu chuẩn đóng cọc thì dùng công thức sau để xác định sức kháng danh định của cọc đo được trong quá trình đóng cọc:
 
@@ -2684,7 +2684,7 @@ Nếu không thực hiện việc phân tích đóng cọc cho cọc thép thì 
 
 Không dùng công thức động khi sức kháng danh định vượt quá 2,5x10<sup>6</sup> N.
 
-## _7.3.8.6 Xác đ�nh s�c kháng c�a c�c b�ng phân tích tĩnh h�c theo đ�t n�n_
+##### 7.3.8.6 Xác định sức kháng của cọc bằng phân tích tĩnh học theo đất nền
 
 ###### 7.3.8.6.1 Tổng quát
 
@@ -2926,7 +2926,7 @@ Phương pháp này chỉ được áp dụng cho nền đất cát và cát b�
 <!-- Start of picture text -->
 q p = ,0038 ( ND 160 ) Db ≤ q λ                                                                                                   (68)<br><!-- End of picture text -->
 
-## _Trong đó:_
+## Trong đó:
 
 N160 = Số búa trong thí nghiệm SPT tiêu biểu gần vị trí mũi cọc được hiệu chỉnh theo áp lực tầng phủ như quy định tại Điều 4.6.2.4 (búa/300mm)
 
@@ -3150,7 +3150,7 @@ Sức kháng lực ngang của cọc đơn có thể được xác định bằn
 
 #### 7.3.13 Sức kháng cọc theo điều kiện kết cấu
 
-## _7.3.13.1 C�c thép_
+##### 7.3.13.1 Cọc thép
 
 Sức kháng nén danh định theo trạng thái giới hạn kết cấu của cọc chịu tải nén được quy định tại Điều 9.4.1 Phần 6 bộ tiêu chuẩn này, cho cọc không liên hợp và tại Điều 9.5.1 1 Phần 6 bộ tiêu chuẩn này, cho cọc liên hợp (cọc ống thép nhồi bê tông). Nếu cọc ngập sâu hoàn toàn trong đất, giá trị λ trong Phương trình 59 Phần 6 bộ tiêu chuẩn này được lấy bằng 0.
 
@@ -3160,7 +3160,7 @@ Xác định chiều dài có hiệu của cọc không được giằng ngang t
 
 Các hệ số sức kháng trong trạng thái giới hạn chịu nén được quy định tại Điều 5.4.2 Phần 6 bộ tiêu chuẩn này.
 
-## _7.3.13.2 C�c bê tông_
+##### 7.3.13.2 Cọc bê tông
 
 Sức kháng chịu nén dọc trục danh định của cọc bê tông và cọc bê tông dự ứng lực được qui định tại Điều 7.4.4 Phần 5 bộ tiêu chuẩn này.
 
@@ -3176,7 +3176,7 @@ Sức kháng chịu nén dọc trục danh định của cọc bê tông không 
 
 Hệ số sức kháng theo trạng thái giới hạn chịu nén của cọc bê tông được quy định tại Điều 5.4.2.1 Phần 5 bộ tiêu chuẩn này cho bê tông chịu nén dọc trục.
 
-## _7.3.13.3 �n đ�nh bi�n d�ng o�n và �n đ�nh ngang_
+##### 7.3.13.3 Ổn định biến dụng oằn và ổn định ngang
 
 Khi đánh giá ổn định, chiều dài có hiệu của cọc phải tính bằng chiều dài không được giằng đỡ ngang cộng với chiều dài ngập trong đất tới điểm ngàm cố định của cọc.
 
@@ -3434,7 +3434,7 @@ Các hệ số sức kháng dọc trục của cọc khoan theo trạng thái gi
 
 Phương pháp thi công có thể ảnh hưởng đến sức kháng chịu lực ngang và sức kháng nén dọc trục của cọc khoan. Các thông số để thiết kế cọc khoan phải xét đến phương pháp thi công sẽ thực hiện. **8.1.6 Xác định tải trọng cọc khoan**
 
-## _8.1.6.1 T�ng quát_
+##### 8.1.6.1 Tổng quát
 
 Các tải trọng tính toán được sử dụng khi thiết kế móng cọc khoan được quy định tại Phần 3. bộ tiêu chuẩn này. Các giả thiết tính toán được sử dụng để xác định tải trọng cọc khoan đơn cũng được quy định tại Phần 3 bộ tiêu chuẩn này.
 
@@ -3446,7 +3446,7 @@ Các tải trọng tính toán được sử dụng khi thiết kế móng cọc
 
 **TCVN 11823 - 10: 2017**
 
-## _8.1.6.2 T�i tr�ng kéo xu�ng_
+##### 8.1.6.2 Tải trọng kéo xuống
 
 Phải áp dụng các quy định tại Điều 7.1.6.2 Tiêu chuẩn này và Điều 3.11.8 Phần 3 bộ tiêu chuẩn này để xác định tải trọng kéo xuống do ma sát âm.
 
@@ -3454,7 +3454,7 @@ Phải áp dụng các quy định tại Điều 7.1.6.2 Tiêu chuẩn này và 
 
 Đối với cọc khoan tựa trên nền đất, nếu chuyển vị lún cuả cọc nhỏ hơn tiêu chuẩn phá hoại cọc do lún thì không xét đến tải trọng kéo xuống ở trạng thái giới hạn cường độ và trạng thái giới hạn đặc biệt.
 
-## _8.1.6.3 L�c nh�_
+##### 8.1.6.3 Lực nhổ
 
 Theo các quy định tại Điều 7.1.6.3
 
@@ -3466,11 +3466,11 @@ Theo các qui định tại Điều 5.2.1
 
 #### 8.2.2 Lún
 
-## _8.2.2.1 T�ng quát_
+##### 8.2.2.1 Tổng quát
 
 Độ lún của móng cọc khoan bao gồm cả cọc khoan đơn và nhóm cọc khoan không được vượt quá tiêu chuẩn chuyển vị được lựa chọn theo qui định của Điều 5.2.1.
 
-## _8.2.2.2 Đ� lún c�a c�c khoan đơn_
+##### 8.2.2.2 Độ lún của cọc khoan đơn
 
 Độ lún của cọc khoan đơn được xác định với những yếu tố sau:
 
@@ -3550,11 +3550,11 @@ CHÚ DẪN
 
 ## Hình 37 - Quan hệ truyền tải trọng lên đất nền chân cọc chống lại lún cọc khoan trên nền đất rời (O’Neill và Reese năm 1999)
 
-## _8.2.2.3 Lo�i n�n có đ�c tính trung gian gi�a đá và đ�t (đá m�m IGMs)_
+##### 8.2.2.3 Lo�i nền có đặc tính trung gian giữa đá và đất (đá mềm IGMs)
 
 Xác định lún của cọc khoan trong nền đá mềm IGMs nên theo phương pháp đề xuất của Brown và cộng sự (2010), chỉ dẫn trong Phụ lục B. Đá mềm IGMs là các loại đá phiến sét và đá trầm tích hạt mịn có giá trị cường độ kháng cắt không thoát nước, Su, từ 0,25 MPa đến 2,5 MPa.
 
-## _8.2.2.4 Lún nhóm c�c khoan_
+##### 8.2.2.4 Lún nhóm cọc khoan
 
 Theo các qui định của Điều 7.2.3. Phải xem xét hiệu ứng nhóm cọc khoan khi trong nhóm có từ 2 cọc trở lên.
 
@@ -3636,7 +3636,7 @@ Rp = qpAp                                                                       
 
 - qs : Sức kháng ma sát thành bên cọc đơn vị (MPa) Ap : Diện tích đáy chân cọc (mm<sup>2</sup> ) As : Diện tích thành bên cọc (mm<sup>2</sup> )
 
-## _8.3.5.1 Xác đ�nh s�c kháng c�a c�c khoan trong đ�t dính_
+##### 8.3.5.1 Xác định sức kháng của cọc khoan trong đất dính
 
 ###### 8.3.5.1.1 Tổng quát
 
@@ -3708,7 +3708,7 @@ Su được xác định từ kết quả thí nghiệm hiện trường hoặc 
 
 SU< 0,024 MPa thì gía trị NC phải nhân với hệ số 0,67.
 
-## _8.3.5.2 Xác đ�nh s�c kháng c�a c�c khoan trong đ�t r�i_
+##### 8.3.5.2 Xác định sức kháng của cọc khoan trong đất rời
 
 ###### 8.3.5.2.1 Tổng quát
 
@@ -3785,7 +3785,7 @@ N60= số búa SPT đã hiệu chỉnh theo năng lượng có hiệu của búa
 
 Giá trị qp tính theo Phương trình 95 chỉ giới hạn nhỏ hơn 3,0 MPa, trừ khi có kết quả thử tải có thể được lấy cao hơn.
 
-## _8.3.5.3 C�c khoan t�a trên n�n đ�t r�n ph� trên l�p đ�t y�u_
+##### 8.3.5.3 Cọc khoan tựa trên nền đất rắn phủ trên lớp đất yếu
 
 Khi cọc khoan tựa trên nền đất cứng phủ trên một lớp đất yếu hơn, sức kháng chân cọc phải chiết giảm nếu đáy chân cọc nằm trong phạm vi khoảng cách 1,5 lần đường kính cọc (1,5B) tính từ đỉnh
 
@@ -3799,7 +3799,7 @@ Khi cọc khoan tựa trên nền đất cứng phủ trên một lớp đất y
 
 lớp đất yếu hơn. Dùng phương pháp bình quân gia quyền để xây dựng sự thay đổi tuyến tính sức kháng chân cọc từ giá trị sức kháng chân cọc của lớp đất cứng hơn tại vị trí cách đỉnh lớp đất yếu hơn 1,5B đến giá trị sức kháng chân cọc của lớp đất yếu hơn tại đỉnh lớp đất yếu hơn.
 
-## _8.3.5.4 S�c kháng c�a c�c khoan trong n�n đá_
+##### 8.3.5.4 Sức kháng của cọc khoan trong nền đá
 
 ###### 8.3.5.4.1 Tổng quát
 
@@ -3907,11 +3907,11 @@ Có thể không tính đến ma sát thành bên khi xác định sức kháng 
 
 (c) không kiểm soát được độ nhám ở bề mặt thành lỗ khoan do tính ròn của đá.
 
-## _8.3.5.5 S�c kháng c�a c�c khoan trong n�n đá m�m IGMs_
+##### 8.3.5.5 Sức kháng của cọc khoan trong nền đá mềm IGMs
 
 Xác định sức kháng của cọc khoan trong nền có đặc điểm địa chất trung gian giữa đất và đá (đá mềm IGM) theo phương pháp của Brown và cộng sự đề xuất (năm 2010) chỉ dẫn trong Phụ lục B.
 
-## _8.3.5.6 Th� t�i c�c khoan_
+##### 8.3.5.6 Th� tải cọc khoan
 
 Nếu thực hiện thử tải cọc khoan tiến hành trong điều kiện đất đại diện cho vùng đất sẽ thi công cọc khoan, các vật liệu dùng cho cọc cùng loại vật liệu sẽ sử dụng để thi công. Phương pháp thử thực hiện theo các qui định của ASTM D 1143. Thử tải cọc theo phương pháp thử nhanh, trừ khi cần lấy số liệu chi tiết quan hệ Biến dạng - Tải trọng theo thời gian dài thì tiến hành thử theo phương pháp tiêu chuẩn.
 
@@ -3935,17 +3935,17 @@ Khi sử dụng kết quả thử tải để thi công các cọc khác không 
 
 #### 8.3.6 Sức kháng của nhóm cọc khoan
 
-## _8.3.6.1 T�ng quát_
+##### 8.3.6.1 Tổng quát
 
 Phải đánh giá sự chiết giảm sức kháng do hiệu ứng nhóm cọc khoan.
 
-## _8.3.6.2 Nhóm c�c trong đ�t dính_
+##### 8.3.6.2 Nhóm cọc trong đất dính
 
 Phải áp dụng các qui định của Điều 7.3.9.
 
 Hệ số sức kháng cho sức kháng nhóm của một trụ tương đương hay một móng khối tương đương lấy theo qui định trong Bảng 12  cho các trường hợp bệ cọc có tiếp súc với đất hoặc không.
 
-Hệ số sức kháng cho nhóm cọc khoan có sức kháng được tính bằng tổng sức kháng của các cọc đơn lấy chính bằng hệ số của các cọc khoan riêng rẽ. **_8.3.6.3 Nhóm c�c trong đ�t r�i_**
+Hệ số sức kháng cho nhóm cọc khoan có sức kháng được tính bằng tổng sức kháng của các cọc đơn lấy chính bằng hệ số của các cọc khoan riêng rẽ. **_8.3.6.3 Nhóm cọc trong đất rời_**
 
 Sức kháng danh định của từng cọc khoan đơn trong một nhóm cọc khoan phải được chiết giảm với hệ số điều chỉnh η qui định trong Bảng 23.
 
@@ -3964,7 +3964,7 @@ Sức kháng danh định của từng cọc khoan đơn trong một nhóm cọc
 |||Có bơm vữa dọc theo thành bênđể||
 |Một hàng cọc và nhiều<br>hàng cọc|2D hoặc lớn<br>hơn|khôi phục sựmất mát áp lực thành<br>bên do khoan cọc và bơm vữa vào<br>chân cọc.|1,0|
 
-## _8.3.6.4 Nhóm c�c t�a trên n�n đ�t r�n ph� trên l�p đ�t y�u bê dư�i_
+##### 8.3.6.4 Nhóm cọc tựa trên nền đất rắn phủ trên lớp đất yếu bê dưới
 
 Khi nhóm cọc khoan tựa trên nền đất cứng phủ trên lớp đất yếu là loại đất dính thì phải kiểm toán sức kháng của móng khối tương đương theo qui định của Điều 7.3.9.
 
@@ -3978,11 +3978,11 @@ Khi nhóm cọc khoan tựa trên nền đất cứng phủ trên lớp đất y
 
 #### 8.3.7 Sức kháng nhổ
 
-## _8.3.7.1 T�ng quát_
+##### 8.3.7.1 Tổng quát
 
 Khi cọc khoan chịu lực nhổ thì phải kiểm toán khả năng chịu nhổ của cọc khoan, khả năng chịu kéo của kết cấu cọc khoan và các liên kết của các bộ phận nối với cọc khoan.
 
-## _8.3.7.2 S�c kháng nh� c�a c�c khoan đơn_
+##### 8.3.7.2 Sức kháng nhổ của cọc khoan đơn
 
 Xác định sức kháng chịu nhổ cuả cọc khoan có thành bên thẳng bằng phương pháp tương tự như xác định sức kháng thành bên của cọc khoan chịu nén qui định tại Điều 8.3.3.
 
@@ -4006,7 +4006,7 @@ Su : Sức kháng cắt không thoát nước trung bình trong phạm vi hai l�
 
 Giá trị Nu có thể lấy theo giả thiết thay đổi tuyến tính từ giá trị bằng 0,0 khi Db/Dp= 0,75 tới giá trị bằng 8,0 khi  Db/Dp = 2,5 . ở dây Db là chiều sâu phía dưới lớp đất móng. Đỉnh của lớp đất móng được coi là tại đáy của vùng đất có độ ẩm thay đổi theo mùa.
 
-## _8.3.7.3 S�c kháng nh� c�a nhóm c�c khoan_
+##### 8.3.7.3 Sức kháng nhổ của nhóm cọc khoan
 
 Theo các qui định của Điều 7.3.11
 
@@ -4018,7 +4018,7 @@ Theo các qui định của Điều 7.3.11
 
 **TCVN 11823 - 10: 2017**
 
-## _8.3.7.4 Th� t�i c�c khoan ch�u nh�_
+##### 8.3.7.4 Th� tải cọc khoan chịu nhổ
 
 Áp dụng các qui định của Điều 7.3.10
 
@@ -4032,15 +4032,15 @@ Khi có nhóm cọc khoan làm việc thì các cọc phải ngàm cứng trong 
 
 **8.3.9 Sức kháng kết cấu của cọc khoan**
 
-## _8.3.9.1 T�ng quát_
+##### 8.3.9.1 Tổng quát
 
 Thiết kế kết cấu cọc khoan phải theo các qui định thiết kế kết cấu bê tông cốt thép qui định ở Phần 5 bộ tiêu chuẩn này.
 
-## _8.3.9.2 O�n và �n đ�nh ngang_
+##### 8.3.9.2 Oằn và ổn định ngang
 
 Phải áp dụng các qui định của Điều 7.3.13.4
 
-## _8.3.9.3 C�t thép_
+##### 8.3.9.3 Cốt thép
 
 Nếu cọc khoan chịu lực ngang nhỏ thì chỉ thiết kế cốt thép cho chịu lực dọc trục. Những phần cọc không có chống đỡ ngang được thiết kế như cọc bê tông cốt thép theo qui định của Điều 7.4 Phần 5 bộ tiêu chuẩn này. Cốt thép phải được bố trí kéo dài thêm tối thiểu 3000 mm xuống phía dưới của mặt ngang điểm ngàm trong đất của cọc khoan.
 
@@ -4050,7 +4050,7 @@ Khoảng cách tối thiểu giữa các cốt thép dọc và cốt đai phải
 
 Yêu cầu tối thiểu đối với vỏ thép ống vách tham gia chịu lực phải theo qui định của Điều 13.4.5.2 Phần 5 bộ tiêu chuẩn này
 
-## _8.3.9.4 C�t thép đai_
+##### 8.3.9.4 Cốt thép đai
 
 Có thể thiết kế cốt thép đai dạng uốn vòng hoặc cốt thép xoắn.
 
@@ -4064,15 +4064,15 @@ Thiết kế chống động đất theo các qui định của Điều 13.4.6 P
 
 **TCVN 11823 - 10: 2017**
 
-## _8.3.9.5 Bê tông_
+##### 8.3.9.5 Bê tông
 
 Khi qui định bê tông cho cọc khoan phải xem xét đầy đủ các yếu tố cường độ bê tông yêu cầu, kích cỡ cốt liệu, độ sụt, điều kiện đổ bê tông khô hay ướt, đổ bê tông đảm bảo độ chặt theo các điều kiện thi công dự kiến. Kích cỡ lớn nhất của cốt liệu phải thỏa mãn các yêu cầu qui định của Điều 8.3.9.3
 
-## _8.3.9.6 C�t thép liên k�t c�c khoan v�i k�t c�u_
+##### 8.3.9.6 Cốt thép liên kết cọc khoan với kết cấu
 
 Phải bố trí cốt thép liên kết giữa cọc khoan với bệ hoặc với thân trụ thỏa mãn điều kiện chịu lực của mối nối. Thiết kế cốt thép của cọc khoan kéo dài vào thân bệ phải theo các qui định của Phần 5 bộ tiêu chuẩn này về cọc bê tông đổ tại chỗ.
 
-## _8.3.9.7 Đáy c�c m� r�ng_
+##### 8.3.9.7 Đáy cọc mở rộng
 
 Phần mở rộng của đáy cọc khoan phải được thiết kế sao cho bê tông đáy cọc chịu lực không vượt quá sức kháng của bê tông. Đáy phần mở rộng có độ dốc mặt bên với góc không quá 30<sup>o</sup> so với phương thẳng đứng, đáy phần mở rộng không được lớn hơn ba lần đường kính cọc khoan, bề dày của phần đáy không nhỏ nhơn 150mm.
 
@@ -4156,11 +4156,11 @@ Thiết kế cọc siêu nhỏ phải tập trung giải quyết các vấn đ�
 
 Áp dụng các quy định của Điều 7.1.6.
 
-## _9.1.6.1 L�c kéo xu�ng_
+##### 9.1.6.1 Lực kéo xuống
 
 Áp dụng các quy định của Điều 7.1.6.2 Tiêu chuản này và Điều 11.8 Phần 3 bộ tiêu chuẩn này.
 
-## _9.1.6.2 S� nâng lên do đ�t trương n�_
+##### 9.1.6.2 Sự nâng lên do đất trương nở
 
 Âp dụng các quy định của Điều 7.1.6.3.
 
@@ -4172,7 +4172,7 @@ Thiết kế cọc siêu nhỏ phải tập trung giải quyết các vấn đ�
 
 **TCVN 11823 - 10: 2017**
 
-## _9.1.6.3 Các k�t c�u li�n k�_
+##### 9.1.6.3 Các kết cấu liền kề
 
 Áp dụng các quy định của Điều 7.1.6.4.
 
@@ -4190,11 +4190,11 @@ Thiết kế cọc siêu nhỏ phải tập trung giải quyết các vấn đ�
 
 Áp dụng các quy định của Điều 7.2.3.
 
-## _9.2.3.1 Nhóm c�c siêu nh� trong đ�t dính k�t_
+##### 9.2.3.1 Nhóm cọc siêu nhỏ trong đất dính kết
 
 Áp dụng các quy định của Điều 7.2.3.1.
 
-## _9.2.3.2 Nhóm c�c siêu nh� trong đ�t r�i_
+##### 9.2.3.2 Nhóm cọc siêu nhỏ trong đất rời
 
 Áp dụng các quy định của Điều 7.2.3.2.
 
@@ -4250,7 +4250,7 @@ Thiết kế theo trạng thái giới hạn cường độ, các hạng mục s
 
 #### 9.3.5 Sức kháng chịu nén danh định của cọc siêu nhỏ đơn
 
-## _9.3.5.1 T�ng quát_
+##### 9.3.5.1 Tổng quát
 
 Cọc siêu nhỏ phải được thiết kế để chống lại sự phá hoại dính kết dọc theo chiều dài cọc  trong đất và đá, hoặc đối với cọc siêu nhỏ tựa trên đá là sự phá hoại của đá tại mũi cọc
 
@@ -4289,7 +4289,7 @@ CHÚ THÍCH:
 
 Phương trình 103 chỉ dùng cho giai đoạn thiết kế lấy số liệu làm hồ sơ mời thầu. Để có trị số sức kháng chính thức cho thiết kế, sức kháng của cọc siêu nhỏ phải được xác định thông qua các thí nghiệm thử tải cọc siêu nhỏ theo qui định trong Điều 9.3.5.4. Hệ số sức kháng cho cọc siêu nhỏ được lấy theo quy định trong Bảng 13
 
-## _9.3.5.2 Đánh giá s�c kháng dính k�t v�a v�i đ�t_
+##### 9.3.5.2 Đánh giá sức kháng dính kết vữa với đất
 
 Sức kháng danh định dính kết vữa - đất trên chiều dài dính kết của cọc siêu nhỏ, RS, tính bằng đơn vị N phải được lấy như sau:
 
@@ -4338,7 +4338,7 @@ Cường độ lực dính vữa-đất của cọc siêu nhỏ bị ảnh hư�
 
 (1)Xem Điều 9.1 mô tả của các loại cọc siêu nhỏ.
 
-## _9.3.5.3 Tính toán s�c kháng mũi c�c siêu nh� trong đá_
+##### 9.3.5.3 Tính toán sức kháng mũi cọc siêu nhỏ trong đá
 
 Các phương pháp được sử dụng để thiết kế cọc siêu nhỏ trên nền đá sẽ xem xét sự hiện diện,
 
@@ -4356,7 +4356,7 @@ Cần đánh giá độ chắc của khối đá theo các quy định của Đi
 
 Đối với cọc siêu nhỏ đặt trên đá, sức kháng mũi cọc có thể được tính theo Điều 8.3.5.4.3.
 
-## _9.3.5.4 Th� t�i c�c siêu nh�_
+##### 9.3.5.4 Th� tải cọc siêu nhỏ
 
 Thử tải phải thực hiện theo các phương pháp quy định trong ASTM D1143 cho nén và ASTM D3689 cho kéo. Nên thực hiện thử tải theo phương pháp thử tải nhanh, trừ khi cần các số liệu chi tiết về quan hệ tải trọng - độ lún dài hạn, thì thực hiện theo phương pháp thử tải tiêu chuẩn. Sức kháng dọc trục của cọc được xác định từ kết quả thí nghiệm theo phương pháp Davisson như qui định ở Điều 7.3.8.2.
 
@@ -4396,7 +4396,7 @@ Thiết kế cọc siêu nhỏ chịu lực ngang phải xét đến sự làm v
 
 #### 9.3.10 Sức kháng kết cấu
 
-## _9.3.10.1 T�ng quát_
+##### 9.3.10.1 Tổng quát
 
 Thiết kế kết cấu cọc siêu nhỏ được thực hiện theo các quy định tại Phần 5 bộ tiêu chuẩn này cho việc thiết kế bê tông cốt thép và Phần 6 bộ tiêu chuẩn này cho việc thiết kế thép.
 
@@ -4404,7 +4404,7 @@ Chiều dài có ống vách và không có ống vách của mỗi cọc siêu 
 
 Các hệ số sức kháng cho thiết kế kết cấu quy định trong Bảng 14.
 
-## _9.3.10.2 S�c kháng nén d�c tr�c_
+##### 9.3.10.2 Sức kháng nén dọc trục
 
 Mặt cắt phía trên có ống vách của cọc siêu nhỏ chịu nén phải được thiết kế kết cấu để chịu toàn bộ tải trọng tính toán (tải trọng nhân với hệ số) tác dụng lên cọc. Mặt cắt phía dưới không có ống vách của cọc siêu nhỏ chịu nén phải được thiết kế kết cấu để chịu toàn bộ tải trọng tính toán tác dụng lên cọc siêu nhỏ  trừ đi phần tải trọng được truyền cho đất xung quanh cọc trong phạm vi chiều dài ống vách ngập trong đất cứng hoặc đá (nếu có sử dụng), như qui định tại Điều 9.3.10.4
 
@@ -4472,7 +4472,7 @@ _fy_ = Cường độ chảy tối thiểu quy định của thanh cốt thép h
 
 _Ab_ = Diện tích mặt cắt của thanh cốt thép (mm2)
 
-## _9.3.10.3 S�c kháng kéo d�c tr�c_
+##### 9.3.10.3 Sức kháng kéo dọc trục
 
 Mặt cắt phía trên có ống vách của cọc siêu nhỏ chịu kéo phải được thiết kế kết cấu để chịu toàn bộ tải trọng tính toán (tải trọng nhân với hệ số) tác dụng lên cọc. Mặt cắt phía dưới không có ống vách của cọc siêu nhỏ chịu kéo phải được thiết kế kết cấu để chịu toàn bộ tải trọng tính toán tác dụng lên cọc siêu nhỏ trừ đi phần tải trọng được truyền cho đất xung quanh cọc trong phạm vi chiều dài ống vách ngập trong đất cứng hoặc đá (nếu có sử dụng), qui định tại Điều 9.3.10.4
 
@@ -4534,7 +4534,7 @@ _fy_ = Cường độ chảy tối thiểu quy định của thanh cốt thép (
 
 _Ab_ = Diện tích mặt cắt của thanh cốt thép (mm2)
 
-## _9.3.10.4 T�i tr�ng truy�n vào đ�t qua đo�n �ng vách ng!p trong đ�t c�ng_
+##### 9.3.10.4 Tải trọng truyền vào đất qua đo�n ống vách ng!p trong đất cứng
 
 Tải trọng dọc trục tính toán truyền vào đất xung quanh cọc siêu nhỏ qua chiều dài phần ngập vào đất cứng của ống vách cọc siêu nhỏ, Pt tính bằng N, được tính như sau:
 
@@ -4570,15 +4570,15 @@ _<u>Q</u>_ = Tổng lực dọc trục tính toán (N)
 
 _Pt_ = Tải trọng truyền vào đất xung quanh cọc siêu nhỏ xác định theo Phương trình 116 (N)
 
-## _9.3.10.5 Dính k�t v�a- thép_
+##### 9.3.10.5 Dính kết vữa- thép
 
 Phải kiểm tra sự dính kết ống vách với vữa và chiều dài khai triển của cốt thép theo các quy định tại Phần 5 bộ tiêu chuẩn này.
 
-## _9.3.10.6 O�n và �n đ�nh ngang_
+##### 9.3.10.6 Oằn và ổn định ngang
 
 Áp dụng các quy định của Điều 7.3.13.4.
 
-## _9.3.10.7 B� trí c�t thép n�i v�i b� c�c ho�c thân c�t_
+##### 9.3.10.7 Bố trí cốt thép nối với bệ cọc hoặc thân cột
 
 Phải bố trí đủ cốt thép của cọc siêu nhỏ ở vị trí nối với bệ móng cọc siêu nhỏ hoặc cột để có một liên kết phù hợp. Chiều dài triển khai của cốt thép vào bê tông bệ móng phải được bố trí theo các qui định cho cọc đổ bê tông tại chỗ tại Phần 5 bộ tiêu chuẩn này
 
@@ -4604,7 +4604,7 @@ Phải áp dụng các quy định của Điều 7.5.
 
 ## A1 KHẢO SÁT
 
-Sự mất ổn định của mái dốc, hoá lỏng, đất lún và sự tăng áp lực đất ngang thường là các nhân tố cơ bản gây thiệt hại đối với công trình cầu trong quá trình động đất. Chính những nguy hiểm động đất này có thể là các nhân tố thiết kế quan trọng khi gia tốc động đất cực đại vượt quá 0,1g và nên tiến hành  việc khảo sát hiện trường cụ thể, để làm rõ liệu các điều kiện công trường với các mức độ gia tốc nền liên quan và các giải pháp thiết kế cho thấy các nguy cơ  phá hoại động đất  như vậy có thể rất quan trọng. Chính các yếu tố hoá lỏng đã góp phần gây nên một số thiệt hại cho cầu. Do vậy các phương án đánh giá khả năng hoá lỏng hiện trường sẽ được trình bày chi tiết dưới đây: **_Kh� năng hoá l�ng:_** Hoá lỏng đất nền hạt mịn bão hoà là lý do chính gây ra hư hỏng cầu trong những trận động đất trong lịch sử. Ví dụ trận động đất ở Alaska năm 1964 đã làm sập hoàn toàn 9 cầu, và 26 cầu bị biến dạng nghiêm trọng hay sập một phần. Khảo sát cho thấy hoá lỏng của đất nền là nguyên nhân gây ra thiệt hại chính do việc mất khả năng chống đỡ của móng dẫn đến các trạng thái chuyển dịch của các trụ và mố cầu. Việc nghiên cứu hoá lỏng cảm ứng địa chấn và ảnh hưởng của nó đối với cầu đã được Femitto và Forest (1977) biên soạn báo cáo lên Cục đường bộ Hoa Kỳ. Thẩm định tóm tắt các số liệu thiết kế địa chấn cho phần móng cầu liên quan đến khả năng hoá lỏng của đất được báo cáo trong tài liệu của Martin (1979). Hư hỏng móng được chứng minh trong các báo cáo này và trong các tài liệu nói chung, cho thấy rõ ràng là việc thiết kế móng cầu nằm trong các lớp đất dễ hoá lỏng sẽ dẫn đến nhiều khó khăn. Ở những nơi có thể, việc thiết kế tốt nhất là phải tránh các nơi có lớp cát sâu, độ chặt trung bình hoặc xốp có rủi ro hoá lỏng cao. Ở những nơi nông có lớp đất chặt hoặc đất có nhiều thành phần hạt khác nhau, các phương pháp ổn định như đầm chặt có thể không tốn kém. Cũng có thể cân nhắc đến việc sử dụng cọc thép dài dẻo để làm móng đỡ các trụ cầu. Việc tính sức kháng chịu lực ngang có thể dựa vào giả thiết là khả năng chịu lực ngang của vùng phía trên là bằng không do bị hoá lỏng, và cần phải chú ý kiểm toán mất ổn định oằn. Sự ổn định tổng thể của mố cũng cần được đánh giá cẩn thận, và có thể xét đến việc ưu tiên sử dụng nhịp khẩu độ dài hơn để đặt vị trí mố tựa sâu vào trong nền đắp của đường dẫn đầu cầu.
+Sự mất ổn định của mái dốc, hoá lỏng, đất lún và sự tăng áp lực đất ngang thường là các nhân tố cơ bản gây thiệt hại đối với công trình cầu trong quá trình động đất. Chính những nguy hiểm động đất này có thể là các nhân tố thiết kế quan trọng khi gia tốc động đất cực đại vượt quá 0,1g và nên tiến hành  việc khảo sát hiện trường cụ thể, để làm rõ liệu các điều kiện công trường với các mức độ gia tốc nền liên quan và các giải pháp thiết kế cho thấy các nguy cơ  phá hoại động đất  như vậy có thể rất quan trọng. Chính các yếu tố hoá lỏng đã góp phần gây nên một số thiệt hại cho cầu. Do vậy các phương án đánh giá khả năng hoá lỏng hiện trường sẽ được trình bày chi tiết dưới đây: **_Khả năng hoá lỏng:_** Hoá lỏng đất nền hạt mịn bão hoà là lý do chính gây ra hư hỏng cầu trong những trận động đất trong lịch sử. Ví dụ trận động đất ở Alaska năm 1964 đã làm sập hoàn toàn 9 cầu, và 26 cầu bị biến dạng nghiêm trọng hay sập một phần. Khảo sát cho thấy hoá lỏng của đất nền là nguyên nhân gây ra thiệt hại chính do việc mất khả năng chống đỡ của móng dẫn đến các trạng thái chuyển dịch của các trụ và mố cầu. Việc nghiên cứu hoá lỏng cảm ứng địa chấn và ảnh hưởng của nó đối với cầu đã được Femitto và Forest (1977) biên soạn báo cáo lên Cục đường bộ Hoa Kỳ. Thẩm định tóm tắt các số liệu thiết kế địa chấn cho phần móng cầu liên quan đến khả năng hoá lỏng của đất được báo cáo trong tài liệu của Martin (1979). Hư hỏng móng được chứng minh trong các báo cáo này và trong các tài liệu nói chung, cho thấy rõ ràng là việc thiết kế móng cầu nằm trong các lớp đất dễ hoá lỏng sẽ dẫn đến nhiều khó khăn. Ở những nơi có thể, việc thiết kế tốt nhất là phải tránh các nơi có lớp cát sâu, độ chặt trung bình hoặc xốp có rủi ro hoá lỏng cao. Ở những nơi nông có lớp đất chặt hoặc đất có nhiều thành phần hạt khác nhau, các phương pháp ổn định như đầm chặt có thể không tốn kém. Cũng có thể cân nhắc đến việc sử dụng cọc thép dài dẻo để làm móng đỡ các trụ cầu. Việc tính sức kháng chịu lực ngang có thể dựa vào giả thiết là khả năng chịu lực ngang của vùng phía trên là bằng không do bị hoá lỏng, và cần phải chú ý kiểm toán mất ổn định oằn. Sự ổn định tổng thể của mố cũng cần được đánh giá cẩn thận, và có thể xét đến việc ưu tiên sử dụng nhịp khẩu độ dài hơn để đặt vị trí mố tựa sâu vào trong nền đắp của đường dẫn đầu cầu.
 
 Triết lý thiết kế bổ sung cho các cầu trên khu vực dễ bị hoá lỏng có thể là một cách tính trước những rủi ro, ít nhất là đối với những cầu được xem là không mấy cấp thiết cho mục đích giao thông ngay sau khi có động đất. Triết lý đó không thể chỉnh sửa một cách kinh tế để thiết kế một vài chiếc cầu có thể trụ được sau một trận động đất lớn mà không có một sự phá huỷ đáng kể nào trên môi trường hóa lỏng đó. Tuy nhiên, triết lý đó có thể tối ưu hoá một bản thiết kế để cái giá của việc sửa chữa những thiệt hại sau trận động đất cho những chiếc cầu đó không đạt tới cái giá của việc sửa chữa và cần tránh thiệt hại khi xây dựng thêm. Phương pháp xác định khả năng hóa lỏng tại hiện trường được trình bày cụ thể trong những phần dưới đây.
 
@@ -4631,7 +4631,7 @@ trong đó
 
 amax =  Gia tốc đất cực đại / hiệu ứng đỉnh tại mặt đất (m/s<sup>2</sup> ) σo =  ứng suất tổng cộng lớp phủ trên lớp cát được xét đến (MPa) σ’o          =  ứng suất có hiệu ban đầu trên lớp cát được xét đến (MPa) rd = hệ số giảm ứng suất thay đổi từ giá trị 1.0tại mặt đất xuống còn 0,9 ở độ sâu 9m.
 
-**_Phương pháp th�c nghi�m_** - Các giá trị của hệ số ứng suất tuần hoàn được xác định bằng phương trình A10.1-1 tương quan với 2 vị trí có và không có hoá lỏng với các thông số như tỷ trọng tương đối dựa trên dữ liệu SPT (Seed. 1975; Castro 1975). Công thức mới nhất của hình thức tương quan này được thể hiện trong biểu đồ Trên Hình A1 và A2. N1 là sức kháng xuyên động tiêu chuẩn của cát được chỉnh sửa theo ứng suất lớp phủ có hiệu 0,069 MPa khi áp dụng mối quan hệ.
+**_Phương pháp thực nghiệm_** - Các giá trị của hệ số ứng suất tuần hoàn được xác định bằng phương trình A10.1-1 tương quan với 2 vị trí có và không có hoá lỏng với các thông số như tỷ trọng tương đối dựa trên dữ liệu SPT (Seed. 1975; Castro 1975). Công thức mới nhất của hình thức tương quan này được thể hiện trong biểu đồ Trên Hình A1 và A2. N1 là sức kháng xuyên động tiêu chuẩn của cát được chỉnh sửa theo ứng suất lớp phủ có hiệu 0,069 MPa khi áp dụng mối quan hệ.
 
 N1   = NCN trong đó: N      =  Sức kháng xuyên tiêu chuẩn đo được (số nhát búa /300mm) CN =  Hệ số hiệu chỉnh lấy theo biểu đồ trên Hình A2 Thực vậy, tại một vị trí và một gia tốc mặt đất tối đa cho trước, hệ số ứng suất trung bình phát triển trong quá trình động đất (Th)av/ `s`<sup>'</sup> o<sup>mà tạiđó hoá lỏng có thể xuất hiện,được biểu hiện bởi mối</sup> tương quan thực nghiệm được  thể hiện trên biểu đồ trên Hình A1. Mối tương quan cường độ khác nhau phản ánh ảnh hưởng của động đất trong khả năng hoá lỏng. Hệ số an toàn chống lại hoá lỏng có thể được xác định bằng cách so sánh tỷ số ứng suất yêu cầu dẫn đến nguyên nhân gây hoá lỏng với kết quả tính toán động đất gây ra. Có thể lấy hệ số  an toàn là 1,5 là để đảm bảo an toàn chống lại hoá lỏng cho trường hợp các vị trí cầu là quan trọng.
 
@@ -4729,7 +4729,7 @@ Do tính dễ biến dạng của móng làm ảnh hưởng tới phân bố l�
 
 Dựa trên cơ sở quan sát thực nghiệm và quan sát hiên trường, người ta ngày càng nhận thấy rằng móng có thể bị nâng lên hoặc quay lắc lư làm cho móng tách rời khỏi nền đất khi chịu động đất, có thể chấp nhận miễn là có  thiết kếnhững giải pháp thích hợp để ngăn ngừa (Taylor và Williams 1979). Các nghiên cứu thực nghiệm cho thấy,tạo sự mềm dẻo  quay bên dưới móng khi lắc lư có thể tạo ra hiệu quả cho sự tiêu hao năng lượng. Tuy nhiên, cần phải cẩn thận để tránh việc gây ra những biến dạng thẳng đứng đáng kể  cùng với sự phá hỏng đất trong quá trình lắc lư của động đất cũng như sự di chuyển quá giới hạn của trụ. Những điều này có thể dẫn đến những khó khăn trong thiết kế với những chuyển vị tương đối.
 
-**_T�i tr�ng ngang c�a c�c:_** Phần lớn các giải pháp phổ biến để ước tính độ cứng ngang của cọc thẳng đứng là dựa trên giả thiết về sự làm việc đàn hồi và áp dụng khái niệm dầm hẫng tương đương (Davisson và Gill 1960), dầm trên nền đàn hồi của Winkler (Matlock và Reese 1960), giải
+**_Tải trọng ngang của cọc:_** Phần lớn các giải pháp phổ biến để ước tính độ cứng ngang của cọc thẳng đứng là dựa trên giả thiết về sự làm việc đàn hồi và áp dụng khái niệm dầm hẫng tương đương (Davisson và Gill 1960), dầm trên nền đàn hồi của Winkler (Matlock và Reese 1960), giải
 
 135
 
@@ -4762,7 +4762,7 @@ Sự ảnh hưởng của làm việc nhóm lên độ cứng cọc đôi khi l�
 
 Nên nhớ rằng cho dù cọc xiên có hấp dẫn về mặt kinh tế khi chịu tải trọng ngang, những cọc như vậy sẽ rất cứng theo phương ngang nếu nó được bố trí sao cho chỉ phát sinh ra nội lực dọc trục. Do đó, sựxuất hiện chuyển vị tương đối với giá trị lớn của vùng đất bao quanh dẻo hơn trong khi đáp ứng động đất kiểu trường tự do tại hiện trường (đặc biệt nếu những thay đổi lớn về độ cứng của đất xuất hiện dọc theo chiều dài của cọc), và những chuyển vị tương đối này có thể gây ra các momen uốn lớn trong cọc. Vì lý do này, các hệ thống cọc thẳng, dẻo hơn chịu lực ngang bởi phát sinh mô men uốn đầu cọc được khuyến nghị áp dụng. Tuy nhiên, các hệ thống cọc như vậy phải được thiết kế cọc mềm vì những chuyển vị ngang lớn có thể cần thiết để chịu tải trọng ngang. Một bản thiết kế mang tính thỏa hiệp có tính đến sử dụng cọc xiên đặt tách rời ở những khoảng cách nhất định có thể mang lại một hệ thống có lợi về độ mềm giới hạn và tính kinh tế để chịu lực dọc trục do lực ngang gây ra.
 
-**_S� tương tác gi�a c�c và đ�t:_** Việc sử dụng đặc điểm độ cứng của cọc để xác định momen uốn của cọc ở nơi có động đất dựa trên phương pháp giả tĩnh cho rằng các momen sinh ra chỉ do các tải trọng ngang từ các tác dụng quán tính của kết cấu cầu. Tuy nhiên phải nhớ rằng tải trọng quán tính được sinh ra từ sự tương tác của di chuyển đất và cọc, nếu động đất trường tự do với các cọc và sự tự dịch chuyển trường tự do có thể ảnh hưởng đến momen uốn. Điều này được minh hoạ chi tiết ở Hình A8. Lịch sử thời gian dịch chuyển động đất trường tự do cung cấp dữ liệu cho các số liệu đầu vào của độ bền chống lực ngang của các phân tử mặt phân cách truyền xuống cọc. Gần đầu cọc momen uốn bị ảnh hưởng của các tải trọng tương tác ngang sinh ra do tác dụng quán tính lên kết cấu cầu. Tại một độ sâu lớn hơn (ví dụ sâu hơn 10d), tại đây độ cứng của đất tăng dần lên cùng với độ cứng của cọc, cọc sẽ liên kết để biến dạng giống như trường tự do, và momen uốn của cọc trở thành một hàm số của độ cong do sự dịch chuyển của trường tự do.
+**_Sự tương tác giữa cọc và đất:_** Việc sử dụng đặc điểm độ cứng của cọc để xác định momen uốn của cọc ở nơi có động đất dựa trên phương pháp giả tĩnh cho rằng các momen sinh ra chỉ do các tải trọng ngang từ các tác dụng quán tính của kết cấu cầu. Tuy nhiên phải nhớ rằng tải trọng quán tính được sinh ra từ sự tương tác của di chuyển đất và cọc, nếu động đất trường tự do với các cọc và sự tự dịch chuyển trường tự do có thể ảnh hưởng đến momen uốn. Điều này được minh hoạ chi tiết ở Hình A8. Lịch sử thời gian dịch chuyển động đất trường tự do cung cấp dữ liệu cho các số liệu đầu vào của độ bền chống lực ngang của các phân tử mặt phân cách truyền xuống cọc. Gần đầu cọc momen uốn bị ảnh hưởng của các tải trọng tương tác ngang sinh ra do tác dụng quán tính lên kết cấu cầu. Tại một độ sâu lớn hơn (ví dụ sâu hơn 10d), tại đây độ cứng của đất tăng dần lên cùng với độ cứng của cọc, cọc sẽ liên kết để biến dạng giống như trường tự do, và momen uốn của cọc trở thành một hàm số của độ cong do sự dịch chuyển của trường tự do.
 
 137
 
@@ -4815,7 +4815,7 @@ Kinh nghiệm cho thấy là những cọc bê tông cốt thép thường có x
 
 B1 TÍNH SỨC KHÁNG MA SÁT THÀNH BÊN VÀ SỨC KHÁNG CHỐNG NỀN DANH ĐỊNH CỦA CỌC KHOAN TRONG NỀN ĐÁ MỀM IGM (đá trầm tích hạt nhỏ)
 
-## _B1.1 S�c kháng thành bên_
+## B1.1 Sức kháng thành bên
 
 Đối với cọc khoan nhồi ngàm trong đá sét (xa thạch, đá sét, bột kết v.v) Hassan et al. (1997) đã xây dựng phương pháp thiết kế trên cơ sở mô hình hóa tính toán, quan trắc thử tải, các thí nghiệm trong phòng và tại hiện trường để xác định sức kháng nén của đá mềm phiến sét, một loại đá khó lấy mẫu và thí nghiệm theo các phương pháp thông thường. O’Neill et al. (1996) đã dùng thuật ngữ “vật liệu địa chất trung gian giữa đá và đất- IGM” để chỉ các loại đá này cho mục đích thiết kế cọc khoan nhồi. Tính toán thiết kế tương tự như dạng công thức phương pháp - α. Sức kháng ma sát đơn vị thành bên được tính bằng:
 
@@ -4890,7 +4890,7 @@ qBN (MPa) = 6,35 N                                                              
 
 Khi tính theo các Phương trình B4 and B5, Abu-Hejleh et al. (2003) kiến nghị dung hệ số sức kháng ϕ = 0.70
 
-## _B1.2 S�c kháng ch�ng chân c�c khoan trên n�n đá m�m nhưng l�y đư#c m$u_
+## B1.2 Sức kháng chống chân cọc khoan trên nền đá mềm nhưng lấy đư#c m$u
 
 Phương pháp xác định sức kháng chống chân cọc trên đá có thể áp dụng cho cả sức kháng chống chân cọc trên nền đá mềm IGM như đá phiến sét, bột kết. O’Neill và cộng sự  (1996) đã nhận thấy các công thức B6 đến B8 sau đây có thể áp dụng cho địa chất trung gian giữa đất và đá IGMs Loại II và Loại III, khi các chỉ tiêu của đá trầm tích phân lớp nằm ngang thỏa mãn và có các thông tin về khoảng cách các vết nứt khối đá và độ mở rộng của vết nứt.
 

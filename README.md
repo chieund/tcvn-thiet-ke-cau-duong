@@ -4,8 +4,8 @@ Kho lưu trữ PDF các tiêu chuẩn thiết kế **cầu đường bộ** và 
 TCVN, QCVN, 22TCN (tieu chuan cau duong viet nam, tcvn cau duong bo, tieu chuan thiet ke cau).
 
 - Mỗi tiêu chuẩn một thư mục. Thư mục ghi danh sách file, số trang và sha256.
-- File PDF nằm ở mục **[Releases](https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/releases)**, mỗi tiêu chuẩn một Release.
-- Kiểm tra file sau khi tải: vào thư mục chứa PDF, chạy `sha256sum -c SHA256SUMS` của tiêu chuẩn đó.
+- Mỗi thư mục có `pdf/` (bản gốc) và `md/` (bản text để tra tìm). Xem trực tuyến tại https://chieund.github.io/tieu-chuan-cau-duong-viet-nam
+- Kiểm tra file: vào `<tiêu chuẩn>/pdf/`, chạy `sha256sum -c ../SHA256SUMS`.
 
 ## Danh mục
 
@@ -17,17 +17,17 @@ TCVN, QCVN, 22TCN (tieu chuan cau duong viet nam, tcvn cau duong bo, tieu chuan 
 
 ## Quy ước
 
-- Thư mục và tag Release: `<loại>-<số>-<năm>`. Ví dụ `tcvn-11823-2017`, `qcvn-41-2019`, `22tcn-272-05`.
+- Tên thư mục: `<loại>-<số>-<năm>`. Ví dụ `tcvn-11823-2017`, `qcvn-41-2019`, `22tcn-272-05`.
 - Tên file: `<thư mục>-phan-<số Phần 2 chữ số>-<tên không dấu>.pdf`. Ví dụ `tcvn-11823-2017-phan-05-ket-cau-be-tong.pdf`. Tiêu chuẩn một Phần thì bỏ `phan-NN`.
 - Phiên bản mới của cùng một chuẩn là thư mục mới. Không ghi đè bản cũ, vì hồ sơ cũ vẫn dẫn bản cũ.
 - File giữ nguyên nội dung gốc. Chỉ đổi tên.
-- PDF không commit vào git (`.gitignore`). Chỉ đính vào Release.
+- `md/` sinh tự động bằng `tools/pdf_to_md.py`. Không sửa tay. Sửa thì sinh lại.
 
 ## Thêm một tiêu chuẩn
 
-1. Tạo thư mục `<loại>-<số>-<năm>/` với `README.md`, `SHA256SUMS`, `standards.json` (theo mẫu `tcvn-11823-2017/`).
+1. Tạo thư mục `<loại>-<số>-<năm>/` với `README.md`, `SHA256SUMS`, `standards.json` (theo mẫu `tcvn-11823-2017/`). Đặt PDF vào `<loại>-<số>-<năm>/pdf/`.
 2. Thêm một dòng vào bảng Danh mục ở trên và vào `catalog.json`.
-3. Tạo Release có tag trùng tên thư mục. Đính các file PDF.
+3. Sinh bản md: `pip install pymupdf4llm`, rồi `python3 tools/pdf_to_md.py <loại>-<số>-<năm>`.
 
 ## Dùng cùng skill AI
 

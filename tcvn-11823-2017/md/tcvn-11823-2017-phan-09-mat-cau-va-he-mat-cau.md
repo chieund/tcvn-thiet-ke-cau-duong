@@ -5,7 +5,7 @@
 > công thức bị vỡ khi trích text (dấu căn, chỉ số, phân số).
 > Trước khi trích dẫn số liệu: mở đúng trang trong PDF gốc để đọc lại.
 >
-> PDF gốc: `tcvn-11823-2017-phan-09-mat-cau-va-he-mat-cau.pdf` (29 trang) — https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/releases/download/tcvn-11823-2017/tcvn-11823-2017-phan-09-mat-cau-va-he-mat-cau.pdf
+> PDF gốc: `tcvn-11823-2017-phan-09-mat-cau-va-he-mat-cau.pdf` (29 trang) — https://chieund.github.io/tieu-chuan-cau-duong-viet-nam/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-09-mat-cau-va-he-mat-cau.pdf
 > Quy đổi: trang in = trang PDF + 1. Dấu `〔Trang in N · PDF M〕` đánh dấu đầu mỗi trang.
 
 ---
@@ -671,11 +671,11 @@ Các tấm ván khuôn phải được quy định liên kết với nhau về c
 
 #### 7.4.3 Ván khuôn bê tông
 
-## _7.4.3.1 Chiều dày_
+##### 7.4.3.1 Chiều dày
 
 Chiều dày ván khuôn để lại bằng bê tông không được vượt quá 55% chiều dày của bản sau khi hoàn thành và cũng không được nhỏ hơn 90 mm.
 
-## _7.4.3.2 Cốt thép_
+##### 7.4.3.2 Cốt thép
 
 Các tấm ván khuôn bằng bê tông có thể được tạo dự ứng lực theo phương của nhịp thiết kế.
 
@@ -687,13 +687,13 @@ Nếu được dùng, cốt thép phân bố ở phía dưới có thể đặt 
 
 Lớp bê tông bảo vệ ở phía dưới các bó cáp không nên nhỏ hơn 20 mm.
 
-## _7.4.3.3 Khống chế từ biến và co ngót_
+##### 7.4.3.3 Khống chế từ biến và co ngót
 
 Tuổi bê tông của ván khuôn đúc sẵn tại lúc đổ bê tông tại chỗ cần tính sao cho chênh lệch giữa cả co ngót và từ biên của tấm ván khuôn bê tông đúc sẵn với co ngót của bê tông đổ tại chỗ là ít nhất.
 
 Mặt trên của tấm ván khuôn bê tông cần được làm nhám để đảm bảo sự làm việc liên hợp với bê tông đổ tại chỗ.
 
-## _7.4.3.4 Lớp đệm lót tấm ván khuôn_
+##### 7.4.3.4 Lớp đệm lót tấm ván khuôn
 
 Các đầu của tấm ván  khuôn đúc sẵn cần được tựa liên tục trên vữa đệm hoặc các con kê trong khi thi công để cho bê tông đổ tại chỗ chảy vào khoảng trống giữa tấm ván khuôn và con kê đỡ để hình thành lớp lót bê tông.
 
@@ -787,7 +787,7 @@ Trừ khi có các căn cứ khác, hàn trong sàn mạng bản thép hở cầ
 
 #### 8.2.3 Mặt cầu dạng sàn mạng bản thép được lấp đầy bê tông hoặc lấp một phần
 
-## _8.2.3.1 Tổng quát_
+##### 8.2.3.1 Tổng quát
 
 Loại mặt cầu này bao gồm sàn mạng các bản thép đặt đứng hoặc hệ kết cấu kim loại khác được lấp đầy hoặc lấp một phần bằng bê tông. Cần áp dụng qui định của Điều 8.2.1 cho mặt cầu dạng mạng bản thép được lấp đầy bê tông hoặc lấp một phần.
 
@@ -795,7 +795,7 @@ Loại mặt cầu này bao gồm sàn mạng các bản thép đặt đứng ho
 
 Sàn mạng bản thép được lấp đầy bê tông hoặc lấp một phần phải được nối với cấu kiện đỡ bằng hàn hoặc đinh neo để truyền lực cắt giữa hai mặt tiếp xúc.
 
-## _8.2.3.2  Các yêu cầu thiết kế_
+##### 8.2.3.2  Các yêu cầu thiết kế
 
 Thiết kế mặt cầu sàn mạng bản thép lấp đầy bê tông và lấp đầy một phần phải theo quy định của Điều 8.2.1 tiêu chuẩn này và Điều 6.2.1.8 Phần 4 bộ tiêu chuẩn này.
 
@@ -805,7 +805,7 @@ Khi bê tông đổ tại chỗ, phần kết cấu mạng bản thép của m�
 
 Liên kết bề mặt tiếp giáp giữa phần bản bê tông và sàn mạng bản thép phải theo qui định của Điều 10.10 Phần 6 bộ tiêu chuẩn này. Có thể dùng các thanh thép tròn đường kính 13mm hoặc các neo đinh hàn trên mép các tấm thép để làm neo chịu cắt hoặc đục các lỗ đường kính tối thiểu 19mm ở phía trên của tấm thép của sàn mạng bản thép, sau đó mạng bản thép được đưa ngập vào trong bản bê tông tối thiểu 25mm.
 
-## _8.2.3.3 Trạng thái giới hạn mỏi và nứt gẫy_
+##### 8.2.3.3 Trạng thái giới hạn mỏi và nứt gẫy
 
 Liên kết nội bộ giữa các bộ phận của sàn mạng bản thép của mặt cầu dạng mạng bản thép được lấp đầy bê tông hoặc các mối nối trong phần được lấp bê tông của mạng bản thép
 
@@ -819,7 +819,7 @@ Liên kết nội bộ giữa các bộ phận của sàn mạng bản thép c�
 
 #### 8.2.4 Mặt cầu dạng sàn mạng bản thép hở liên hợp với bản bê tông cốt thép
 
-## _8.2.4.1 Tổng quát_
+##### 8.2.4.1 Tổng quát
 
 Bản mặt cầu có dạng sàn mạng bản thép hở liên hợp bao gồm một sàn mạng bản thép hở (không lấp bê tông) liên hợp với bản bê tông cốt thép đặt trên mặt của sàn mạng bản thép hở. Phải bảo đảm sự làm việc liên hợp giữa bản bê tông và mạng ô bản thép mặt cầu bằng bố trí các neo chịu cắt hoặc bằng biện pháp khác có khả năng chịu được lực cắt và lực nhổ ở mặt tiếp xúc giữa phần bê tông và mạng ô bản thép hở.
 
@@ -827,7 +827,7 @@ Phải bố trí các neo chịu cắt cơ khí để tạo sự làm việc li�
 
 Phải áp dụng các quy định của Điều 8.2.1,, trừ khi có quy định khác. Cần hạn chế ở mức tối thiểu việc bố trí các mối nối không liên tục và mối nối nguội ở loại mặt cầu này.
 
-## _8.2.4.2 Thiết kế_
+##### 8.2.4.2 Thiết kế
 
 Thiết kế bản mặt cầu dạng sàn mạng bản thép hở liên hợp với bản bê tông cốt thép phải theo quy định tại Điều 8.2.1 tiêu chuẩn này và Điều 6.2.1.8. Phần 4 bộ tiêu chuẩn này. Chiều dày tính toán thiết kế của bản mặt cầu phải được chiết giảm dự phòng phần mất mát do mài, xẻ rãnh ghép mộng hoặc hao mòn bê tông.
 
@@ -845,7 +845,7 @@ Mặt tiếp xúc giữa bản bê tông và hệ sàn mạng bản thép phải
 
 **TCVN 11823 - 9:2017**
 
-## _8.2.4.3 Trạng thái giới hạn mỏi_
+##### 8.2.4.3 Trạng thái giới hạn mỏi
 
 Phải kiểm tra mỏi mối hàn liên kết giữa các bản thép trong mạng bản thép của sàn mạng bản thép hở liên hợp với bản bê tông cốt thép.
 
@@ -885,11 +885,11 @@ Hiệu ứng lực trong lớp phủ mặt cầu và ở mặt tiếp xúc với
 
 #### 8.3.4 Phân tích bản mặt cầu trực hướng
 
-## _8.3.4.1 T�ng quát_
+##### 8.3.4.1 Tổng quát
 
 Thiết kế bản mặt cầu trực hướng phải dựa trên cơ sở sử dụng hợp lý ba _Mức độ phân tích thiết kế_ được qui định tại Điều này. Phân tích trạng thái giới hạn mỏi theo ít nhất một trong ba mức độ phân tích này qui định trong các Điều từ 8.3.4.2 đến 8.3.4.4. Dùng mức độ phân tích thiết kế 2 để tính toán các trạng thái giới hạn cường độ,sử dụng, trạng thái giới hạn đặc biệt và tiêu chuẩn thi công.
 
-## _8.3.4.2 Phân tích thi�t k� m�c đ� 1_
+##### 8.3.4.2 Phân tích thiết kế mức độ 1
 
 Phân tích thiết kế mức độ 1 là không dựa trên cơ sở tính toán hoặc rất ít tính toán mà việc lựa chọn định kích thước các chi tiết dựa trên sự đánh giá thông qua thực nghiệm đã có hoặc mới tiến hành.
 
@@ -911,13 +911,13 @@ Khi thực hiện phân tích thiết kế mức độ 1 sử dụng các kết 
 
 ##### 8.3.4.3 Phân tích thiết kế mức độ 2
 
-## _8.3.4.3.1 Tổng quát_
+###### 8.3.4.3.1 Tổng quát
 
 Phân tích thiết kế mức độ 2 dựa trên cơ sở tính gần đúng theo 1 chiều hay 2 chiều của một chi tiết nào đấy của bản trực hướng vì sự phân tích gần đúng này là đủ chính xác cho chi tiết đó hoặc là cho một chi tiết nó tương tự với một chi tiết đã được thí nghiệm trước đó như qui định ở mức độ phân tích thiết kế 1. Các tính toán này chỉ thực hiện cho ứng suất pháp và không tính ứng suất tập trung cục bộ.
 
 Chiều rộng có hiệu của bản mặt cầu cùng làm việc với sườn được xác định theo quy định ở Điều 6.2.6.4 Phần 4 bộ tiêu chuẩn này.
 
-## _8.3.4.3.2 Mặt cầu sườn hở_
+###### 8.3.4.3.2 Mặt cầu sườn hở
 
 Sườn hở có thể phân tích như một dầm liên tục tựa trên các dầm-sàn. Chiều rộng có hiệu của bản mặt cầu cùng làm việc với sườn được xác định theo quy định ở Điều 6.2.6.4 Phần 4 bộ tiêu chuẩn này
 
@@ -925,13 +925,13 @@ Với các nhịp sườn không lớn hơn 4500 mm tải trọng trên một s�
 
 Với các nhịp sườn nhỏ hơn 3000 mm hoặc mặt cầu có dầm sàn thấp, độ mềm của dầm sàn phải được xem xét trong tính toán hiệu ứng lực trong sườn.
 
-## _8.3.4.3.3  Mặt cầu sườn kín_
+###### 8.3.4.3.3  Mặt cầu sườn kín
 
 Để phân tích tổng thể mặt cầu có sườn kín có thể dùng phương pháp nửa thực nghiệm của Pellkan-Esslinger. Hiệu ứng lực trên một sườn kín với nhịp không lớn hơn 6000 mm có thể tính theo tải trọng bánh xe đặt lên một sườn, bỏ qua hiệu ứng của tải trọng bánh xe bên cạnh theo phương ngang.
 
 Đối với nhịp sườn dài hơn, điều chỉnh hiệu ứng tải trọng trên sườn phải được tính toán.
 
-## _8.3.4.4 Phân tích thi�t k� m�c đ� 3_
+##### 8.3.4.4 Phân tích thiết kế mức độ 3
 
 Các chi tiết của bản trực hướng mới có thể được thiết kế theo kết quả tính toán chính xác 3 chiều như qui định trong Điều 6.3.2.3 Phần 4 bộ tiêu chuẩn này và các qui định dưới đây. Đối với phân tích mỏi, kỹ thuật mô hình hóa kết cấu phải bao gồm :
 
@@ -965,7 +965,7 @@ f1,5 =  ứng suất ở mặt cách chân mối hàn 1,5t  (MPa)
 
 #### 8.3.5 Thiết kế
 
-## _8.3.5.1 Cộng tác dụng  hiệu ứng cục bộ và tổng thể_
+##### 8.3.5.1 Cộng tác dụng  hiệu ứng cục bộ và tổng thể
 
 Trong tính toán ứng lực cực trị của mặt cầu, tổ hợp ứng lực cục bộ và ứng lực tổng thể cần được xác định theo Điều 14.3 Phần 6 bộ tiêu chuẩn này
 
@@ -977,23 +977,23 @@ Trong tính toán ứng lực cực trị của mặt cầu, tổ hợp ứng l�
 
 **TCVN 11823 - 9:2017**
 
-## _8.3.5.2 Các trạng thái giới hạn_
+##### 8.3.5.2 Các trạng thái giới hạn
 
-## _8.3.5.2.1 Tổng quát_
+###### 8.3.5.2.1 Tổng quát
 
 Mặt cầu trực hướng phải đựoc thiết kế thỏa mãn các yêu cầu của Phần 6 bộ tiêu chuẩn này ở mọi trạng thái giới hạn đựợc áp dụng, trừ các quy định khác ở đây.
 
-## _8.3.5.2.2 Trạng thái giới hạn sử dụng_
+###### 8.3.5.2.2 Trạng thái giới hạn sử dụng
 
 Ở trạng thái giới hạn sử dụng, mặt cầu cần thoả mãn các yêu cầu quy định ở Điều 5.2.6 Phần 2 bộ tiêu chuẩn này
 
-## _8.3.5.2.3  Trạng thái giới hạn cường độ_
+###### 8.3.5.2.3  Trạng thái giới hạn cường độ
 
 Khi xét trạng thái giới hạn cường độ đối với tổ hợp các hiệu ứng lực cục bộ và tổng thể phải áp dụng các quy định của Điều 14.3 Phần 6 bộ tiêu chuẩn này.
 
 Các hiệu ứng mất ổn định do nén của mặt cầu trực hướng cần được khảo sát ở trạng thái giới hạn cường độ. Nếu mất ổn định không khống chế thì sức kháng của bản mặt cầu trực hướng phải dựa vào việc đạt đến giới hạn chảy ở mọi điểm của mặt cắt.
 
-## _8.3.5.2.4  Trạng thái giới hạn mỏi_
+###### 8.3.5.2.4  Trạng thái giới hạn mỏi
 
 Các chi tiết kết cấu được đánh giá chịu mỏi tùy theo mức độ phân tích thiết kế thích hợp như qui định ở Điều 8.3.4. Các qui định của Điều 6.1.2 Phần 6 bộ tiêu chuẩn này phảI được áp dụng cho các tảI trọng gây ra mỏi.
 
@@ -1001,11 +1001,11 @@ Các quy tắc thiết kế mỏi ít nghiêm ngặt hơn có thể được xem
 
 #### 8.3.6 Yêu cầu cấu tạo
 
-## _8.3.6.1  Chiều dày tối thiểu của bản_
+##### 8.3.6.1  Chiều dày tối thiểu của bản
 
 Chiều dày tối thiểu của bản thép các chi tiết phải theo qui định của Điều 7.3 Phần 6 bộ tiêu chuẩn này.
 
-## _8.3.6.2  Sườn kín_
+##### 8.3.6.2  Sườn kín
 
 Mối hàn một phía giữa bản thành của sườn kín với tẩm bản mặt phải đạt độ ngấu tới 80% và tối thiểu ngấu được 70% và không được cháy mối hàn. Trước khi hàn phải được gá định vị kẹp chặt với khe hở nhỏ hơn 0,5mm.
 
@@ -1017,11 +1017,11 @@ Mối hàn một phía giữa bản thành của sườn kín với tẩm bản 
 
 **TCVN 11823 - 9:2017**
 
-## _8.3.6.3 Mối hàn không cho phép lên mặt cầu trực hướng_
+##### 8.3.6.3 Mối hàn không cho phép lên mặt cầu trực hướng
 
 Không cho phép hàn các thiết bị phụ, các giá đỡ thiết bị, các móc để nâng hoặc các vấu neo chịu cắt lên bản mặt cầu hoặc lên sườn.
 
-## _8.3.6.4  Chi tiết mặt cầu và sườn_
+##### 8.3.6.4  Chi tiết mặt cầu và sườn
 
 Các mối nối mặt cầu và sườn phải được hàn hoặc liên kết bằng bu lông cường độ cao; Sườn chạy liên tục qua các lỗ cắt trên bản bụng của dầm-sàn như trên Hình 3.
 

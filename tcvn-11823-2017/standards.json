@@ -2,8 +2,8 @@
   "id": "tcvn-11823-2017",
   "standard": "TCVN 11823:2017",
   "title": "Thiết kế cầu đường bộ",
-  "release_tag": "tcvn-11823-2017",
-  "release_base_url": "https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/releases/download/tcvn-11823-2017/",
+  "base_url": "https://chieund.github.io/tieu-chuan-cau-duong-viet-nam/tcvn-11823-2017/pdf/",
+  "md_base_url": "https://chieund.github.io/tieu-chuan-cau-duong-viet-nam/tcvn-11823-2017/md/",
   "downloaded": "2026-12-01",
   "parts": [
     {

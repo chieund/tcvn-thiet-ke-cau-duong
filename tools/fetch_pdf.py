@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tải PDF từ Release về <tiêu chuẩn>/pdf/ và kiểm tra sha256.
+"""Tải PDF từ GitHub Pages về <tiêu chuẩn>/pdf/ và kiểm tra sha256 (dùng khi không clone repo).
 
 Chỉ dùng thư viện chuẩn. File đã có và đúng sha256 thì bỏ qua.
 Lệch sha256: báo lỗi, giữ file tải về với đuôi .mismatch.pdf, không ghi đè.
@@ -45,7 +45,7 @@ def fetch_standard(std_id: str, check_only: bool) -> tuple[int, int]:
             continue
         tmp = dst.with_suffix(".part")
         try:
-            req = urllib.request.Request(man["release_base_url"] + p["file"],
+            req = urllib.request.Request(man["base_url"] + p["file"],
                                          headers={"User-Agent": "fetch-pdf/1.0"})
             with urllib.request.urlopen(req, timeout=120) as r, tmp.open("wb") as f:
                 while chunk := r.read(1 << 20):
@@ -57,7 +57,7 @@ def fetch_standard(std_id: str, check_only: bool) -> tuple[int, int]:
         if sha256(tmp) != p["sha256"]:
             mism = dst.with_suffix(".mismatch.pdf")
             tmp.replace(mism)
-            print(f"LỆCH    {p['file']}  file trong Release đã đổi. Lưu tại {mism.name}.",
+            print(f"LỆCH    {p['file']}  file nguồn đã đổi. Lưu tại {mism.name}.",
                   file=sys.stderr)
             continue
         tmp.replace(dst)

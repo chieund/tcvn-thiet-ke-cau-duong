@@ -5,7 +5,7 @@
 > công thức bị vỡ khi trích text (dấu căn, chỉ số, phân số).
 > Trước khi trích dẫn số liệu: mở đúng trang trong PDF gốc để đọc lại.
 >
-> PDF gốc: `tcvn-11823-2017-phan-04-phan-tich-va-danh-gia-ket-cau.pdf` (79 trang) — https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/releases/download/tcvn-11823-2017/tcvn-11823-2017-phan-04-phan-tich-va-danh-gia-ket-cau.pdf
+> PDF gốc: `tcvn-11823-2017-phan-04-phan-tich-va-danh-gia-ket-cau.pdf` (79 trang) — https://chieund.github.io/tieu-chuan-cau-duong-viet-nam/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-04-phan-tich-va-danh-gia-ket-cau.pdf
 > Quy đổi: trang in = trang PDF + 1. Dấu `〔Trang in N · PDF M〕` đánh dấu đầu mỗi trang.
 
 ---
@@ -775,7 +775,7 @@ Nếu biến dạng của kết cấu không tạo ra sự thay đổi đáng k�
 
 #### 5.3.2 Lý thuyết biến dạng lớn
 
-## _5.3.2.1 T�ng quát_
+##### 5.3.2.1 Tổng quát
 
 Nếu biến dạng của kết cấu gây ra thay đổi đáng kể về hiệu ứng lực thì phải xét các tác động của biến dạng trong các phương trình về điều kiện cân bằng.
 
@@ -793,13 +793,13 @@ Các hiệu ứng tương tác của các lực nén và kéo dọc trục trong
 
 Phải dùng tải trọng tính toán và không áp dụng nguyên lý cộng tác dụng của hiệu ứng lực trong phạm vi không tuyến tính. Thứ tự đặt tải trọng trong phân tích không tuyến tính phải theo đúng thứ tự đặt tải thực tế trên cầu.
 
-## _5.3.2.2 Các ph��ng pháp tính x�p x�_
+##### 5.3.2.2 Các phương pháp tính xấp xỉ
 
-## _5.3.2.2.1 Tổng quát_
+###### 5.3.2.2.1 Tổng quát
 
 Khi trong Phần 5 và 6 bộ tiêu chuẩn này qui định cho phép, các ảnh hưởng của biến dạng đối với hiệu ứng lực trên các cột kiểu dầm (cột chịu nén lệch tâm) và các vòm thoả mãn các quy định của Bộ Tiêu chuẩn này, có thể tính xấp xỉ bằng phương pháp điều chỉnh bước đơn, thường gọi là phương pháp khuyếch đại mô men.
 
-## _5.3.2.2.2 Áp dụng phương pháp khuyếch  đại mô men tính cột chịu nén lệch tâm_
+###### 5.3.2.2.2 Áp dụng phương pháp khuyếch  đại mô men tính cột chịu nén lệch tâm
 
 Mô men hoặc ứng suất tính toán có thể được tăng lên để phản ánh hiệu ứng của biến dạng như sau:
 
@@ -889,7 +889,7 @@ Khi các cấu kiện chịu nén bị uốn theo cả hai trục chính, mô me
 
 Khi nhóm các cấu kiện chịu nén trên một cao độ bao gồm mố kiểu khung hoặc khi chúng được nối chắc chắn với cùng một kết cấu phần trên và tất cả cùng chống sự oằn của kết cấu, giá trị của δs phải được tính cho một nhóm cấu kiện với ∑Pu và ∑Pe tương đương với tổng của tất cả các cột trong nhóm.
 
-## _5.3.2.2.3 Áp dụng phương pháp khuyếch đại mô men để tính kết cấu  vòm_
+###### 5.3.2.2.3 Áp dụng phương pháp khuyếch đại mô men để tính kết cấu  vòm
 
 Mô men do hoạt tải và lực xung kích đã tính được nhờ phép phân tích biến dạng nhỏ phải được tăng lên bằng hệ số khuyếch đại mô men, δb, như chỉ ra trong Điều 5.3.2.2.2, với các thông số được định nghĩa sau:
 
@@ -908,7 +908,7 @@ Mô men do hoạt tải và lực xung kích đã tính được nhờ phép ph�
 |0,2 – 0,3|1,13|0,70|0,70|
 |0,3 – 0,4|1,16|1,16|0,72|
 
-## _5.3.2.3 Các ph��ng pháp chính xác_
+##### 5.3.2.3 Các phương pháp chính xác
 
 Các phương pháp phân tích chính xác phải được dựa trên khái niệm về các lực thoả mãn điều kiện cân bằng tại vị trí biến dạng.
 
@@ -948,7 +948,7 @@ Nếu chiều dài nhịp của kết cấu phần trên với các mặt cắt 
 
 #### 6.1.2 Các kết cấu cong trong mặt bằng
 
-## _6.1.2.1 T�ng quát_
+##### 6.1.2.1 Tổng quát
 
 28
 
@@ -964,13 +964,13 @@ Khi phân tích phải xem xét việc định hướng gối và neo giữ gố
 
 Sự vặn của mặt cắt ngang không cần phải được xem xét trong phân tích kết cấu. Tác dụng lực ly tâm sẽ được xem xét theo Điều 6.3 Phần 3 bộ tiêu chuẩn này.
 
-## _6.1.2.2 K�t c�u nh�p d�m đ�n c�ng ch�u xo�n_
+##### 6.1.2.2 Kết cấu nhịp dầm đơn c�ng chịu xoắn
 
 Trừ các cầu dầm hộp bê tông cốt thép, kết cấu nhịp dầm đơn cong trong mặt bằng, cứng chịu xoắn thoả mãn điều kiện của Điều 6.1.1, có thể được phân tích nội lực kết cấu tổng thể theo mô hình dầm đốt sống cong.
 
 Vị trí đường tim của loại dầm này phải lấy theo đường đi qua trọng tâm của mặt cắt, và phải tính độ lệch tâm của tải trọng bản thân bằng cách xem xét thể tích.
 
-## _6.1.2.3 C�u d�m h�p bê tông_
+##### 6.1.2.3 Cầu dầm hộp bê tông
 
 Các cầu dầm hộp bêtông dạng cong bằng có thể được thiết kế với các phân đoạn thẳng có các góc ở tâm lên tới 12<sup>0</sup> trong một nhịp, trừ khi có những lo ngại về hiệu ứng tải trọng khác.
 
@@ -996,13 +996,13 @@ Kết cấu phần trên dầm hộp bê tông thi công phân đoạn dạng co
 
 〔Trang in 31 · PDF 30〕
 
-## _6.1.2.4 K�t c�u ph�n trên nhi�u d�m thép_
+##### 6.1.2.4 Kết cấu phần trên nhiều dầm thép
 
-## _6.1.2.4.1Tổng quát_
+## 6.1.2.4.1Tổng quát
 
 Kết cấu phần trên dạng cong bằng có thể được phân tích như lưới hoặc miền liên tục trong đó các phân đoạn của dầm dọc được giả định là thẳng giữa các nút. Độ lệch tâm thực tế giữa các phân khúc không được vượt quá 2,5% chiều dài của phân khúc.
 
-## _6.1.2.4.2 Dầm - I_
+###### 6.1.2.4.2 Dầm - I
 
 Ảnh hưởng của độ cong tới sự ổn định được xem xét cho tất cả các dầm I-cong.
 
@@ -1032,7 +1032,7 @@ Một dầm I trong cầu đáp ứng các tiêu chí này có thể được ph
 
 Khung ngang hoặc vách ngăn được thiết kế theo Điều 7.4 và Điều 13 Phần 6 bộ tiêu chuẩn này với các lực được tính toán hợp lý. Khoảng cách khung ngang được bố trí hợp lý để hạn chế uốn bản cánh trong các dầm.
 
-## _6.1.2.4.3 Dầm hộp kín và dầm mặt cắt hình chậu_
+###### 6.1.2.4.3 Dầm hộp kín và dầm mặt cắt hình chậu
 
 Ảnh hưởng của độ cong tới cường độ và sự ổn định sẽ được xem xét cho tất cả dầm hộp cong.
 
@@ -1058,7 +1058,7 @@ Kết cấu khung ngang hoặc vách ngăn được thiết kế phù hợp vớ
 
 #### 6.2.1 Mặt cầu
 
-## _6.2.1.1 T�ng quát_
+##### 6.2.1.1 Tổng quát
 
 Phương pháp phân tích gần đúng trong đó mặt cầu được chia thành những dải nhỏ vuông góc với các cấu kiện đỡ phải được xem như chấp nhận được đối với các mặt cầu không phải là:
 
@@ -1068,13 +1068,13 @@ Phương pháp phân tích gần đúng trong đó mặt cầu được chia th�
 
 Khi áp dụng phương pháp dải thì phải lấy mô men dương cực trị trong bất cứ khoang sàn giữa các dầm để áp dụng cho tất cả các vùng có mô men dương. Tương tự phải lấy mô men âm cực trị trên bất cứ dầm nào để áp dụng cho tất cả các vùng có mô men âm.
 
-## _6.2.1.2 Kh� năng áp d�ng_
+##### 6.2.1.2 Khả năng áp dụng
 
 Đối với những loại mặt cầu bằng cấu kiện chế tạo sẵn, có thể được phép dùng các công cụ trợ giúp thiết kế thay cho phân tích kết cấu, nếu tính năng của tấm bản mặt cầu đã được lập thành hồ sơ và có những luận cứ kỹ thuật thoả đáng.
 
 Đối với các cầu bản và các bản bê tông có nhịp lớn hơn 4600mm và có hướng nhịp tính toán là song song với hướng xe chạy, phải áp dụng Điều 6.2.3.
 
-## _6.2.1.3 B� r�ng c�a các d�i t��ng đ��ng bên trong_
+##### 6.2.1.3 Bề rộng của các dải tương đương bên trong
 
 Có thể lấy bề rộng dải tương đương của mặt cầu theo Bảng 3. Khi kết cấu nhịp cầu chủ yếu đặt theo hướng song song với hướng xe chạy, các dải nhỏ đỡ tải trọng trục xe không được lấy lớn hơn 1000mm cho hệ mạng bản thép kiểu hở, và không được lấy lớn hơn 3600mm cho tất cả các loại mặt cầu khác mà ở đó xét việc chất tải trọng lên nhiều
 
@@ -1115,25 +1115,25 @@ làn. Đối với phần hẫng của mặt cầu, khi thích hợp, có thể 
 
 〔Trang in 34 · PDF 33〕
 
-## _6.2.1.4 B� r�ng d�i t��ng đ��ng t�i các mép c�a b�n_
+##### 6.2.1.4 Bề rộng dải tương đương tại các mép của bản
 
-## _6.2.1.4.1 Tổng quát_
+###### 6.2.1.4.1 Tổng quát
 
 Khi thiết kế, phải xem như có dầm mép biên quy ước là một chiều rộng dải băng quy giảm được quy định dưới đây. Bất kỳ gờ tăng chiều dày cục bộ nào gắn liền với nó hay bộ phận nhô ra có tác dụng tăng cứng cho bản mặt cầu nằm trong bề rộng dải bản quy giảm có thể được coi là cùng làm việc với bề rộng dải quy giảm như các dầm biên qui ước.
 
-## _6.2.1.4.2 Các mép dọc_
+###### 6.2.1.4.2 Các mép dọc
 
 Dầm gờ mép được coi là chịu lực một hàng bánh xe và khi thích hợp, một phần nhánh của tải trọng làn thiết kế.
 
 Khi mặt cầu chủ yếu có nhịp bắc theo hướng xe chạy, bề rộng có hiệu của dải, có hoặc không có gờ biên, có thể được lấy giá trị bằng tổng của: Khoảng cách giữa mép của bản với bề mặt trong của lan can giao thông, cộng với 300 mm và cộng với 1/4 bề rộng của dải như trong Điều 6.2.1.3 hoặc 6.2.10,một cách phù hợp,nhưng không quá 1/2 chiều rộng toàn bộ dải hoặc 1800 mm.
 
-## _6.2.1.4.3 Các mép ngang_
+###### 6.2.1.4.3 Các mép ngang
 
 Dầm ngoài được coi là chịu lực một trục của xe tải thiết kế trong một hoặc nhiều làn thiết kế, được định vị trí để tạo ra các hiệu ứng lực lớn nhất. Hệ số làn xe và tải trọng xung kích được áp dụng.
 
 Bề rộng có hiệu của dải, có hoặc không có dầm biên có thể được lấy bằng tổng của: khoảng cách giữa mép ngang của bản và đường trục của gối, thường là bản bụng dầm cộng với 1/2 bề rộng của dải như trong Điều 6.2.1.3, nhưng không vượt quá bề rộng dải tổng cộng, như Điều 6.2.1.3.
 
-## _6.2.1.5 Phân b� t�i tr�ng bánh xe_
+##### 6.2.1.5 Phân bố tải trọng bánh xe
 
 Nếu khoảng cách của các cấu kiện đỡ theo hướng phụ vượt quá 1,5 lần khoảng cách theo hướng chính, tất cả tải trọng bánh xe phải coi như được đặt lên dải chính, và các quy định trong Điều 7.3.2 Phần 9 bộ tiêu chuẩn này có thể được áp dụng cho hướng phụ.
 
@@ -1156,7 +1156,7 @@ S = khoảng cách giữa các cấu kiện đỡ (mm)
 
 〔Trang in 35 · PDF 34〕
 
-## _6.2.1.6 Tính toán các hi�u �ng l�c_
+##### 6.2.1.6 Tính toán các hiệu �ng lực
 
 Các dải bản mặt cầu phải được coi như các dầm liên tục hoặc dầm đơn giản. Chiều dài nhịp phải được lấy bằng khoảng cách tim đến tim giữa các cấu kiện đỡ. Nhằm xác định hiệu ứng lực trong các dải, các cấu kiện đỡ phải được giả thiết là cứng vô hạn.
 
@@ -1174,13 +1174,13 @@ Mặt cắt thiết kế cho các mô men âm và lực cắt có thể được
 
 Đối với các dầm hộp hở, mỗi vách hộp phải được coi như là một gối đỡ riêng biệt của bản mặt cầu. Khoảng cách giữa tim mỗi vách đến các mặt cắt thiết kế mô men âm liền kề sẽ được xác định dựa trên biện pháp thi công hộp và hình dạng mặt đỉnh của vách để theo cách sử dụng các yêu cầu nêu trên.
 
-## _6.2.1.7 Hi�u �ng khung c�a m�t c�t ngang_
+##### 6.2.1.7 Hiệu �ng khung của mặt cắt ngang
 
 Khi mặt cầu là một phần không tách rời của mặt cắt nhiều ngăn hoặc mặt cắt hình hộp, thì độ cứng uốn hoặc xoắn của các thành phần đỡ của mặt cắt, tức là các bản bụng dầm và bản đáy dầm có thể gây ra các nội lực đáng kể trong bản mặt cầu. Phải đưa các thành phần đó vào trong tính toán bản mặt cầu.
 
 Nếu chiều dài của phân đoạn khung được mô hình hoá như bề rộng của dải tương đương, có thể sử dụng các quy định của các Điều 6.2.1.3, 6.2.1.5 và 6.2.1.6.
 
-## _6.2.1.8 N�i l�c do ho�t t�i c�a m�ng b�n thép  đ��c l�p đ�y bê tông hay  l�p đ�y m�t ph�n và m�ng b�n thép không đ��c l�p bê tông, liên h�p v�i b�n  bê tông c�t thép_
+##### 6.2.1.8 Nội lực do hoạt tải của mạng bản thép  được lấp đầy bê tông hay  lấp đầy một phần và mạng bản thép không được lấp bê tông, liên hợp với bản  bê tông cốt thép
 
 Mô men do hoạt tải, N-mm/mm của bản, có thể được xác định như sau :
 
@@ -1234,7 +1234,7 @@ Mô men mỏi có thể được xác định trên toàn bộ chiều dài nh�
 <!-- Start of picture text -->
 1 , 26 D ,011 L 3<br>∆ pa = Dx (13)<br><!-- End of picture text -->
 
-## _6.2.1.9 Phép phân tích phi tuy�n_
+##### 6.2.1.9 Phép phân tích phi tuyến
 
 Có thể cho phép dùng phương pháp phân tích phần tử hữu hạn phi tuyến hoặc phương pháp đường chảy.
 
@@ -1246,7 +1246,7 @@ Có thể cho phép dùng phương pháp phân tích phần tử hữu hạn phi
 
 #### 6.2.2 Các loại cầu dầm - bản
 
-## _6.2.2.1 T�ng quát_
+##### 6.2.2.1 Tổng quát
 
 Cầu dầm – bản là loại cầu trên mặt cắt ngang có hệ dầm đỡ bản mặt cầu. Các quy định của Điều này có thể được áp dụng cho cầu dầm thẳng và cầu bê tông cong bằng, cũng như cầu dầm thép cong bằng phù hợp với các quy định của Điều 6.1.2.4. Các quy định của Điều này cũng có thể được sử dụng để xác định một điểm khởi đầu cho một số phương pháp phân tích để xác định tác dụng lực trong các dầm cong với bất kỳ mức độ cong trên mặt bằng.
 
@@ -1410,9 +1410,9 @@ S = khoảng cách của các dầm hoặc các vách bản bụng dầm (mm) Tg
 
 Đối với hộp bê tông nhiều ngăn đổ tại chỗ được thể hiện như mặt cắt “d” trong Bảng 4, hệ số phân bố trong Điều 6.2.2.2 và 6.2.2.3 sẽ được áp dụng đối với mặt cắt có hình dạng qui ước bao gồm bụng dầm, bản  hẫng của bụng dầm ngoài, và một nửa các bản cánh liên quan giữa bụng dầm được xem xét và bụng biên liền kề hoặc giữa các bụng dầm.
 
-## _6.2.2.2 Ph��ng pháp h� s� phân b� dùng cho mô men và l�c c�t_
+##### 6.2.2.2 Phương pháp hệ số phân bố dùng cho mô men và lực cắt
 
-## _6.2.2.2.1 Các dầm bên trong với mặt cầu bê tông_
+###### 6.2.2.2.1 Các dầm bên trong với mặt cầu bê tông
 
 Có thể xác định mô men uốn do hoạt tải đối với các dầm bên trong với mặt cầu bê tông bằng cách áp dụng hệ số phân hoạt tải, g, cho trong Bảng 6.
 
@@ -1474,7 +1474,7 @@ Khi cự ly của các dầm hộp biến đổi theo chiều dài của cầu, 
 |Mặt cầu dạng<br>mạng bản thép<br>đặt trên dầm<br>thép||S/2300 nếu tg< 100mm<br>S/3050 nếu tg≥100mm<br>Hai hoặc hơn hai làn thiết kếchịu tải:<br>S/2400 nếu tg< 100mm<br>S/3050 nếu tg≥100mm|S≤3200 mm|
 |Mặt cầu trên<br>nhiều dầm hộp<br>thép|b, c|Sốlàn chịu tải bất kỳ:<br>L<br>b<br>L<br>N<br>425<br>,0<br>N<br>N<br>85<br>,0<br>05<br>,0<br>+<br>+|5,1<br>N<br>N<br>5,0<br>b<br>L ≤<br>≤|
 
-## _6.2.2.2.2 Các dầm bên trong có mặt cầu bằng bản thép lượn sóng_
+###### 6.2.2.2.2 Các dầm bên trong có mặt cầu bằng bản thép lượn sóng
 
 Có thể xác định mô men uốn do do hoạt tải đối với dầm bên trong có mặt cầu là tấm thép lượn sóng bằng cách áp dụng hệ số phân bố hoạt tải g, nêu trong Bảng 7.
 
@@ -1484,7 +1484,7 @@ Có thể xác định mô men uốn do do hoạt tải đối với dầm bên 
 |---|---|---|
 |S/2800|S/2700|S≤1700<br>tg≥50|
 
-## _6.2.2.2.3 Các dầm biên_
+###### 6.2.2.2.3 Các dầm biên
 
 Có thể xác định mô men uốn do hoạt tải của các dầm biên bằng cách áp dụng hệ số phân bố hoạt tải, g, nêu trong Bảng 8. Nếu cự ly giữa các dầm khác nhau thì hệ số g cho dầm biên là hàm số của gbên trong, gbên trong xác định theo khoảng cách giữa dầm biên và dầm bên trong thứ nhất.
 
@@ -1527,7 +1527,7 @@ Trong các mặt cắt ngang cầu thép loại dầm - bản có vách ngăn ho
 
 〔Trang in 49 · PDF 48〕
 
-## _6.2.2.2.4 Cầu chéo_
+###### 6.2.2.2.4 Cầu chéo
 
 Khi đường tim của các gối tựa là chéo và độ sai khác giữa các góc chéo của hai đường kề nhau của các gối tựa không vượt quá 10<sup>0</sup> thì có thể giảm mô men uốn trong dầm theo Bảng 9.
 
@@ -1538,7 +1538,7 @@ Khi đường tim của các gối tựa là chéo và độ sai khác giữa c�
 |Mặt cầu bê tông,<br>mặt cầu dạng lưới<br>lấp bê tôngđầy<br>hoặc lấp một phần<br>trên dầm bê tông<br>hoặc thép; dầm bê<br>tông chữT, mặt<br>cắt T hoặc T kép|Cho a, e, k và<br>cũng dùng cho i, j<br>nếuđược liên kết<br>đủchặt chẽ đểlàm<br>việc nhưmột khối|1-c1(tanθ)<sup>1,5</sup><br>0,5<br>0,25<br>3<br>g<br>g<br>1<br>L<br>S<br>Lt<br>K<br>0,25<br>c<br><br><br><br><br><br><br><sup></sup><br><br><br><sup></sup><br><br><br>=<br>Nếuθ< 30<sup>0</sup>thì c1= 0,0<br>Nếuθ>60<sup>0</sup>sửdụngθ=<br>60<sup>0</sup>|30<sup>0</sup>≤θ≤60<sup>0</sup><br>1100≤S≤4900<br>6000≤L≤73000<br>Nb≥4|
 |Mặt cầu bê tông<br>trên dầm hộp bê<br>tông mởrộng.<br>Dầm hộp bê tông<br>và mặt cắt T kép<br>sửdụng trong các<br>kết cấu nhiều nhịp|b, c, f, g|1,05 – 0,25 tgθ≤1,0<br>Nếuθ> 60<sup>0</sup>sửdụngθ=<br>60<sup>0</sup>|0≤θ≤60<sup>0</sup>|
 
-## _6.2.2.2.5 Mô men uốn và lực cắt trong dầm ngang hệ mặt cầu_
+###### 6.2.2.2.5 Mô men uốn và lực cắt trong dầm ngang hệ mặt cầu
 
 Nếu mặt cầu được tựa trực tiếp lên dầm ngang hệ mặt cầu thì dầm ngang có thể được thiết kế với các tải trọng được xác định theo Bảng 10.
 
@@ -1559,9 +1559,9 @@ Các hệ số phân bố hoạt tải cho trong Bảng 10 phải được sử 
 |Mạng bản thép và mặt cầu mạng bản<br>thép không lấp bê tông liên hợp với<br>bản bê tông cốt thép|1800<br>S|tg> 100<br>S≤1800|
 |Tấm mặt cầu thép lượn sóng|1700<br>S|tg ≥50|
 
-## _6.2.2.3 Ph��ng pháp h� s� phân b� cho l�c c�t_
+##### 6.2.2.3 Phương pháp hệ số phân bố cho lực cắt
 
-## _6.2.2.3.1 Các dầm bên trong_
+###### 6.2.2.3.1 Các dầm bên trong
 
 Có thể xác định lực cắt do hoạt tải đối với các dầm bên trong bằng cách áp dụng các hệ số phân bố hoạt tải qui định trong Bảng 11. Đối với các loại dầm bên trong không được liệt kê trong Bảng 11, sự phân bố của bánh xe hoặc trục xe nằm giáp đầu nhịp dầm phải tính theo quy tắc đòn bẩy.
 
@@ -1601,7 +1601,7 @@ Có thể xác định lực cắt do hoạt tải đối với các dầm bên 
 |Mặt cầu dạng<br>mạng bản  thép<br>trên các dầm thép|a|Quy tắcđòn bẩy|Quy tắcđòn bẩy|Không giới hạn|
 |Mặt cầu bê tông<br>trên dầm thép<br>nhiều hộp|b, c||Nhưquiđịnh trong Bảng|6|
 
-## _6.2.2.3.2 Các dầm biên_
+###### 6.2.2.3.2 Các dầm biên
 
 Phải xác định lực cắt do hoạt tải của các dầm biên bằng cách áp dụng các hệ số phân bố hoạt tải qui định trong Bảng 12. Đối với các trường hợp không nêu ở Bảng 11 và Bảng 12, sự phân bố hoạt tải trên các dầm biên sẽ được xác định bằng cách sử dụng quy tắc đòn bẩy.
 
@@ -1637,7 +1637,7 @@ Phải áp dụng các quy định phụ cho các dầm biên của các loại 
 
 〔Trang in 54 · PDF 53〕
 
-## _6.2.2.3.3 Các cầu chéo_
+###### 6.2.2.3.3 Các cầu chéo
 
 Phải điều chỉnh lực cắt trong dầm biên tại góc tù của cầu khi đường tim của gối bị chéo, phải lấy giá trị của hệ số điều chỉnh từ Bảng 13 để điều chỉnh hệ số phân bố hoạt tải g, đã qui định trong Bảng 11 cho các dầm bên trong và trong Bảng 12 đối với dầm biên. Không nên dùng hệ số này cho mô hình tính gối chéo.
 
@@ -1658,13 +1658,13 @@ Khi xác định lực cắt đầu dầm trong các cầu nhiều dầm phải 
 
 〔Trang in 55 · PDF 54〕
 
-## _6.2.2.4 C�u thép cong_
+##### 6.2.2.4 Cầu thép cong
 
 Phương pháp phân tích gần đúng có thể được sử dụng để phân tích cầu thép cong. Phải lựa chọn phương pháp phân tích gần đúng thích hợp, đáp ứng các yêu cầu quy định tại Điều 4.
 
 Trong các hệ thống cong, cần xem xét đặt lan can, vỉa hè, các rào chắn và các dòng tải trọng nặng khác tại vị trí thực tế của chúng trên cầu. Lớp phủ mặt cầu và tải trọng phân bố khác có thể được giả định phân bố đều cho các dầm trên mặt cắt ngang.
 
-## _6.2.2.5 T�i tr�ng đ�c bi�t v�i ph��ng ti�n giao thông khác_
+##### 6.2.2.5 Tải trọng đặc biệt với phương tiện giao thông khác
 
 Các quy định của Điều này có thể áp dụng khi các phương pháp phân tích gần đúng để phân tích cầu dầm - bản quy định tại Điều 6.2.2 và loại cầu bản quy định tại Điều 6.2.3 được sử dụng. Các quy định của Điều này không được áp dụng trong trường hợp sau:
 
@@ -1760,7 +1760,7 @@ Các loại giàn kiểu Vierendeel (loại dàn với các thanh dàn liên nú
 
 #### 6.2.6 Bề rộng bản cánh có hiệu của dầm
 
-## _6.2.6.1 T�ng quát_
+##### 6.2.6.1 Tổng quát
 
 Trừ khi được quy định khác trong Điều này hoặc trong các Điều 6.2.6.2, 6.2.6.3 hoặc 6.2.6.5, bề rộng có hiệu của bản bê tông trong một dầm liên hợp hay dầm bê tông liền khối được lấy bằng một dải rộng vuông góc với trục của dầm cần xác định độ cứng mặt cắt để tính sức kháng uốn.  Bề rộng của bản mặt cầu thép trực hướng xác định theo qui định của Điều 6.2.6.4. Khi có yêu cầu tính độ võng do hoạt tải, phải áp dụng các qui định của Điều 5.2.6.2 Phần 2 bộ tiêu chuẩn này..
 
@@ -1795,7 +1795,7 @@ kề L/S nhỏ hơn 2 và chiều rộng cánh hẫng của bản lớn hơn 0,5
 
 - Bản được thiết kế có cấu tạo làm việc theo hai hướng.
 
-## _6.2.6.2 Các d�m bê tông h�p và d�m m�t h�p thi công phân đo�n, d�m bê tông h�p đúc t�i ch�._
+##### 6.2.6.2 Các dầm bê tông hộp và dầm một hộp thi công phân đoạn, dầm bê tông hộp đúc tại chỗ.
 
 Có thể giả thiết các bề rộng bản cánh dầm có hiệu bằng bề rộng bản cánh thực nếu như:
 
@@ -1868,11 +1868,11 @@ Mặt cắt A-A<br>Mặt bằng<br><!-- End of picture text -->
 
 ## Hình 6 - Bề rộng bản cánh dầm có hiệu, bn theo lực pháp tuyến
 
-## _6.2.6.3 K�t c�u d�m h�p  nhi�u ngăn đúc t�i ch�_
+##### 6.2.6.3 Kết cấu dầm hộp  nhiều ngăn đúc tại chỗ
 
 Bề rộng có hiệu của các kết cấu dầm hộp dạng nhiều ngăn đúc bê tông tại chỗ có thể lấy theo qui định trong Điều 6.2.6.1, với mỗi bản bụng lấy như là một dầm, hoặc bằng chiều rộng toàn phần của bản mặt cầu. Trong trường hợp sau, ảnh hưởng của cắt trễ  xuất hiện trong vùng đầu dầm phải được xem xét.
 
-## _6.2.6.4 M�t c�u thép b�n tr�c h��ng_
+##### 6.2.6.4 Mặt cầu thép bản trực hướng
 
 Không cần xác định bề rộng có hiệu khi sử dụng phương pháp phân tích chính xác hơn như qui định tại Điều 6.3.2.4. Khi dùng các phương pháp tính đơn giản hóa, bề rộng có hiệu của bản bao gồm bản mặt thép và sườn tăng cường, làm việc như bản cánh trên của một sườn cứng dọc, hoặc của một dầm ngang, được xác định như sau:
 
@@ -1896,13 +1896,13 @@ bod =  Bề rộng có hiệu của bản trực hướng  (mm)
 
 Khi tính mô men uốn dương hoặc mô men uốn âm trạng thái giới hạn cường độ hay tính theo trạng thái giới hạn sử dụng và giới hạn mỏi trong vùng có lực cắt lớn thì chiều rộng có hiệu được xác định bằng các phương pháp chính xác hoặc các phương pháp gần đúng được chấp nhận.
 
-## _6.2.6.5 D�m ngang m�t c�u và xà mũ tr� khung n�i c�ng v�i k�t c�u ph�n trên_
+##### 6.2.6.5 Dầm ngang mặt cầu và xà mũ trụ khung nối c�ng với kết cấu phần trên
 
 Đối với dầm ngang mặt cầu và xà mũ trụ khung có nối cứng với bản bê tông mặt cầu thì chiều rộng có hiệu của bản hẫng về mỗi phía lấy không lớn hơn sáu lần chiều dầy nhỏ nhất của bản hoặc bằng 1/10 chiều dài nhịp. Đối với phần hẫng của dầm ngang mặt cầu hoặc xà mũ của trụ khung thì chiều dài nhịp lấy bằng hai lần chiều dài của phần hẫng.
 
 #### 6.2.7 Phân bố tải trọng gió ngang trong hệ thống dầm cầu
 
-## _6.2.7.1 D�m m�t c�t hình  I_
+##### 6.2.7.1 Dầm mặt cắt hình  I
 
 Trong các cầu có kêt cấu nhịp liên hợp, kết cấu nhịp không liên hợp với bản bêtông có nách và các loại kết cấu nhịp cầu khác có khả năng làm việc như một tấm cứng nằm ngang, phải giả thiết tải trọng gió lên nửa trên của dầm biên, lên mặt sàn, xe cộ, lan can, và các cấu kiện phụ trên cầu sẽ truyền lực trực tiếp lên kết cấu nhịp, đang làm việc như tấm cứng ngăn ngang, để rồi truyền tải trọng đến các gối tựa. Phải giả thiết tải trọng gió trên nửa dưới của dầm biên sẽ tác dụng hướng ngang vào bản cánh dưới của dầm.
 
@@ -1918,7 +1918,7 @@ Các lực ngang tác dụng lên các điểm giằng qua bản cánh dầm ph�
 
 - Sự uốn theo chiều ngang của bản cánh dầm do các lực ngang gây ra và tất cả các bản cánh dầm khác trong cùng một mặt phẳng sẽ truyền lực lên các đầu cuối của nhịp, ví dụ, khi mặt cầu không có tác dụng như một tấm cứng nằm ngang và không có giằng gió trong mặt phẳng của cả hai bản cánh dầm .
 
-## _6.2.7.2 Các m�t c�t hình h�p_
+##### 6.2.7.2 Các mặt cắt hình hộp
 
 Một phần tư của lực gió tác dụng lên mặt cắt hình hộp sẽ tác dụng lên bản cánh dưới của dầm hộp bên ngoài. Mặt cắt được giả thiết để chống lại lực gió bao gồm bản cánh
 
@@ -1930,17 +1930,17 @@ Một phần tư của lực gió tác dụng lên mặt cắt hình hộp sẽ 
 
 dưới (đáy hộp) và một phần của thành hộp như được xác định trong các Phần 5 và 6 bộ tiêu chuẩn này, phải giả thiết ba phần tư còn lại của lực gió lên mặt cắt hình hộp, cộng với lực gió lên xe cộ, barie và các chi tiết phụ khác được truyền đến các gối tựa qua sự làm việc của vách ngang của dầm cầu. Phải có các giằng ngang giữa các hộp nếu mặt cắt dự kiến không đủ chịu lực gió.
 
-## _6.2.7.3 Thi công_
+##### 6.2.7.3 Thi công
 
 Phải lắp đặt các giằng gió tạm trong quá trình xây dựng đối với các cầu mặt cắt chữ I hoặc hộp.
 
 #### 6.2.8 Sự phân phối tải trọng ngang do động đất
 
-## _6.2.8.1 T�ng quát_
+##### 6.2.8.1 Tổng quát
 
 Các điều khoản này được áp dụng cho các vách ngang, các khung giằng và các hệ giằng ngang tức là những bộ phận của hệ thống chịu lực ngang do động đất nói chung, đối với các cầu gọi chung là hệ cầu có bản- trên- dầm trong các vùng động đất cấp 2 và 3. Các qui định trong Điều 9.9.2 Phần 3 bộ tiêu chuẩn này được áp dụng đối với vùng động đất cấp 1.
 
-## _6.2.8.2 Các tiêu chí thi�t k�_
+##### 6.2.8.2 Các tiêu chí thiết kế
 
 Khi thiết kế, phải chứng minh là đã có một đường truyền tải trọng rõ ràng và trực tiếp xuống kết cấu phần dưới của công trình và tất cả các thành phần kết cấu, các mối liên kết có đủ khả năng chịu tác dụng của tải trọng phù hợp với đường truyền tải trọng đã chọn.
 
@@ -1956,7 +1956,7 @@ Phải thiết kế và cấu tạo các bộ phận của các vách ngang và 
 
 〔Trang in 64 · PDF 63〕
 
-## _6.2.8.3 S� phân b� t�i tr�ng do đ�ng đ�t_
+##### 6.2.8.3 Sự phân bố tải trọng do động đất
 
 Cần phải thiết lập được một đường truyền tải trọng đủ khỏe để truyền các tải trọng theo phương ngang xuống tới móng, căn cứ vào các đặc điểm về độ cứng của mặt cầu, của các vách ngăn, các khung giằng ngang và hệ thống giằng ngang. Trừ trường hợp cần có sự phân tích nghiên cứu kỹ càng hơn thì cần phải giả định xấp xỉ một tuyến đường truyền tải trọng như dưới đây:
 
@@ -1980,13 +1980,13 @@ thì các tải trọng ngang tác dụng lên mặt cầu phải được phân
 
 #### 6.2.9 Phân tích các cầu bê tông thi công phân đoạn
 
-## _6.2.9.1 T�ng quát_
+##### 6.2.9.1 Tổng quát
 
 Có thể áp dụng sự phân tích đàn hồi và lý thuyết dầm để xác định các mô men, lực cắt và độ võng thiết kế. Phải xem xét các ảnh hưởng do co ngót và từ biến, thay đổi nhiệt độ cũng như những ảnh hưởng do biến dạng cắt trễ. Tính có xét đến biến dạng do cắt trễ theo các qui định của Điều 6.2.9.3.
 
 Đối với các nhịp lớn hơn 75000mm thì khi đánh giá các kết quả về phân tích đàn hồi cần đề cập tới các sự biến đổi có thể có về mô đun đàn hồi của bê tông, các sự biến đổi về tính chất co ngót, từ biến của bê tông và ảnh hưởng của những biến đổi trong các bước thi công tới các yếu tố này và các thông số thiết kế khác.
 
-## _6.2.9.2 Các mô hình giàn �o (mô hình ch�ng - gi�ng)_
+##### 6.2.9.2 Các mô hình giàn ảo (mô hình chống - giằng)
 
 Các ″mô hình giàn ảo″ có thể được áp dụng để phân tích trong các vùng đặt tải trọng hoặc vùng có kích thước hình học có sự thay đổi đột ngột.
 
@@ -1996,7 +1996,7 @@ Các ″mô hình giàn ảo″ có thể được áp dụng để phân tích 
 
 〔Trang in 65 · PDF 64〕
 
-## _6.2.9.3 Chi�u r�ng có hi�u c�a b�n cánh_
+##### 6.2.9.3 Chiều rộng có hiệu của bản cánh
 
 Chiều rộng có hiệu của bản cánh dùng cho việc tính toán ứng suất khi chịu tải tổ hợp khai thác có thể được xác định theo các qui định của Điều 6.2.6.2.
 
@@ -2006,7 +2006,7 @@ Tính toán nội lực uốn, lực cắt và lực pháp tuyến với các s�
 
 Khả năng chịu tải của một mặt cắt ngang theo trạng thái giới hạn về cường độ có thể được xác định với giả thiết là toàn bộ bề rộng bản cánh chịu nén.
 
-## _6.2.9.4 Phân tích theo ph��ng ngang_
+##### 6.2.9.4 Phân tích theo phương ngang
 
 Khi thiết kế theo phương ngang đối với các đốt dầm hộp, phải xem xét đốt đó như là một khung hộp cứng. Bản mặt hộp dầm sẽ được tính toán như là các mặt cắt có chiều dày thay đổi, có kể đến phần tăng cường góc giữa bản mặt và thành hộp. Các tải trọng do bánh xe tác dụng phải được đặt sao cho có mô men cực đại và phải dùng phương pháp phân tích đàn hồi để xác định sự phân bố thực tế theo chiều dọc của tải trọng bánh xe đối với mỗi vị trí đặt tải. Cần xem xét tới sự gia tăng của lực cắt ở thành hộp và các ảnh hưởng khác đối với mặt cắt ngang do tải trọng lệch tâm hoặc do sự mất đối xứng hình học của kết cấu.
 
@@ -2016,9 +2016,9 @@ Khi phân tích theo phương ngang phải xem xét tới sự co ngắn đàn h
 
 Cần phải xét đến các mômen thứ cấp do dự ứng lực trong khi tính toán ứng suất theo trạng thái giới hạn sử dụng và trong việc tính giai đoạn thi công. Trong trạng thái giới hạn về cường độ, tác dụng của lực thứ cấp phát sinh do dự ứng lực, với hệ số vượt tải là 1,0, sẽ được cộng đại số thêm vào các tác dụng của lực gây ra do tĩnh tải và hoạt tải tính toán (có hệ số) và các tải trọng khác.
 
-## _6.2.9.5 Phân tích theo ph��ng d�c_
+##### 6.2.9.5 Phân tích theo phương dọc
 
-## _6.2.9.5.1 Tổng quát_
+###### 6.2.9.5.1 Tổng quát
 
 Khi phân tích theo phương dọc các cầu bê tông thi công phân đoạn phải xem xét tới biện pháp thi công đã định và các bước thi công cũng như ảnh hưởng co ngót, từ biến của bê tông theo thời gian và mất mát dự ứng lực.
 
@@ -2030,21 +2030,21 @@ Phải xét ảnh hưởng của các mômen thứ cấp phát sinh do dự ứn
 
 〔Trang in 66 · PDF 65〕
 
-## _6.2.9.5.2  Phân tích kết cấu khi xây lắp_
+###### 6.2.9.5.2  Phân tích kết cấu khi xây lắp
 
 Việc phân tích kết cấu trong bất kỳ giai đoạn thi công nào cũng phải xem xét tới các tổ hợp tải trọng, ứng suất và sự ổn định trong thi công như đã chỉ dẫn trong Điều 14.2.3 Phần 5 bộ tiêu chuẩn này.
 
-## _6.2.9.5.3 Phân tích hệ thống kết cấu ở trạng thái đã hoàn thành_
+###### 6.2.9.5.3 Phân tích hệ thống kết cấu ở trạng thái đã hoàn thành
 
 Áp dụng các qui định trong Điều 14.2.2.3 Phần 5 bộ tiêu chuẩn nầy
 
 #### 6.2.10 Bề rộng tương đương cống hộp
 
-## _6.2.10.1 T�ng quát_
+##### 6.2.10.1 Tổng quát
 
 Điều này được áp dụng cho cống hộp với chiều cao đắp nhỏ hơn 600 mm.
 
-## _6.2.10.2 Tr��ng h�p 1:  Xe ch�y  l�u thông song song v�i nh�p_
+##### 6.2.10.2 Trường hợp 1:  Xe chạy  lưu thông song song với nhịp
 
 Khi xe di chuyển chủ yếu là song song với nhịp, cống sẽ được phân tích cho một làn xếp tải đơn với hệ số làn đơn.
 
@@ -2058,11 +2058,11 @@ LLDF  = hệ số phân bố hoảt tải theo chiều sâu đắt đắp, 1,15 
 
 H = chiều dày lớp đất đắp từ cống lên đến mặt đường (mm)
 
-## _6.2.10.3 Tr��ng h�p 2: xe ch�y  l�u thông vuông góc v�i nh�p_
+##### 6.2.10.3 Trường hợp 2: xe chạy  lưu thông vuông góc với nhịp
 
 Khi xe chạy lưu thông vuông góc với nhịp, hoạt tải được phân bố cho bản nắp theo phương trình quy định tại Điều 6.2.1 cho bản bê tông với các dải chính vuông góc với hướng xe chạy.
 
-## _6.2.10.4 C�ng h�p đúc s�n_
+##### 6.2.10.4 Cống hộp đúc sẵn
 
 Đối với cống hộp đúc sẵn, với bản nắp hộp có tỷ lệ giữa chiều dài nhịp vói chiều dày bản bằng 18 hoặc nhỏ hơn và chiều dài đốt cống lớn hơn hoặc bằng 1200mm, thì không cần cấu tạo cơ cấu truyền lực cắt tại khe nối.
 
@@ -2090,7 +2090,7 @@ Khi sử dụng phương pháp phân tích chính xác, phải cung cấp trong 
 
 #### 6.3.2 Mặt cầu
 
-## _6.3.2.1 T�ng quát_
+##### 6.3.2.1 Tổng quát
 
 Trừ khi được quy định khác, phải xét đến biến dạng xoắn và uốn của mặt cầu, riêng biến dạng cắt thẳng đứng có thể bỏ qua trong tính toán.
 
@@ -2098,7 +2098,7 @@ Trừ khi được quy định khác, phải xét đến biến dạng xoắn v�
 
 Khi phân tích các loại mặt cầu có thể nứt và hoặc tách ra dọc theo các đường biên của cấu kiện khi chịu tải, hệ số Poisson có thể được bỏ qua. Tải trọng bánh xe sẽ được mô hình hoá như một vệt tải trọng phân bố trên diện tích theo quy định của Điều 6.1.2.5 Phần 3 bộ tiêu chuẩn này, lấy tại mặt tiếp xúc. Diện tích này có thể mở rộng theo bề dày của lớp phủ mặt cầu, toàn phần hoặc không toàn phần, trên cả bốn mặt. Khi tính phần mở rộng diện tích vệt bánh xe , phải xét giảm độ dày của lớp phủ do bị mài mòn vào thời điểm xem xét. Các diện tích vệt bánh xe mở rộng khác có thể được sử dụng với sự cho phép của chủ đầu tư, miễn là  diện tích mở rộng như vậy là phù hợp với các giả định, và phương pháp áp dụng, của phương pháp phân tích chính xác.
 
-## _6.3.2.2 Mô hình b�n đ�ng h��ng_
+##### 6.3.2.2 Mô hình bản đẳng hướng
 
 Để áp dụng qui định của Điều này, kết cấu nhịp cầu đặc có chiều cao không đổi hoặc gần như không đổi, và độ cứng của chúng gần tương đương trong mỗi hướng trong mặt phẳng phải được coi là bản đẳng hướng
 
@@ -2108,11 +2108,11 @@ Khi phân tích các loại mặt cầu có thể nứt và hoặc tách ra dọ
 
 〔Trang in 68 · PDF 67〕
 
-## _6.3.2.3 Mô hình b�n tr�c h��ng_
+##### 6.3.2.3 Mô hình bản trực hướng
 
 Trong mô hình bản trực hướng, độ cứng chống uốn của các phần tử có thể được phân bố đều dọc theo mặt cắt ngang của kết cấu nhịp cầu. Khi độ cứng chống xoắn của kết cấu nhịp cầu không được tạo ra chỉ bởi tấm bản đặc với độ dày không đổi, thì độ cứng chống xoắn phải được xác định bằng thí nghiệm vật lý hay bằng phép phân tích không gian hoặc các phương pháp gần đúng đã được chấp nhận rộng rãi và đã được kiểm tra.
 
-## _6.3.2.4 Xây d�ng mô hình tính chính xác b�n tr�c h��ng_
+##### 6.3.2.4 Xây dựng mô hình tính chính xác bản trực hướng
 
 Phải thực hiện tính chính xác bản trực hướng chịu tác dụng trực tiếp của tải trọng bánh xe bằng cách xây dựng mô hình chi tiết kết cấu phần tử hữu hạn 3 chiều với các phần tử tấm hoặc phần tử khối. Mô hình kết cấu nên bao gồm tất các các  bộ phận,  liên kết  và xét đến các ứng suất cục bộ ở các chi tiết chịu mỏi như chỉ ra trong Bảng 3 Phần 6 bộ tiêu chuẩn này. Kỹ thuật xây dựng mô hình kết cấu có thể áp dụng các giả thiết đơn giản hóa như sau:
 
@@ -2130,13 +2130,13 @@ Lưới chia phần tử phải đủ chi tiết để tính ứng suất cục 
 
 #### 6.3.3 Cầu dầm- bản
 
-## _6.3.3.1  T�ng quát_
+##### 6.3.3.1  Tổng quát
 
 Tỉ số mặt của các phần tử hữu hạn và khoang hệ mạng không được vượt quá 5,0. Cần phải tránh sự thay đổi đột ngột về kích thước và/hoặc dạng của các phần tử hữu hạn .
 
 Các tải trọng nút phải tương đương tĩnh học với tải trọng thực tế tác dụng.
 
-## _6.3.3.2 C�u thép cong_
+##### 6.3.3.2 Cầu thép cong
 
 Phương pháp phân tích chính xác nên được sử dụng cho việc phân tích cầu thép cong trừ khi có cơ sở khoa học khẳng định các phương pháp phân tích gần đúng là thích hợp theo quy định của Điều 6.2.2.4.
 
@@ -2309,11 +2309,11 @@ Trong mọi trường hợp, độ gia tăng tải trọng động sử dụng t
 
 #### 7.2.2 Dao động do gió
 
-## _7.2.2.1 Các v n t�c gió_
+##### 7.2.2.1 Các v n tốc gió
 
 Đối với các kết cấu quan trọng nhạy cảm với các tác động của gió, vị trí và độ lớn của các giá trị về áp lực cực trị và sức hút phải được xác định bằng các thí nghiệm trong hầm gió.
 
-## _7.2.2.2 Các hi�u �ng đ�ng h�c_
+##### 7.2.2.2 Các hiệu �ng động học
 
 Các kết cấu nhạy cảm với gió phải được phân tích về các hiệu ứng động học như sự lắc do gió xoáy hoặc gió giật, và tác động tương hỗ gió - kết cấu không ổn định như rung giật và
 
@@ -2325,7 +2325,7 @@ Các kết cấu nhạy cảm với gió phải được phân tích về các h
 
 chao đảo. Các kết cấu mảnh hoặc dể uốn xoắn phải được phân tích về oằn ngang, đẩy nâng quá mức và rung lệch tăng dần.
 
-## _7.2.2.3 Gi�i pháp c�u t�o thi�t k�_
+##### 7.2.2.3 Giải pháp cấu tạo thiết kế
 
 Biến dạng dao động dưới tác động của gió có thể dẫn đến các ứng suất qúa mức, sự mỏi kết cấu, và sự phiền phức hoặc bất tiện cho người dùng. Mặt cầu, cáp văng và cáp treo phải được bảo vệ tránh bị gió xoáy quá mức và các dao động do mưa gió. Khi áp dụng thực tế, việc sử dụng các bộ giảm chấn phải được xét để kiểm soát được những tác động động học quá mức. Khi các đặt bộ giảm chấn hoặc sự thay đổi hình dạng không thực hiện được, thì hệ kết cấu phải được thay đổi để đạt được sự kiểm soát đó.
 
@@ -2371,7 +2371,7 @@ Phải bố trí kích thước mố cầu có đủ bề rộng tựa dầm t�
 
 #### 7.4.3 Các cầu nhiều nhịp
 
-## _7.4.3.1 L�a ch�n ph��ng pháp_
+##### 7.4.3.1 Lựa chọn phương pháp
 
 Đối với các kết cấu nhiều nhịp phải thực hiện các yêu cầu phân tích tối thiểu theo quy định trong Bảng 14,
 
@@ -2416,13 +2416,13 @@ Một cầu dầm cong liên tục có thể được phân tích như cầu th�
 
 Nếu các yêu cầu này không được đáp ứng, thì cầu dầm cong liên tục phải được phân tích bằng cách sử dụng hình học cong thực tế.
 
-## _7.4.3.2 Ph��ng pháp phân tích d�ng đ�n (đ�n m�t)_
+##### 7.4.3.2 Phương pháp phân tích dạng đơn (đơn mốt)
 
-## _7.4.3.2.1 Tổng quát_
+###### 7.4.3.2.1 Tổng quát
 
 Một trong hai phương pháp phân tích kiểu dạng đơn được chỉ định ở đây đều có thể được sử dụng trong trường hợp thích hợp.
 
-## _7.4.3.2.2 Phương pháp phổ dạng đơn_
+###### 7.4.3.2.2 Phương pháp phổ dạng đơn
 
 Phương pháp dạng đơn để phân tích phổ dựa trên dạng dao động cơ bản theo phương dọc hoặc phương ngang. Hình dạng dao động này có thể thấy được khi ta tác động vào kết cấu một tải trọng nằm ngang rải đều và tính toán biến hình tương ứng. Có thể tính toán chu kỳ dao động riêng bằng cách cân bằng thế năng và động năng cực đại kết hợp với hình dạng dao động cơ bản. Biên độ của hình dạng chuyển vị có thể được tính ra nhờ hệ số ứng xử động đất đàn hồi Csm như đã được nêu trong Điều 9.6. Phần 3 bộ tiêu chuẩn này và từ chuyển vị phổ tương ứng. Biên độ này được dùng để xác định các hiệu ứng lực.
 
@@ -2432,11 +2432,11 @@ Phương pháp dạng đơn để phân tích phổ dựa trên dạng dao độ
 
 〔Trang in 76 · PDF 75〕
 
-## _7.4.3.2.3 Phương pháp tải trọng rải đều_
+###### 7.4.3.2.3 Phương pháp tải trọng rải đều
 
 Phương pháp tải trọng rải đều được dựa trên dạng dao động cơ bản theo phương dọc hoặc phương ngang. Chu kỳ của dạng dao động này phải được lấy bằng chu kỳ của một bộ chấn động khối - lò xo đơn tương đương. Để tính độ cứng của lò xo tương đương này phải sử dụng chuyển vị cực đại phát sinh khi cầu chịu tác dụng của một tải trọng ngang rải đều bất kỳ. Hệ số ứng xử động đất đàn hồi Csm quy định trong Điều 9.6 Phần 3 bộ tiêu chuẩn này phải được sử dụng để tính tải trọng rải đều tương đương do động đất mà từ đó tính được các hiệu ứng lực do động đất.
 
-## _7.4.3.3 Ph��ng pháp phân tích ph� d�ng ph�c (đa m�t)_
+##### 7.4.3.3 Phương pháp phân tích phổ dạng ph�c (đa mốt)
 
 Phải sử dụng phương pháp phân tích phổ dạng phức đối với cầu trong đó có kết hợp xét 2 hay 3 hướng toạ độ trong mỗi dạng dao động. ít nhất thì phép phân tích động học tuyến tính với mô hình không gian 3 chiều phải được sử dụng để thể hiện kết cấu.
 
@@ -2444,7 +2444,7 @@ Số dạng dao động đưa vào trong phép phân tích ít nhất phải b�
 
 Ước lượng các lực và các chuyển vị của các cấu kiện bằng cách sử dụng cách tổ hợp các ứng xử tương ứng của các đại lượng (mômen, lực, chuyển vị, hay chuyển vị tương đối) rút ra từ các dạng dao động riêng theo phương pháp tổ hợp toàn phương (CQC)
 
-## _7.4.3.4 Ph��ng pháp l�ch s! th�i gian_
+##### 7.4.3.4 Phương pháp lịch s! thời gian
 
 Bất cứ phương pháp lịch sử thời gian cập nhật nào được sử dụng cho phép phân tích đàn hồi hoặc không đàn hồi,phải thoả mãn các yêu cầu của Điều 7.
 

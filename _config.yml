@@ -1,0 +1,22 @@
+title: Tiêu chuẩn cầu đường Việt Nam
+description: >-
+  Kho PDF tiêu chuẩn thiết kế cầu đường bộ và đường ô tô Việt Nam (TCVN, QCVN, 22TCN):
+  TCVN 11823:2017 Thiết kế cầu đường bộ đủ 12 Phần, mục lục từng Điều kèm số trang.
+url: https://chieund.github.io
+baseurl: /tieu-chuan-cau-duong-viet-nam
+lang: vi
+locale: vi_VN
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+# md/ không có front matter -> Jekyll chép nguyên dạng file tĩnh (bản text thô).
+exclude:
+  - tools/
+  - README.md
+  - tcvn-11823-2017/README.md

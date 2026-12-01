@@ -5,7 +5,7 @@
 > công thức bị vỡ khi trích text (dấu căn, chỉ số, phân số).
 > Trước khi trích dẫn số liệu: mở đúng trang trong PDF gốc để đọc lại.
 >
-> PDF gốc: `tcvn-11823-2017-phan-14-khe-co-gian-va-goi-cau.pdf` (64 trang) — https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/releases/download/tcvn-11823-2017/tcvn-11823-2017-phan-14-khe-co-gian-va-goi-cau.pdf
+> PDF gốc: `tcvn-11823-2017-phan-14-khe-co-gian-va-goi-cau.pdf` (64 trang) — https://chieund.github.io/tieu-chuan-cau-duong-viet-nam/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-14-khe-co-gian-va-goi-cau.pdf
 > Quy đổi: trang in = trang PDF + 1. Dấu `〔Trang in N · PDF M〕` đánh dấu đầu mỗi trang.
 
 ---
@@ -518,7 +518,7 @@ Các thành phần tĩnh và lặp của θs, phải được xem xét riêng bi
 
 #### 4.2.2 Gối xoay đa hướng chịu tải lớn (HLMR)
 
-## _4.2.2.1 G�i ch�u và G�i có m�t tr��t cong_
+##### 4.2.2.1 Gối chậu và Gối có mặt trượt cong
 
 Góc quay ở trạng thái giới hạn cường độ θu của các gối như gối chậu, và mặt trượt cong tức là gối có thể có khả năng phát sinh tiếp xúc cứng giữa các cấu kiện thép phải lấy bằng tổng của:
 
@@ -528,7 +528,7 @@ Góc quay ở trạng thái giới hạn cường độ θu của các gối nh�
 
 - Một dung sai dự phòng các yếu tố ngẫu nhiên phải lấy bằng 0.005 RAD, trừ khi một kế hoạch kiểm soát chất lượng được duyệt minh chứng có giá trị nhỏ hơn.
 
-## _4.2.2.2 G�i đĩa_
+##### 4.2.2.2 Gối đĩa
 
 Góc quay ở trạng thái giới hạn cường độ, θu, của gối đĩa mà ít có khả năng xẩy ra tiếp xúc cứng giữa các cấu kiện thép do bộ phận chịu tải trọng không kiềm chế của nó, phải lấy bằng tổng của:
 
@@ -936,7 +936,7 @@ Cần xem xét:
 
 #### 5.6.9 Khe co giãn kiểu hệ Mô Đun (MBJS)
 
-## _5.6.9.1 T�ng quát_
+##### 5.6.9.1 Tổng quát
 
 Các điều khoản qui định này đưa ra các yêu cầu thực hiện cho thiết kế cường độ, thiết kế mỏi của loại khe co giãn cầu kiểu hệ Mô Đun (MBJS).
 
@@ -950,7 +950,7 @@ Những qui định này được xây dựng để áp dụng chủ yếu cho h
 
 **TCVN 11823 - 14:2017**
 
-## _5.6.9.2 Các yêu c�u v� công năng_
+##### 5.6.9.2 Các yêu cấu vị công năng
 
 Các biên độ chuyển vị nhỏ nhất cần có cho MBJS theo sáu bậc tự do được đưa ra trong Bảng 2 phải được cộng vào chuyển vị và góc quay lớn nhất cho toàn bộ biên độ chuyển vị các mối bịt trong MBJS tính theo tổ hợp tải trọng cường độ theo qui định trong Bảng 3 Phần 3 bộ tiêu chuẩn này.
 
@@ -967,13 +967,13 @@ Các biên độ chuyển vị nhỏ nhất cần có cho MBJS theo sáu bậc t
 
 _* Tổng các biên độ dịch chuyển được đưa ra trong bảng là hai lần cộng hoặc trừ chuyển vị._
 
-## _5.6.9.3 Các yêu c�u ki�m tra và tính toán_
+##### 5.6.9.3 Các yêu cấu kiểm tra và tính toán
 
 MBJS phải đáp ứng tất cả các qui định kiểm tra chi tiết kỹ thuật trong phụ lục A, của Tiêu chuẩn kỹ thuật thi công cầu AASHTO LRFD.
 
 Mỗi hệ MBJS được thiết kế đối với trạng thái giới hạn cường độ, mỏi và nứt gãy theo quy định trong Điều 5.6.9.6 và 5.6.9.7.
 
-## _5.6.9.4 T�i tr�ng và h� s� t�i tr�ng_
+##### 5.6.9.4 Tải trọng và hệ số tải trọng
 
 Các dầm biên, các neo, dầm giữa, thanh gối, liên kết giữa dầm giữa và thanh gối  hộp đỡ, và các liên kết, với các cấu kiện của kết cấu, như các dầm, thanh mạ giàn, dầm ngang, v.v., nếu có, và các bộ phận kết cấu khác sẽ được thiết kế cho trạng thái giới hạn cường độ, mỏi và nứt gãy do tác dụng đồng thời tải trọng thẳng đứng và nằm ngang. Không xem xét tải trọng làn cho MBJS.
 
@@ -999,7 +999,7 @@ Tải trọng ngang cho trạng thái giới hạn mỏi ít nhất phải bằn
 
 Để thiết kế ở trạng thái giới hạn mỏi, các trục bánh xe phải được định hướng vuông góc với hướng xe chạy, nhưng sẽ được bố trí trên chiều ngang để có nội lực lớn nhất xem xét. Trong các cầu chéo với góc xiên  lớn hơn 14<sup>0</sup> , tải trọng hai bánh xe của một trục có thể không được đặt trên dầm giữa cùng một lúc, và phạm vi ứng suất lớn nhất tại một chi tiết bất lợi trên dầm giữa có thể là khác nhau giữa các ứng suất do các tác dụng của từng tải trọng bánh xe riêng.
 
-## _5.6.9.5  Phân b� t�i tr�ng bánh xe_
+##### 5.6.9.5  Phân bố tải trọng bánh xe
 
 Mỗi dầm biên phải được thiết kế với 50% tải trọng bánh xe thẳng đứng và ngang quy định trong Điều 5.6.9.4.
 
@@ -1014,7 +1014,7 @@ Bảng 3 qui định hệ số phân bố cho dầm giữa, tức là tỷ lệ 
 |100mm|70%|
 |120mm|80%|
 
-## _5.6.9.6 Thi�t k� tr�ng thái gi�i h�n c��ng đ�._
+##### 5.6.9.6 Thiết kế trạng thái giới hạn cường độ.
 
 Khi MBJS được phân tích với trạng thái giới hạn cường độ, khoảng cách giữa các dầm giữa được coi là là ở vị trí mở hoàn toàn, thường là 75mm.
 
@@ -1044,9 +1044,9 @@ mỗi loại tải trọng sẽ được kiểm tra theo  Phần 5 bộ tiêu ch
 
 φB cắt = 0,75
 
-## _5.6.9.7  Thi�t k� tr�ng thái gi�i h�n m�i._
+##### 5.6.9.7  Thiết kế trạng thái giới hạn mỏi.
 
-## _5.6.9.7.1 Tổng quát_
+###### 5.6.9.7.1 Tổng quát
 
 Các bộ phận kết cấu MBJS, bao gồm các dầm giữa, các thanh đỡ, các liên kết, bu lông, các mối hàn, và các chi tiết liên kết khác, phải đáp ứng các yêu cầu độ bền dẻo chống nứt qui định tại Điều 6.2 Phần 6 bộ tiêu chuẩn này. Bu lông chịu kéo mỏi phải đáp ứng các quy định tại Điều 13.2.10.3 Phần 6 bộ tiêu chuẩn này.
 
@@ -1074,7 +1074,7 @@ Các dầm biên phải dày ít nhất 9mm. Các dầm biên với các đầu 
 
 **TCVN 11823 - 14:2017**
 
-## _5.6.9.7.2  Biên độ ứng suất thiết kế_
+###### 5.6.9.7.2  Biên độ ứng suất thiết kế
 
 Biên độ ứng suất thiết kế, ∆f, ở tất cả chi tiết mỏi tới hạn sẽ được lấy từ kết quả giải tích kết cấu của khe co giãn hệ Mô Đun dưới tác dụng đồng thời của tải trọng thẳng đứng và ngang của trục xe quy định tại Điều 5.6.9.4 và phân bố như quy định tại Điều 5.6.9.5. MBJS phải được tính toán với một khoảng mở không nhỏ hơn định dạng trung bình và không nhỏ hơn 1/2 khoảng mở tối đa. Với mỗi chi tiết việc tính kết cấu phải gồm cả trường hợp vị trí bất lợi nhất của tải trọng trục gây ra biên độ ứng suất tối đa tại các chi tiết cụ thể.
 
@@ -1492,11 +1492,11 @@ Phải sử dụng kết hợp PTFE với mặt đối tiếp. Các mặt đối
 
 #### 7.2.3 Chiều dày nhỏ nhất
 
-## _7.2.3.1 PTFE_
+##### 7.2.3.1 PTFE
 
 Đối với tất cả các ứng dụng, chiều dày ít nhất của PTFE phải là 1,5 mm sau khi chịu nén. PTFE tấm đặt trong hốc khoét phải dày ít nhất 4,5 mm khi kích thước lớn nhất của PTFE nhỏ hơn hay bằng 600 mm, và 6,0 mm khi kích thước lớn nhất của PTFE là lớn hơn 600 mm. Vải dệt PTFE, được gắn chặt bằng cơ học trên tấm đế bằng kim loại, phải có chiều dày nhỏ nhất bằng 1,50 mm và chiều dày lớn nhất bằng 3,0 mm ở trên điểm cao nhất của tấm đế.
 
-## _7.2.3.2 Các m�t đ�i ti�p b�ng thép không g�_
+##### 7.2.3.2 Các mặt đối tiếp bằng thép không gỉ
 
 Chiều dày của mặt đối tiếp bằng thép không gỉ ít nhất phải là 1,5 mm khi kích thước của mặt nhỏ hơn hoặc bằng 300 mm, và ít nhất là 3,0 mm khi kích thước lớn nhất lớn hơn 300 mm.
 
@@ -1563,7 +1563,7 @@ Các hệ số ma sát trong Bảng 6 tương ứng với mặt đối tiếp c�
 
 #### 7.2.6 Gắn kết các cấu kiện
 
-## _7.2.6.1 PTFE_
+##### 7.2.6.1 PTFE
 
 PTFE tấm được đai trong một hốc lõm của tấm đế bằng kim loại cứng, có chiều sâu bằng khoảng nửa chiều dày của nó có thể được dán hoặc không dán vào tấm đế.
 
@@ -1571,7 +1571,7 @@ PTFE tấm không đai trong hốc phải được gắn kết vào mặt kim lo
 
 PTFE dệt trên lớp đế kim lọại phải được gắn vào lớp đế kim loại bằng sự gắn chặt cơ học có thể chịu được lực cắt không nhỏ hơn 0,10 lần lực nén tác dụng lên nó .
 
-## _7.2.6.2 M�t đ�i ti�p_
+##### 7.2.6.2 Mặt đối tiếp
 
 Mặt đối tiếp đối với các mặt trượt phẳng phải được gắn dính vào tấm đáy bằng hàn, theo cách mà nó vẫn còn phẳng và tiếp xúc hoàn toàn với tấm đáy của nó trong suốt tuổi thọ sử dụng. Mối hàn phải được cấu tạo để tạo thành một mối hàn kín chống ẩm tốt xung quanh toàn bộ chu vi của mặt đối tiếp để ngăn ngừa sự ăn mòn của bề mặt chung. Sự gắn kết phải có khả năng chịu lực ma sát lớn nhất có thể phát sinh do gối dưới tác dụng của các tổ hợp tải trọng ở trạng thái giới hạn sử dụng. Các mối hàn sử dụng cho việc gắn kết phải làm sạch ở khu vực tiếp xúc và trượt của mặt PTFE.
 
@@ -1730,7 +1730,7 @@ Các kích thước của các cấu kiện của gối chậu phải thỏa mã
 
 #### 7.4.5 Các vòng đai bịt
 
-## _7.4.5.1 T�ng quát_
+##### 7.4.5.1 Tổng quát
 
 Phải  sử dụng vòng bịt giữa chậu và pittông. Ở trạng thái giới hạn sử dụng, các vòng bịt phải thích hợp để ngăn ngừa sự bật ra của chất dẻo dưới tải trọng nén và tác động đồng thời của các góc quay theo chu kỳ. Ở trạng thái giới hạn cường độ, các vòng bịt cũng phải thích hợp để ngăn ngừa sự bật ra của chất dẻo dưới tải trọng nén và tác động đồng thời của góc quay tĩnh.
 
@@ -1744,13 +1744,13 @@ Các vòng đồng thau thỏa mãn các yêu cầu qui định của Điều 7.
 
 **TCVN 11823 - 14:2017**
 
-## _7.4.5.2 Các vòng đai có các m�t c�t ngang hình ch� nh�t_
+##### 7.4.5.2 Các vòng đai có các mặt cắt ngang hình chữ nhật
 
 Phải sử dụng ba vành đai có mặt cắt ngang hình chữ nhật. Mỗi vành phải là tròn ở trong mặt phẳng, nhưng phải bị cắt ở một điểm trên chu vi của nó. Các mặt của lát cắt phải ở trên một mặt phẳng tạo thành 45<sup>o</sup> với đường thẳng đứng và với tiếp tuyến của chu vi. Các vòng phải được định vị để các chỗ cắt trên mỗi vòng trong ba vòng cách đều theo chu vi của chậu.
 
 Chiều rộng của mỗi vành đai phải không nhỏ hơn 0,02 Dp hoặc 6,0 mm, và phải không vượt qúa 19 mm. Chiều cao của mỗi vòng đai không được nhỏ hơn 0,2 lần chiều rộng của nó.
 
-## _7.4.5.3 Các vòng có các m�t c�t ngang hình tròn_
+##### 7.4.5.3 Các vòng có các mặt cắt ngang hình tròn
 
 Phải sử dụng một vòng kín mặt cắt ngang hình tròn với đường kính ngoài Dp. Đường kính mặt cắt ngang của vòng đai không nhỏ hơn 0,0175 Dp hoặc 4 mm.
 
@@ -1898,11 +1898,11 @@ Phải dùng giấ trị Môđun cắt của chất dẻo ở 23<sup>o</sup> C l
 
 #### 7.5.3 Các yêu cầu thiết kế
 
-## _7.5.3.1 Ki�m soát ch�t l��ng theo yêu c�u thi�t k�_
+##### 7.5.3.1 Kiểm soát chất lượng theo yêu cấu thiết kế
 
 Các gối thiết kế theo các quy định ở đây phải được kiểm tra theo các yêu cầu đối với các gối chất dẻo lõi thép theo quy định trong Điều 18.2 của Tiêu chuẩn kỹ thuật Thi công Cầu AASHTO LRFD và AASHTO M 251.
 
-## _7.5.3.2 Bi�n d�ng c�t_
+##### 7.5.3.2 Biến dạng cắt
 
 Chuyển vị ngang lớn nhất của kết cấu phần trên cầu, ∆o, phải được lấy bằng 65% biên độ chuyển vị nhiệt thiết kế, ∆T, được tính theo Điều 11.2 Phần 3 bộ tiêu chuẩn này cộng với các giá trị dịch chuyển do co ngót, từ biến, và dự ứng lực kéo sau.
 
@@ -1925,7 +1925,7 @@ hrt = tổng chiều dày vật liệu đàn hồi (mm) ÄS   = tổng biến d�
 
 **TCVN 11823 - 14:2017**
 
-## _7.5.3.3_ _<mark>Nén, quay và c�t k�t h�p</mark>_
+## 7.5.3.3_ _<mark>Nén, quay và cắt kết hợp</mark>
 
 <mark>Các ứng biên do tổng h</mark> ợp các ứng lực dọc trục, quay, và cắt ở trạng thái giới hạn sử dụng phải thỏa mãn :
 
@@ -1934,7 +1934,7 @@ hrt = tổng chiều dày vật liệu đàn hồi (mm) ÄS   = tổng biến d�
 
 Thành phần tĩnh củaγ _a_ cũng phải thỏa mãn : γ _a_ , _st_<sup>≤</sup> 0,3 (42)
 
-## _trong đó_
+## trong đó
 
 - γ _a_ = ứng biến cắt do tải trọng dọc trục
 
@@ -2029,7 +2029,7 @@ Trong các gối có các tấm thép dán bao ngoài gối ở cả mặt trên
 
 Khi giá trị<sup>α</sup> lớn hơn một phần ba, ứng suất dạng áp lực thủy tĩnh là nén, vì vậy Phương trình 51 là tự động thỏa mãn và không cần tiếp tục đánh giá.
 
-## _7.5.3.4 Tính �n đ�nh c�a g�i b�ng ch�t d�o_
+##### 7.5.3.4 Tính ổn định của gối bằng chất dẻo
 
 Phải xem xét tính ổn định của gối ở tổ hợp tải trọng ở trạng thái giới hạn sử dụng quy định tại Bảng 3 Phần 3 bộ tiêu chuẩn này.
 
@@ -2089,7 +2089,7 @@ W= L= 0,8D.
 <!-- Start of picture text -->
 σ s ≤ G S i                        (62)<br>A − B<br><!-- End of picture text -->
 
-## _7.5.3.5 C�t thép_
+##### 7.5.3.5 Cốt thép
 
 Chiều dày nhỏ nhất của dải cốt thép tăng cường, hs, phải là 15mm. Chiều dày của cốt thép tăng cường, hs, phải thỏa mãn:
 
@@ -2115,7 +2115,7 @@ trong đó:
 
 Nếu có các lỗ trong cốt tăng cường, chiều dày nhỏ nhất phải được lấy tăng lên một hệ số bằng hai lần tổng chiều rộng chia cho chiều rộng thực.
 
-## _7.5.3.6 Đ� lún do nén_
+##### 7.5.3.6 Độ lún do nén
 
 Độ lún của gối chất dẻo do tải trọng tĩnh và hoạt tải tức thời phải được xem xét riêng
 
@@ -2164,7 +2164,7 @@ acr = tỷ lệ giữa độ lún do từ biến với độ lún ban đầu do 
 
 Giá trị của εLi vµ εdi phải được xác định từ kết quả thử nghiệm hoặc bởi phân tích. Hiệu ứng từ biến nên được xác định từ thông tin liên quan đến các hợp chất đàn hồi được sử dụng. Nếu không có giá trị tỷ lệ, acr, từ kết quả thí nghiệm, có thể sử dụng các giá trị lấy trong Bảng 7.
 
-## _7.5.3.7 Các quy đ�nh v� c�u t�o ch�ng đ�ng đ�t và s� c� đ�c bi�t khác_
+##### 7.5.3.7 Các quy định vị cấu tạo chống động đất và sự cố đặc biệt khác
 
 Các gối di động bằng chất dẻo phải được bố trí cấu tạo neo thích hợp chịu động đất và các sự cố đặc biệt khác để chúng chịu các lực ngang vượt quá sức chịu cắt của gối, trừ khi gối được dự tính để làm việc như kết cấu tự ngắt lực hoặc cho phép gối hư hỏng không thể sửa lại. Tấm đế và tấm đệm gối phải được làm rộng hơn để bố trí các bu lông neo. Không được cho các linh kiện xuyên qua cao su. Phải thiết kế bu lông neo chịu được hiệu ứng tổ hợp uốn và cắt do tải trọng động đất và điều kiện đặc biệt khác theo quy định của Điều 6.5.3. Phải trang bị cho các gối cố định bằng chất dẻo các cấu tạo kiềm chế ngang thích đáng để chịu toàn bộ tải trọng nằm ngang.
 
@@ -2262,7 +2262,7 @@ Các loại vật liệu đàn hồi cho gối cốt sợi bông (CDP) phải c�
 
 #### 7.6.3 Các yêu cầu thiết kế
 
-## _7.6.3.1 Yêu c�u chung_
+##### 7.6.3.1 Yêu cấu chung
 
 Các gối chất dẻo cốt thép có thể được thiết kế theo Điều này trong trường hợp chúng đạt chuẩn theo các yêu cầu thử nghiệm của các tấm gối chất dẻo. Khi thiết kế theo điều này, các gối chất dẻo cốt thép được sử lý giống như gối cốt sợi thủy tinh (FGP).
 
@@ -2270,7 +2270,7 @@ Các quy định cho gối FGP chỉ áp dụng cho các tấm gối khi mà s�
 
 Các đặc tính vật lý của neopren và cao su thiên nhiên được sử dụng trong các gối này phải theo các qui định của AASHTO M 251
 
-## _7.6.3.2 ng su�t nén_
+##### 7.6.3.2 ng suất nén
 
 Ở trạng thái giới hạn sử dụng, ứng suất nén trung bình, σs và σL, ở trong bất kỳ lớp nào phải thỏa mãn:
 
@@ -2315,7 +2315,7 @@ Có thể tăng các giới hạn ứng suất này lên 10% khi ngăn ngừa đ
 
 Đối với gối FGP, trị số Si sử dụng phải dựa trên chiều dày lớp hri bằng  khoảng cách lớn nhất giữa các tâm điểm của các lớp đôi cốt tăng cường
 
-## _7.6.3.3 Đ� lún do nén_
+##### 7.6.3.3 Độ lún do nén
 
 Ngoài các quy định tại Điều 7.5.3.6, các qui định sau đây cũng phải được áp dụng. Thay vì sử dụng các dữ liệu cụ thể của sản phẩm, độ lún do nén của FGP nên lấy bằng 1,5 lần độ lún của gối chất dẻo cốt thép có cùng một hệ số hình dạng tính theo Điều 7.5.3.6.
 
@@ -2332,7 +2332,7 @@ Trong đó:
 
 - σs = ứng suất nén trung bình do tổng tải trọng tác dụng theo tổ hợp tải trọng sử dụng qui định trong Bảng 3 Phần 3 bộ tiêu chuẩn này (MPa)
 
-## _7.6.3.4 C�t_
+##### 7.6.3.4 Cắt
 
 Chuyển vị ngang lớn nhất của kết cấu phần trên phải được tính toán theo Điều.4. Biến dạng cắt lớn nhất của gối tấm ở trạng thái giới hạn Sử dụng, ∆S, phải lấy theo chuyển vị ngang lớn nhất của kết cấu phần trên, được chiết giảm do xét tới độ mềm dẻo của trụ và được điều chỉnh theo các trình tự thi công. Nếu có lắp đặt mặt trượt ma sát thấp thì không cần lấy ∆S có giá trị lớn hơn biến dạng tương ứng đoạn trượt đầu tiên.
 
@@ -2371,13 +2371,13 @@ Trong đó:
 
 σs = ứng suất nén trung bình do tác dụng tổng tải trọng theo tổ hợp tải trọng Sử dụng qui định trong Bảng 3 Phần 3 bộ tiêu chuẩn này (MPa)
 
-## _7.6.3.5 Chuy�n v� xoay_
+##### 7.6.3.5 Chuyển vị xoay
 
-## _7.6.3.5.1 Tổng quát_
+###### 7.6.3.5.1 Tổng quát
 
 Các quy định của các Điều này phải áp dụng ở trạng thái giới hạn sử dụng. Chuyển vị xoay phải được lấy bằng giá trị tổng số lớn nhất do các hiệu ứng của mặt gối đặt ban đầu không song song với trục dầm và sự xoay của đầu dầm do các tải trọng và các chuyển vị cưỡng bức. Ứng suất  là ứng suất lớn nhất liên quan tới các loại tải trọng gây ra  góc xoay lớn nhất.
 
-## _7.6.3.5.2 Góc xoay của gối tấm cốt vải bông (CDP)_
+###### 7.6.3.5.2 Góc xoay của gối tấm cốt vải bông (CDP)
 
 Ứng biến nén lớn nhất do tổ hợp nén và xoay của CDP ở trạng thái giới hạn Sử dụng, εt, không được vượt quá:
 
@@ -2423,7 +2423,7 @@ Trong đó:
 
 - θs     =       Góc quay lớn nhất của tấm CDP do tổ hợp lực trạng thái giới hạn sử dụng theo Bảng 3 Phần 3 bộ tiêu chuẩn này (rad.)
 
-## _7.6.3.6 Đ� �n đ�nh_
+##### 7.6.3.6 Độ ổn định
 
 Để bảo đảm độ ổn định, tổng chiều dày của tấm gối phải không vượt qúa trị số nhỏ nhất của L/3, W/3 hoặc D/4.
 
@@ -2435,13 +2435,13 @@ Trong đó:
 
 - D      =        đường kính của tấm gối (mm)
 
-## _7.6.3.7 C�t tăng c��ng_
+##### 7.6.3.7 Cốt tăng cường
 
 Cốt tăng cường trong FGP phải là sợi thủy tinh với cường độ trong mỗi phương mặt phẳng ít nhất là 15,2 hri tính bằng N/mm. Để áp dụng qui định của Điều này, nếu các lớp chất dẻo có chiều dày khác nhau, hri phải lấy bằng chiều dày trung bình của hai lớp chất dẻo dính kết vào cùng một lớp cốt tăng cường. Nếu cốt sợi thủy tinh có các lỗ, cường độ của nó phải được tăng giá trị nhỏ nhất quy định ở đây với bội số bằng hai lần chiều rộng nguyên chia cho chiều rộng đã trừ lỗ.
 
 Cốt tăng cường cho gối chất dẻo cốt thép thiết kế theo những quy định của Điều này phải phù hợp với các qui định của Điều 7.5.3.5.
 
-## _7.6.3.8 Đ�ng đ�t và s� c� đ�c bi�t khác_
+##### 7.6.3.8 Động đất và sự cố đặc biệt khác
 
 Phải bố trí cấu tạo đầy đủ neo chịu động đất và sự cố đặc biệt khác cho gối di động được thiết kế theo Điều 7.6 để kháng lực ngang vượt quá khả năng chịu lực cắt của tấm gối trừ khi gối được dự tính để làm việc tự ngắt hoặc cho phép hư hỏng gối hoàn toàn. Phải áp dụng các quy định của Điều 7.5.3.7.
 
@@ -2587,13 +2587,13 @@ Các chi tiết dẫn hướng phải song song với nhau, đủ dài để th�
 
 #### 7.9.5 Căn cứ thiết kế
 
-## _7.9.5.1 V� trí t�i tr�ng_
+##### 7.9.5.1 Vị trí tải trọng
 
 Phải giả thiết lực nằm ngang tác dụng vào chi tiết dẫn hướng hay chi tiết kiềm chế tác dụng ở trọng tâm mặt tiếp xúc bằng vật liệu ma sát thấp. Khi thiết kế liên kết nối giữa chi tiết dẫn hướng hay chi tiết kiềm chế với thân của hệ thống gối, phải xét đến cả lực cắt và mômen lật.
 
 Thiết kế và cấu tạo chi tiết của các bộ phận gối để chịu tải trọng ngang bao gồm cả tải trọng động đất, sao cho đảm bảo các chi tiết này có sức kháng và độ dẻo thích hợp đủ chịu các lực xác định theo qui định của Điều 6.3.1. Các thanh dẫn hướng và các vòng chặn hay đai ốc tại các đầu cuả chốt và các thiết bị tương tự phải được thiết kế để chịu các tải trọng tác dụng lên nó hoặc phải đảm bảo một đường truyền tải trọng để có thể làm việc trước khi chuyển vị tương đối của kết cấu phần dưới và kết cấu phần trên vượt quá mức.
 
-## _7.9.5.2 ng su�t ti�p xúc_
+##### 7.9.5.2 ng suất tiếp xúc
 
 Ứng suất tiếp xúc tác dụng lên vật liệu ma sát thấp không được vượt quá trị số được nhà sản xuất khuyến nghị. Đối với vật liệu PTFE các ứng suất ở trạng thái giới hạn cường độ không được vượt quá các giá trị quy định trong Bảng 5 dưới tải trọng phải chịu hoặc 1,25 lần các ứng suất dưới tác dụng của tải trọng ngắn hạn.
 

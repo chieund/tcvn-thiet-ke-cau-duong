@@ -5,7 +5,7 @@
 > công thức bị vỡ khi trích text (dấu căn, chỉ số, phân số).
 > Trước khi trích dẫn số liệu: mở đúng trang trong PDF gốc để đọc lại.
 >
-> PDF gốc: `tcvn-11823-2017-phan-13-lan-can.pdf` (28 trang) — https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/releases/download/tcvn-11823-2017/tcvn-11823-2017-phan-13-lan-can.pdf
+> PDF gốc: `tcvn-11823-2017-phan-13-lan-can.pdf` (28 trang) — https://chieund.github.io/tieu-chuan-cau-duong-viet-nam/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-13-lan-can.pdf
 > Quy đổi: trang in = trang PDF + 1. Dấu `〔Trang in N · PDF M〕` đánh dấu đầu mỗi trang.
 
 ---
@@ -399,11 +399,11 @@ Thông thường lan can đường ô tô nên có một mặt liên tục nhẵ
 
 Hệ thống lan can mới và các liên kết với bản mặt cầu chỉ được phê duyệt sau khi đã được chứng minh qua thử nghiệm va chạm để thỏa mãn cấp thử nghiệm mong muốn.
 
-## _7.3.1.1 Áp d�ng các h� th�ng đã đ��c th� nghi�m_
+##### 7.3.1.1 Áp dụng các hệ thống đã được thử nghiệm
 
 Một hệ thống lan can “ Đủ an toàn chịu va xe” (xem Điều 3- Thuật ngữ và định nghĩa) có thể được sử dụng mà không cần có sự phân tích và/hoặc thử nghiệm thêm, miễn là hệ đề xuất lắp đặt không có các chi tiết mà chúng không có trong kết cấu đã được thử nghiệm, các chi tiết này có thể làm giảm công năng so với hệ thống lan can đã được thử nghiệm.
 
-## _7.3.1.2 H� th�ng m�i_
+##### 7.3.1.2 Hệ thống mới
 
 Hệ thống lan can mới có thể được sử dụng, với điều kiện là công năng chấp nhận được chứng minh thông qua các thử nghiệm va chạm toàn diện.
 
@@ -429,7 +429,7 @@ Trừ khi bản có độ dày nhỏ hơn được chứng minh trong thí nghi�
 
 #### 7.3.2 Kích thước hình học và các liên kết neo
 
-## _7.3.2.1 Chi�u cao t��ng phòng h� ho�c lan can đ��ng ô tô_
+##### 7.3.2.1 Chi�u cao t��ng phòng hộ hoặc lan can đ��ng ô tô
 
 Chiều cao lan can phải nhỏ nhất 685mm đối với cấp thử nghiệm TL-3, 810mm đối với cấp thử nghiệm TL-4, 1070mm đối với cấp thử nghiệm TL-5
 
@@ -443,7 +443,7 @@ Chiều cao nhỏ nhất của lan can đường người đi bộ và xe đạp
 
 Các yêu cầu nhỏ nhất về hình học đối với các lan can dùng kết hợp với những yêu cầu đáp ứng thử nghiệm va chạm phải được lấy theo quy định trong Điều 8, 9 và 10
 
-## _7.3.2.2 Phân cách các c�u ki�n thanh lan can_
+##### 7.3.2.2 Phân cách các cấu kiện thanh lan can
 
 Đối với các lan can đường bộ, các tiêu chuẩn về khoảng trống lớn nhất giữa các lan can C, khoảng cách thụt vào khác nhau của cột S, khoảng trống lớn nhất giữa các thanh lan can phía dưới Cb phải dựa theo tiêu chuẩn sau đây:
 
@@ -487,7 +487,7 @@ Các yêu cầu nhỏ nhất về hình học đối với các lan can dùng k�
 
 Đối với lan can dùng kết hợp và lan can người đi bộ khoảng trống tối đa thẳng đứng giữa các thanh lan can kề nhau hoặc cột lan can phải theo quy định trong các Điều 8, 9 và 10.
 
-## _7.3.2.3  Neo_
+##### 7.3.2.3  Neo
 
 Các bu lông neo của lan can thép phải có cấu tạo dài đủ dính bám hoặc cấu tạo các đầu móc, các chi tiết gắn với các tấm được chôn vào bê tông hoặc kết hợp giữa các dạng đã nêu để bu lông phát huy làm việc đến cường độ chảy.
 
@@ -556,7 +556,7 @@ Tất cả các lực phải đặt vào các cấu kiện thanh lan can dọc. 
 
 #### 7.3.4 Quy định thiết kế đối với lan can
 
-## _7.3.4.1 Lan can bê tông_
+##### 7.3.4.1 Lan can bê tông
 
 Có thể dùng phân tích đường chảy và thiết kế cường độ đối với các rào chắn và tường phòng hộ bằng bê tông cốt thép và bê tông dự ứng lực.
 
@@ -601,7 +601,7 @@ Mc =  sức kháng uốn của tường hẫng quy định trong Điều 7.3.5.2
 
 Để dùng các Phương trình trên, Me và Mw không nên thay đổi quá nhiều theo chiều cao tường. Đối với các trường hợp khác, nên dùng phân tích phá hoại theo đường chảy chính xác.
 
-## _7.3.4.2 Lan can d�ng c�t và d�m ch�n ngang_
+##### 7.3.4.2 Lan can dạng cột và dầm chắn ngang
 
 Phải thực hiện phân tích phi đàn hồi để thiết kế các lan can dạng cột-dầm ở điều kiện phá hoại. Sức kháng danh định tới hạn của lan can, R, phải được lấy theo trị số nhỏ nhất xác định theo các Phương trình 10 và 11 cho số lượng nhịp lan can khác nhau, N.
 
@@ -640,7 +640,7 @@ Sức kháng danh định giới hạn của lan can, R, với điều kiện va
 <!-- Start of picture text -->
 N<br> <br>2 M +2 P L i<br>p p   ∑  <br>R =  i =1         (12)<br>2 NL − Li<br><!-- End of picture text -->
 
-## _7.3.4.3 Lan can d�ng t� h�p t��ng phòng h� bê tông v�i thanh lan can kim lo�i_
+##### 7.3.4.3 Lan can dạng tổ hợp t��ng phòng hộ bê tông với thanh lan can kim loại
 
 Sức kháng của từng bộ phận của tổ hợp lan can cầu phải được xác định theo quy định trong các Điều 7.3.4.1 và 7.3.4.2. Cường độ chịu uốn của thanh lan can phải được xác định trên một nhịp RR và trên hai nhịp R 'R . Sức kháng của cột trên đỉnh tường, Pp, phải được xác định cả sức kháng của các bu lông neo hoặc cột.
 
@@ -704,7 +704,7 @@ Rw =  sức kháng cực hạn hướng ngang của tường theo quy định tr
 
 **7.3.5 Thiết kế phần hẫng mặt cầu**
 
-## _7.3.5.1 Các tr��ng h�p thi�t k�_
+##### 7.3.5.1 Các tr��ng hợp thiết kế
 
 Phần hẫng của bản mặt cầu phải được thiết kế với các trường hợp được xem xét một cách riêng rẽ như sau:
 
@@ -735,7 +735,7 @@ Q = ΣηiγiQi                  (18)<br><!-- End of picture text -->
 
 Qi = ứng lực do các tải trọng quy định ở đây
 
-## _7.3.5.2  M�t c�u đ� các lan can lo�i t��ng phòng h� bê tông_
+##### 7.3.5.2  Mặt cầu đỡ các lan can loại t��ng phòng hộ bê tông
 
 Đối với trường hợp thiết kế 1, phần hẫng bản mặt cầu có thể được thiết kế để tạo ra sức kháng uốn Ms tính theo N-mm/mm, tác động trùng với lực kéo T tính theo N/mm, theo quy định ở đây, lớn hơn Ms ở chân tường phòng hộ. Lực kéo dọc trục T, có thể lấy theo:
 
@@ -754,9 +754,9 @@ T = R w                  (19)<br>L c + 2H<br><!-- End of picture text -->
 
 Thiết kế phần hẫng mặt cầu theo các lực thẳng đứng quy định trong trường hợp thiết kế 2 phải dựa trên đoạn hẫng của mặt cầu.
 
-## _7.3.5.3  M�t c�u đ� các lan can d�ng c�t và d�m ch�n_
+##### 7.3.5.3  Mặt cầu đỡ các lan can dạng cột và dầm chắn
 
-## _7.3.5.3.1 Thiết kế phần hẫng_
+###### 7.3.5.3.1 Thiết kế phần hẫng
 
 Đối với trường hợp thiết kế 1, mômen Md trên đơn vị một mm và lực đẩy trên đơn vị một mm của mặt cầu T có thể được tính như sau:
 
@@ -816,7 +816,7 @@ MÐp c¹nh mÆt cÇu<br>MÆt c¾t thiÕt kÕ<br>BÒ réng b¶n lÊy kh«ng lín 
 
 **TCVN 11823 - 13:2017**
 
-## _7.3.5.3.2 Sức kháng đối với lực cắt xuyên thủng_
+###### 7.3.5.3.2 Sức kháng đối với lực cắt xuyên thủng
 
 Đối với trường hợp thiết kế 1, lực cắt tính toán có thể được tính theo:
 

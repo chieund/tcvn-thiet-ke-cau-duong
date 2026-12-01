@@ -5,7 +5,7 @@
 > công thức bị vỡ khi trích text (dấu căn, chỉ số, phân số).
 > Trước khi trích dẫn số liệu: mở đúng trang trong PDF gốc để đọc lại.
 >
-> PDF gốc: `tcvn-11823-2017-phan-05-ket-cau-be-tong.pdf` (192 trang) — https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/releases/download/tcvn-11823-2017/tcvn-11823-2017-phan-05-ket-cau-be-tong.pdf
+> PDF gốc: `tcvn-11823-2017-phan-05-ket-cau-be-tong.pdf` (192 trang) — https://chieund.github.io/tieu-chuan-cau-duong-viet-nam/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-05-ket-cau-be-tong.pdf
 > Quy đổi: trang in = trang PDF + 1. Dấu `〔Trang in N · PDF M〕` đánh dấu đầu mỗi trang.
 
 ---
@@ -837,7 +837,7 @@ Các tài liệu dưới đấy là rất cần thiết đối với việc áp 
 
 **3.42 Mũi dẫn** (Launching Nose) - Kết cấu thép tạm  thời được nối ở phía trước cầu đúc đẩy để giảm ứng lực kết cấu nhịp trong khi lao.
 
-**3.43 Bê tông nhẹ** (Lightweight Concrete) - Bê tông chứa cấp phối nhẹ và có tỷ trọng khi khô không vượt quá 1925 Kg/m<sup>3</sup> như được xác định bởi ASTM C-567. Bê tông nhẹ không chứa cát tự nhiên được gọi là **_“Bê tông nh� toàn ph�n ”_** và bê tông tỉ trọng nhẹ trong đó tất cả cốt liệu mịn cát có tỷ trọng thường được gọi là **_“ Bê tông nh� cát th��ng ‘_** ’.
+**3.43 Bê tông nhẹ** (Lightweight Concrete) - Bê tông chứa cấp phối nhẹ và có tỷ trọng khi khô không vượt quá 1925 Kg/m<sup>3</sup> như được xác định bởi ASTM C-567. Bê tông nhẹ không chứa cát tự nhiên được gọi là **_“Bê tông nhẹ toàn phần ”_** và bê tông tỉ trọng nhẹ trong đó tất cả cốt liệu mịn cát có tỷ trọng thường được gọi là **_“ Bê tông nhẹ cát thường ‘_** ’.
 
 **3.44 Uốn cục bộ** (Local Bending) – Uốn ngang bởi đường cong cáp DƯL căng sau trên lớp phủ bê tông giữa ống gen và bề mặt bên trong của các phần tử cong (thường là bản bụng).
 
@@ -993,7 +993,7 @@ Bê tông nhẹ:        9,0 x 10<sup>-6</sup> /<sup>0</sup> C
 
 #### 4.2.3 Co ngót và từ biến
 
-## _4.2.3.1 Tổng quát_
+##### 4.2.3.1 Tổng quát
 
 Các giá trị co ngót và từ biến, quy định ở đây và trong các Điều 9.5.3 và 9.5.4, phải được dùng để xác định hiệu ứng của co ngót và từ biến đến mất mát dự ứng lực trong các cầu dự ứng lực không thi công theo phương pháp phân đoạn. Những giá trị này có mối liên hệ với mômen quán tính, như quy định ở Điều 7.3.6.2, có thể được dùng để xác định hiệu ứng của co ngót và từ biến đến độ võng.
 
@@ -1027,7 +1027,7 @@ Khi không có sẵn số liệu về thiết kế cấp phối, việc xác đ�
 
 - Tuổi bê tông ở các giai đoạn thi công khác nhau.
 
-## _4.2.3.2 Từ biến_
+##### 4.2.3.2 Từ biến
 
 Hệ số từ biến có thể lấy như sau:
 
@@ -1059,7 +1059,7 @@ Trong đó:
 
 Diện tích bề mặt dùng để xác định tỷ lệ thể tích trên bề mặt chỉ tính các diện tích bề mặt tiếp xúc với khí quyển. Đối với các mặt cắt hộp kín mà khả năng thông gió kém thì chỉ tính 50% diện tích bề mặt bên trong của hộp. Với cấu kiện đúc sẵn và đổ tại chỗ, tổng diện tích bề mặt bê tông đúc sẵn nên được sử dụng. Đối với các kết cấu dự ứng lực kéo trước có sườn (dầm – I, dầm – T, và dầm hộp), với bề dày trung bình sườn dầm từ 150 đến 200mm, giá trị kvs  có thể lấy bằng 1,00
 
-## _4.2.3.3 Co ngót_
+##### 4.2.3.3 Co ngót
 
 Đối với bê tông, cốt liệu không co ngót, ứng biến do co ngót, εsh, tại thời điểm t, có thể xác định như sau :
 
@@ -1351,7 +1351,7 @@ Sức kháng tính toán là tích của sức kháng danh định được xác
 
 #### 5.4.2 Hệ số sức kháng
 
-## _5.4.2.1 Thi công theo phương pháp thông thường_
+##### 5.4.2.1 Thi công theo phương pháp thông thường
 
 Các qui định của Điều 5.4.2.1  cũng có thể được áp  dụng cho cốt thép thường có giới hạn chảy tới 690 MPa cho các cấu kiện và mối nối qui định ở Điều 5.4.3.3.
 
@@ -1401,7 +1401,7 @@ Và với cấu kiện không dự ứng lực như sau:
 
 Khi thiết kế bố trí kết hợp các loại cốt thép thường có sức kháng khác nhau, thì phải dùng hệ số sức kháng nhỏ nhất cho từng loại cấp cốt thép.
 
-## _5.4.2.2 Thi công theo phân đoạn_
+##### 5.4.2.2 Thi công theo phân đoạn
 
 Phải lấy các hệ số sức kháng ở trạng thái giới hạn cường độ theo quy định trong Bảng 3 cho các điều kiện đã được chỉ định và theo Điều 5.4.2.1 cho các điều kiện không qui định trong Bảng 3.
 
@@ -1430,7 +1430,7 @@ Mối nối giữa các bộ phận đúc sẵn phải được đúc tại ch�
 |Các bó thép Dự ứng lực dính bám hoàn toàn|0.90|0.70|
 |Các thép Dự ứng lực không dính bám  hoặc dính bám 1 phần|0.85|0.65|
 
-## _5.4.2.3 Các yêu cầu đặc biệt cho vùng động đất 2, 3_
+##### 5.4.2.3 Các yêu cầu đặc biệt cho vùng động đất 2, 3
 
 Đối với kết cấu cột trong vùng động đất 2, 3 dùng hệ số sức kháng  chiết giảm như quy định trong Điều 10.11.3 và 10.11.4.1.2.
 
@@ -1497,7 +1497,7 @@ Pn = cường độ danh định của thanh chống nén hoặc thanh giằng k
 
 #### 6.3.3 Định kích thước của thanh chống chịu nén
 
-## _6.3.3.1 Cường độ của thanh chịu nén không cốt thép_
+##### 6.3.3.1 Cường độ của thanh chịu nén không cốt thép
 
 Sức kháng danh định của thanh chịu nén không cốt thép được tính như sau:
 
@@ -1515,7 +1515,7 @@ fcu  = ứng suất chịu nén giới hạn như quy định trong Điều 6.3.
 
 Acs  =  diện tích mặt cắt ngang có hiệu của thanh chịu nén như quy định trong Điều 6.3.3.2 (mm<sup>2</sup> )
 
-## _6.3.3.2  Diện tích mặt cắt ngang có hiệu của thanh chịu nén._
+##### 6.3.3.2  Diện tích mặt cắt ngang có hiệu của thanh chịu nén.
 
 Giá trị Acs phải được xác định với sự xem xét cả 2 khả năng là diện tích bê tông và điều kiện ở đầu thanh chống, như biểu thị trong Hình 1.
 
@@ -1539,7 +1539,7 @@ Khi đầu thanh chống được neo  bằng cốt thép thì phạm vi bê tô
 
 ## Hình 1 (tiếp theo) - Ảnh hưởng của điều kiện neo đến diện tích mặt cắ có hiệu của thanh chống
 
-## _6.3.3.3 Ứng suất nén giới hạn trong thanh chống._
+##### 6.3.3.3 Ứng suất nén giới hạn trong thanh chống.
 
 Ứng suất chịu nén giới hạn fcu phải lấy theo điều kiện sau:
 
@@ -1581,7 +1581,7 @@ Ass  = diện tích mặt cắt cốt thép trong thanh chống  (mm<sup>2</sup>
 
 #### 6.3.4 Định kích thước thanh giằng chịu kéo
 
-## _6.3.4.1  Cường độ của thanh giằng_
+##### 6.3.4.1  Cường độ của thanh giằng
 
 Cốt thép kéo phải được neo vào vùng nút bằng chiều dài khai triển, móc neo quy định hoặc các neo cơ học. Lực kéo phải được phát triển ở mặt trong của vùng nút.
 
@@ -1599,7 +1599,7 @@ Pn  =   fyAst + Aps [fpe +  fy] (19)
 
 - fpe = ứng suất trong thép dự ứng lực do tạo dự ứng lực, đã xét mất mát (MPa)
 
-## _6.3.4.2 Neo thanh giằng_
+##### 6.3.4.2 Neo thanh giằng
 
 Cốt thép của thanh giằng chịu kéo phải được neo để truyền lực kéo của nó đến vùng nút của giàn phù hợp với các yêu cầu khai triển cốt thép như quy định trong Điều 11.
 
@@ -1765,7 +1765,7 @@ Phải chú ý các giới hạn cho việc sử dụng giả thiết khối ứ
 
 #### 7.3.1 Ứng suất trong thép dự ứng lực ở mức sức kháng uốn danh định
 
-## _7.3.1.1 Các cấu kiện có cốt thép dự ứng lực dính bám_
+##### 7.3.1.1 Các cấu kiện có cốt thép dự ứng lực dính bám
 
 Trường hợp mặt cắt hình chữ nhật và hình T chịu uốn quanh một trục, có ứng suất bê tông phân bố như quy định ở Điều 7.2.2 và fpe không nhỏ hơn 0,5 fpu, ứng suất trung bình trong thép dự ứng lực, fps, có thể lấy như sau:
 
@@ -1837,7 +1837,7 @@ trong đó :
 
 **TCVN 11823-5:2017**
 
-## _7.3.1.2 Các cấu kiện có thép dự ứng lực không dính bám_
+##### 7.3.1.2 Các cấu kiện có thép dự ứng lực không dính bám
 
 Đối với mặt cắt hình chữ nhật và mặt cắt hình T chịu uốn quanh một trục hoặc hai trục cùng với lực dọc trục như quy định ở Điều 7.4.5, có phân bố ứng suất bê tông như quy định ở Điều 7.2.2, thì ứng suất trung bình trong thép dự ứng lực không dính bám được xác định như sau:
 
@@ -1875,7 +1875,7 @@ Trong đó :
 
 _7.3.1.3 Cấu kiện có thép dự ứng lực dính bám và không dính bám với bê tông_
 
-## _7.3.1.3.1 Phân tích chi tiết_
+###### 7.3.1.3.1 Phân tích chi tiết
 
 Trừ trường hợp qui định tại Điều 7.3.1.3.2 cho cấu kiện có cả hai loại cáp dự ứng lực dinh bám và không dính bám với bê tông sẽ được tính bằng phân tích chi tiết. Phân tích chi tiết
 
@@ -1889,7 +1889,7 @@ Trừ trường hợp qui định tại Điều 7.3.1.3.2 cho cấu kiện có c
 
 phải xét đến sự tương thích ứng biến giữa mặt cắt và thép dự ứng lực dính bám. Ứng suất trong cốt thép dự ứng lực không dính bám sẽ được xét với sự tương thích chuyển vị tổng thể giữa các mặt cắt có dính bám của các bó cáp dự ứng lực không dính bám có trong nhịp. Các mặt cắt dính bám của cáp không dính bám có thể là các điểm neo và bất kỳ mặt cắt dính bám nào như yên chuyển hướng. Cường độ chịu uốn danh định sẽ tính trực tiếp từ kết quả ứng suất của phân tích này.
 
-## _7.3.1.3.2 Đơn giản hóa phân tích_
+###### 7.3.1.3.2 Đơn giản hóa phân tích
 
 Để thay thế cho việc phân tích chi tiết được qui định tại Điều 7.3.1.3.1, ứng suất trong cáp dự ứng lực không dính bám có thể lấy như ứng suất có hiệu trong thép dự ứng lực sau mất mát, fpe. Trong trường hợp này, ứng suất trong thép dự ứng lực dính bám sẽ được tính theo Phương trình 23 đến 26 với Apsfpu trong Phương trình 25 và 26 thay thế cho Apsbfpu + Apsufpe.
 
@@ -1903,7 +1903,7 @@ Khi tính toán sức kháng uốn danh định theo Phương trình 32, ứng s
 
 #### 7.3.2 Sức kháng uốn
 
-## _7.3.2.1 Sức kháng uốn tính toán_
+##### 7.3.2.1 Sức kháng uốn tính toán
 
 Sức kháng tính toán, Mr,  phải lấy như sau :
 
@@ -1916,7 +1916,7 @@ Mn = sức kháng danh định (N.mm)
 
 φ = hệ số sức kháng quy định ở Điều.5.4.2
 
-## _7.3.2.2 Mặt cắt hình T_
+##### 7.3.2.2 Mặt cắt hình T
 
 Với mặt cắt hình T chịu uốn quanh một trục và hai trục cùng với lực nén dọc trục như quy định ở Điều 7.4.5 và sự phân bố ứng suất như quy định ở Điều 7.2.2 được sử dụng và bề dày bản cánh chịu nén nhỏ hơn a = β1c, được xác định theo các Phương trình  25, 26, 29, hoặc 30, sức kháng uốn danh định của mặt cắt có thể xác định như sau:
 
@@ -1975,15 +1975,15 @@ Aps = diện tích thép dự ứng lực (mm<sup>2</sup> )
 
 - α1       =       hệ số quy đổi hình khối ứng suất quy định ở Điều 7.2.2
 
-## _7.3.2.3 Mặt cắt hình chữ nhật_
+##### 7.3.2.3 Mặt cắt hình chữ nhật
 
 Đối với mặt cắt hình chữ nhật chịu uốn một trục và hai trục cùng với lực dọc trục như quy định ở Điều 7.4.5, khi công nhận sự phân bố ứng suất gần đúng như quy định ở Điều 7.2.2 và chiều dày bản cánh chịu nén không nhỏ hơn đại lượng _a=_ β1 _c_ xác định theo các Phương trình _26 hoặc 30_ thì sức kháng uốn danh định Mn có thể xác định theo các Phương trình từ 23, đến 32, trong đó bw phải lấy bằng b.
 
-## _7.3.2.4 Các dạng mặt cắt khác_
+##### 7.3.2.4 Các dạng mặt cắt khác
 
 Với các loại mặt cắt không phải là mặt cắt hình chữ T hay thực chất là mặt cắt hình chữ nhật có trục thẳng đứng đối xứng hoặc mặt cắt chịu uốn hai trục không có lực dọc trục, thì sức kháng uốn tính toán Mn được xác định bằng giải tích dựa trên các giả thiết đã quy định ở Điều 7.2. Đồng thời phải áp dụng các qui định của Điều 7.3.3.
 
-## _7.3.2.5  Phương pháp tương thích ứng biến_
+##### 7.3.2.5  Phương pháp tương thích ứng biến
 
 Phương pháp tương thích ứng biến có thể được sử dụng nếu yêu cầu tính toán chính xác. Các quy định thích hợp của Điều 7.2.1 được áp dụng.
 
@@ -1999,7 +1999,7 @@ Phương pháp tương thích ứng biến có thể được sử dụng nếu 
 
 dụng cho cốt thép không dự ứng lực với cường độ chảy dẻo nhỏ nhất quy định từ 520 đến 690 MPa.
 
-## _7.3.2.6   Các mặt cắt dầm bê tông liên hợp với bản mặt cầu_
+##### 7.3.2.6   Các mặt cắt dầm bê tông liên hợp với bản mặt cầu
 
 Đối với các mặt cắt dầm bê tông liên hợp với bản mặt cầu mà vị trí trục hòa nằm phía dưới bản mặt cầu, trong phạm vi chiều cao dầm bê tông cường độ cao dự ứng lực, sức kháng uốn danh định của nó, Mn, có thể xác định theo Phương trình 32, tính với cường độ chịu nén của bản mặt cầu.
 
@@ -2149,13 +2149,13 @@ Giá trị mô men dương phải được điều chỉnh theo sự thay đổi
 
 #### 7.3.6 Các biến dạng
 
-## _7.3.6.1 Tổng quát_
+##### 7.3.6.1 Tổng quát
 
 Phải tuân theo quy định của Điều 5.2.6 Phần 2 bộ tiêu chuẩn này.
 
 Các khe co giãn và gối phải điều tiết các biến đổi kích thước gây ra bởi tải trọng, từ biến, co ngót, thay đổi nhiệt độ, lún trụ và dự ứng lực.
 
-## _7.3.6.2 Độ võng và độ vồng_
+##### 7.3.6.2 Độ võng và độ vồng
 
 Khi tính toán độ võng và độ vồng phải xét tác động của tĩnh tải, hoạt tải, lực dự ứng lực, tải trọng lắp ráp, từ biến và co ngót của bê tông và tự chùng của thép.
 
@@ -2205,7 +2205,7 @@ Nếu độ võng tức thời tính theo giá trị Ie :  3,0 - 1,2 (A's/As)   
 
 Trong hồ sơ thiết kế phải nêu rõ yêu cầu phải tiến hành tính toán độ võng của các cầu xây dựng theo phân đoạn trước khi đổ bê tông các phân đoạn, dựa trên kế hoạch dự kiến về lắp ráp và đổ bê tông, và chúng phải được sử dụng như là một cơ sở để kiểm tra các đo đạc về độ võng thực.
 
-## _7.3.6.3 Biến dạng dọc trục_
+##### 7.3.6.3 Biến dạng dọc trục
 
 Các biến dạng co ngắn hoặc giãn dài tức thời do tải trọng phải xác định theo mô đun đàn hồi của vật liệu ở thời điểm đặt tải.
 
@@ -2478,7 +2478,7 @@ Các chi tiết khác của cốt thép đai xoắn và cốt thép đai phải 
 
 #### 7.4.7 Các cấu kiện chịu nén có mặt cắt hình chữ nhật rỗng
 
-## _7.4.7.1 Tỷ số độ mảnh của vách_
+##### 7.4.7.1 Tỷ số độ mảnh của vách
 
 Tỷ số độ mảnh của vách của một mặt cắt ngang hình chữ nhật rỗng phải được tính như sau:
 
@@ -2497,9 +2497,9 @@ trong đó:
 
 Tỷ số độ mảnh của vách lớn hơn 35 chỉ được dùng khi có đủ tài liệu tính toán và thực nghiệm chứng minh cho sự làm việc và sức chịu của vách là chấp nhận được.
 
-## _7.4.7.2 Các giới hạn dùng phương pháp khối phân bố ứng suất hình chữ nhật_
+##### 7.4.7.2 Các giới hạn dùng phương pháp khối phân bố ứng suất hình chữ nhật
 
-## _7.4.7.2.1 Tổng quát_
+###### 7.4.7.2.1 Tổng quát
 
 Trừ trường hợp qui định trong Điều 7.4.7.2.3, phương pháp khối phân bố hình ứng suất chữ nhật tương đương không được sử dụng trong việc thiết kế các cấu kiện chịu nén có mặt cắt hình chữ nhật rỗng với tỷ số độ mảnh của vách ≥ 15.
 
@@ -2989,14 +2989,14 @@ Khi bố trí cốt thép dọc uốn xiên hoặc tổ hợp cốt thép dọc 
 
 Thiết kế chống cắt có thể sử dụng bất kỳ một trong ba phương pháp được qui định ở đây miễn là tất cả các yêu cầu điều kiện sử dụng của phương pháp được lựa chọn thỏa mãn.
 
-## _8.3.4.1 Phương pháp đơn giản đối với những mặt cắt không dự ứng lực_
+##### 8.3.4.1 Phương pháp đơn giản đối với những mặt cắt không dự ứng lực
 
 Đối với móng bê tông, trong đó khoảng cách từ điểm có lực cắt bằng 0 đến bề mặt cột, trụ hoặc tường nhỏ hơn 3dy, có hoặc không có cốt thép ngang,và đối với các mặt cắt bê tông không dự ứng lực khác, không chịu kéo dọc trục và có ít nhất  một lượng cốt thép ngang tối thiểu quy định trong Điều 8.2.5, hoặc khi có tổng chiều cao thấp hơn 400 mm, có thể dùng các giá trị sau đây:
 
 <!-- Start of picture text -->
 β  = 2,0<br>θ  = 45  0<br><!-- End of picture text -->
 
-## _8.3.4.2 Phương pháp tổng quát_
+##### 8.3.4.2 Phương pháp tổng quát
 
 Khi xác định sức kháng cắt theo phương pháp tổng quát có thể thực hiện theo phương pháp (a) hay phương pháp (b) được qui định sau đây.
 
@@ -3070,7 +3070,7 @@ Khi sử dụng các phương trình từ 77 đến 81, cần chú ý các đi�
 
 - Nếu lực kéo dọc trục đủ lớn đến mức làm nứt bề mặt chịu nén do uốn, giá trị kết quả tính từ Phương trình 80 được tăng gấp đôi.
 
-- Cho phép xác định β và θ theo các Phương trình từ 77 đến 79 theo giá trị Ɛs lớn hơn giá trị tính theo Phương trình 80. Tuy nhiên Ɛs không lấy lớn hơn 6,0 � 10<sup>-3</sup> .
+- Cho phép xác định β và θ theo các Phương trình từ 77 đến 79 theo giá trị Ɛs lớn hơn giá trị tính theo Phương trình 80. Tuy nhiên Ɛs không lấy lớn hơn 6,0 ờ 10<sup>-3</sup> .
 
 ## Phương pháp tổng quát (b)
 
@@ -3168,7 +3168,7 @@ trong đó:
 
 **Bảng 5 - Giá trị** θ **và** β **với mặt cắt có ít hơn lượng cốt thép ngang yêu cầu tối thiểu**
 
-##### 8.3.4.3 _Ph��ng pháp đ�n gi�n hóa cho m�t c�t d� �ng l�c và không d� �ng l�c._
+##### 8.3.4.3 _Phương pháp đơn giản hóa cho mặt c�t d� ứng l�c và không d� ứng l�c.
 
 Với dầm bê tông không chịu lực kéo dọc trục lớn, có bố trí thép dự ứng lực,thép không dự ứng lực, và có lượng cốt thép ngang bằng lượng cốt thép ngang tối thiểu quy định trong Điều 8.2.5, Vn  trong Điều 8.3.3 có thể được xác định với Vp  lấy bằng 0 và Vc  lấy bằng giá trị nhỏ hơn của Vci và Vcw , trong đó:
 
@@ -3282,11 +3282,11 @@ Cốt thép dọc hay cốt thép ngang hoặc kết hợp cả hai loại đó 
 
 #### 8.3.6 Các mặt cắt chịu cắt và xoắn kết hợp
 
-## _8.3.6.1  Cốt thép ngang_
+##### 8.3.6.1  Cốt thép ngang
 
 Cốt thép ngang không được ít hơn tổng cốt thép ngang yêu cầu để chịu cắt như quy định trong điều 8.3.3, và để chịu xoắn đồng thời như quy định trong các Điều 8.2.1 và 8.3.6.2.
 
-## _8.3.6.2 Sức kháng xoắn_
+##### 8.3.6.2 Sức kháng xoắn
 
 Sức kháng xoắn danh định phải được lấy bằng:
 
@@ -3299,7 +3299,7 @@ T n = 2 A o A t f y cotθ (92)<br>s<br><!-- End of picture text -->
 
 - θ        = góc của vết nứt được xác định theo quy định của Điều 5.8.3.4 cùng với các sửa đổi trong các biểu thức của ν và Vu (Độ)
 
-## _8.3.6.3 Cốt thép dọc_
+##### 8.3.6.3 Cốt thép dọc
 
 Phải áp dụng các quy định của Điều 8.3.5 với các điều chỉnh trong Điều này để xét đến xoắn. Phải bố trí cốt thép dọc trong mặt cắt đặc sao cho thoả mãn Phương trình 93:
 
@@ -3923,11 +3923,11 @@ trong đó :
 
 #### 9.4.1 Các ứng suất tạm thời trong bê tông trước khi xảy ra các mất mát
 
-## _9.4.1.1 Ứng suất nén_
+##### 9.4.1.1 Ứng suất nén
 
 Giới hạn ứng suất nén đối với các cấu kiện bê tông căng trước và căng sau, kể cả các cầu xây dựng theo phân đoạn, phải lấy bằng 0,60 fci′ (MPa) .
 
-## _9.4.1.2 Ứng suất kéo_
+##### 9.4.1.2 Ứng suất kéo
 
 Kiểm soát  ứng suất kéo tạm thời trước khi xẩy ra các mất mát theo các giới hạn qui định trong Bảng 7
 
@@ -3962,7 +3962,7 @@ Kiểm soát  ứng suất kéo tạm thời trước khi xẩy ra các mất m�
 
 #### 9.4.2 Ứng suất bê tông ở trạng thái giới hạn sử dụng sau khi xảy ra các mất mát
 
-## _9.4.2.1 Ứng suất nén_
+##### 9.4.2.1 Ứng suất nén
 
 Phải kiểm tra ứng suất nén với tổ hợp tải trọng của trạng thái giới hạn sử dụng I quy định trong Bảng 3 Phần 3 bộ tiêu chuẩn này. Phải sử dụng các giới hạn nêu trong Bảng 8. Các giới hạn này có thể áp dụng cho bê tông tỷ trọng thường có cường độ chịu nén tới 105 MPa.
 
@@ -3976,7 +3976,7 @@ Hệ số chiết giảm, φw, phải được lấy bằng 1 khi các tỷ số
 |•|Đối với các cầu thi công phânđoạn,ứng suất do tổng của<br>lực dự ứng lực có hiệu và các tải trọng thường xuyên gây<br>ra.|0,45 f’c(MPa)|
 |•|Do tổng lực dự ứng lực có hiệu. tải trọng thường xuyên, các<br>tải trọng nhất thời, và tải trọng tác dụng khi vận chuyển và<br>bốc xếp.|0,60φwf’c(MPa)|
 
-## _9.4.2.2 Ứng suất kéo_
+##### 9.4.2.2 Ứng suất kéo
 
 Đối với tổ hợp tải trọng sử dụng theo chiều dọc cầu, mà tải trọng xe gây ra ứng suất kéo trong bộ phận có các bó thép dự ứng lực dính bám hoặc không dính bám thì phải kiểm tra ứng suất kéo với tổ hợp tải trọng sử dụng III quy định trong Bảng 3 Phần 3 bộ tiêu chuẩn này. Tổ hợp tải trọng sử dụng I dùng  để kiểm tra ứng suất kéo khi tính theo phương ngang cầu của các dầm mặt cắt hộp. Các trị số giới hạn ứng suất kéo sau mất mát cho trong Bảng 9 **_._**
 
@@ -4038,17 +4038,17 @@ Thay vì phân tích chi tiết hơn, các mất mát dự ứng suất trong c�
 
 #### 9.5.2 Các mất mát tức thời
 
-## _9.5.2.1 Mất mát dự ứng suất do thiết bị neo_
+##### 9.5.2.1 Mất mát dự ứng suất do thiết bị neo
 
 Độ lớn của mất mát ứng suất do thiết bị neo phải là trị số lớn hơn số yêu cầu để khống chế ứng suất trong thép dự ứng lực khi truyền, hoặc số kiến nghị bởi nhà sản xuất neo. Độ lớn của mất mát do thiết bị neo giả thiết để thiết kế và dùng để tính mất mát ứng suất do thiết bị phải được ghi trong hồ sơ thiết kê và kiểm chứng trong khi thi công.
 
-## _9.5.2.2 Mất mát dự ứng suất do ma sát_
+##### 9.5.2.2 Mất mát dự ứng suất do ma sát
 
-## _9.5.2.2.1  Thi công bằng phương pháp kéo trước_
+###### 9.5.2.2.1  Thi công bằng phương pháp kéo trước
 
 Đối với các bó cáp dự ứng lực bố trí theo tuyến hình trắc dọc nhấp nhô, phải xét tới những mất mát có thể xảy ra ở các vị trí thiết bị neo giữ thay đổi tuyến hình của cáp.
 
-## _9.5.2.2.2  Thi công bằng phương pháp kéo sau_
+###### 9.5.2.2.2  Thi công bằng phương pháp kéo sau
 
 Mất mát do ma sát giữa bó cáp dự ứng lực và ống bọc có thể lấy như sau
 
@@ -4126,7 +4126,7 @@ trong đó :
 
 Tổng mất mát ứng suất hoặc tăng thêm ứng suất do đàn hồi có thể được lấy bằng tổng hiệu ứng của dự ứng lực và tải trọng tác dụng.
 
-## _9.5.2.3.2 Dự ứng lực kéo sau_
+###### 9.5.2.3.2 Dự ứng lực kéo sau
 
 Mất mát do co ngắn đàn hồi trong các cấu kiện kéo sau, ngoài hệ thống bản ra, có thể lấy bằng :
 
@@ -4145,7 +4145,7 @@ Các giá trị fcgp có thể được tính bằng ứng suất thép được
 
 Đối với kết cấu bản, giá trị của ∆fpES có thể lấy bằng 25% của giá trị tính được từ Phương trình 126.
 
-## _9.5.2.3.3 Kết hợp dự ứng lực kéo trước và dự ứng lực kéo sau_
+###### 9.5.2.3.3 Kết hợp dự ứng lực kéo trước và dự ứng lực kéo sau
 
 Khi áp dụng các quy định của Điều 9.5.2.3.1 và 9.5.2.3.2 cho các kết cấu có kết hợp dự ứng lực kéo trước với dự ứng lực kéo sau, và khi dự ứng lực kéo sau không được tăng theo một số gia đồng nhất, phải tính đến tác dụng của dự ứng lực kéo lượt sau tới co ngắn đàn hồi của cáp dự ứng lực kéo lượt trước theo trình tự.
 
@@ -4204,7 +4204,7 @@ Trong đó:
 
 #### 9.5.4 Tính chính xác các mất mát dự ứng suất theo thời gian
 
-## _9.5.4.1 Tổng quát_
+##### 9.5.4.1 Tổng quát
 
 Đối với các cấu kiện dự ứng lực không phân đoạn, giá trị chính xác hơn của mất mát dự ứng suất do từ biến, co ngót, và tự chùng lớn hơn so với quy định trong Điều 9.5.3 có thể được xác định phù hợp với các quy định của Điều này. Đối với dầm đúc sẵn dự ứng lực căng trước không bản mặt cầu phía trên không liên hợp và với dầm dự ứng lực không phân đoạn đúc
 
@@ -4255,7 +4255,7 @@ Sự thay đổi ứng suất trong thép dự ứng lực do mất mát theo th
 
 _9.5.4.2 Mất mát dự ứng suất từ thời điểm truyền lực dự ứng lực đến thời điểm đổ bê tông bản mặt cầu_
 
-## _9.5.4.2.1 Mất mát ứng suất do co ngót bê tông dầm_
+###### 9.5.4.2.1 Mất mát ứng suất do co ngót bê tông dầm
 
 Mất mát ứng suất do co ngót của bê tông dầm từ lúc truyền lực dự ứng lực tới khi đổ bê tông bản , ∆fpSR, sẽ được xác định như sau :
 
@@ -4289,7 +4289,7 @@ E<br>∆ f pCR = Eci p fcgp ψ b ( td , ti ) Kid (133)<br><!-- End of picture te
 
 - td = tuổi bê tông lúc đổ bê tông bản (ngày)
 
-## _9.5.4.2.3    Mất mát ứng suất do tự chùng của cáp dự ứng lực_
+###### 9.5.4.2.3    Mất mát ứng suất do tự chùng của cáp dự ứng lực
 
 Mất mát dự ứng suất do sự tự chùng của cáp dự ứng lực từ thời điểm truyền lực tới khi đổ bê tông bản , ∆fpR1, sẽ được xác định như sau :
 
@@ -4352,14 +4352,14 @@ E E<br>∆ f pCD = Eci p fcgp [ψ b ( t f , ti ) −ψ b ( td , ti )] K df + Ec 
 
 - ψ _b_ ( _t f_ , _td_ ) = Hệ số từ biến của dầm tại thời diểm cuối do tải trọng lúc đổ bê tông bản theo Phương trình 1
 
-## _9.5.4.3.3 Mất mát ứng suất do tự chùng của cáp dự ứng lực_
+###### 9.5.4.3.3 Mất mát ứng suất do tự chùng của cáp dự ứng lực
 
 Mất mát ứng suất do tự chùng của cáp dự ứng lực trong mặt cắt liên hợp giữa giai đoạn đổ bê tông bản mặt cầu và thời điểm cuối , ∆fpR2, sẽ được xác định như sau :
 
 <!-- Start of picture text -->
 ∆ f pR 2 = ∆ f pR 1 (138)<br><!-- End of picture text -->
 
-## _9.5.4.3.4  ứng suất do co ngót của bê tông bản_
+###### 9.5.4.3.4  ứng suất do co ngót của bê tông bản
 
 Ứng suất gia tăng do co ngót của mặt cắt bản liên hợp, ∆fpSS, sẽ được xác định như sau:
 
@@ -4383,7 +4383,7 @@ K = ε ddf Ad Ecdeck  1 − e pced                     (140)<br>df  
 
 - ψ _b_ ( _t f_ , _t d_ )<sup>hệ số từ biến của dầm ở thời điểm đặt tải đổ bê tông bản theo Phương trình 1</sup>
 
-## _9.5.4.4    Dầm dự ứng lực đúc sẵn căng trước với phần bản mặt cầu không liên hợp_
+##### 9.5.4.4    Dầm dự ứng lực đúc sẵn căng trước với phần bản mặt cầu không liên hợp
 
 Có thể áp dụng các Phương trình tại Điều 9.5.4.2 và 9.5.4.3 cho dầm với bản mặt cầu hoặc lớp bản mặt phía trên dầm không liên hợp, hoặc không có lớp mặt phía trên. Giá trị cho thời điểm “đổ bê tông bản” trong Điều 9.5.4.2 có thể lấy như giá trị tại thời điểm lắp đặt các cấu kiện đúc sẵn không lớp bản mặt. Thời gian “đổ bê tông bản” trong Điều 9.5.4.3 có thể lấy như thời gian đổ bản bê tông không liên hợp hoặc giá trị tại lúc lắp đặt cấu kiện đúc sẵn không lớp mặt phía trên. Diện tích “bản” để tính trong các trường hợp này sẽ lấy bằng 0.
 
@@ -4395,7 +4395,7 @@ Có thể áp dụng các Phương trình tại Điều 9.5.4.2 và 9.5.4.3 cho 
 
 **TCVN 11823-5:2017**
 
-## _9.5.4.5  Dầm dự ứng lực căng sau không thi công phân đoạn_
+##### 9.5.4.5  Dầm dự ứng lực căng sau không thi công phân đoạn
 
 Mất mát ứng suất theo thời gian của cấu kiện dự ứng lực căng sau, sau khi bó cáp đã được bơm vữa có thể tính toán theo các quy định tại Điều 9.5.4.1 đến 9.5.4.4 . Theo đó, giá trị (∆ _f pSR_ + ∆ _f pCR_ + ∆ _f pR_ 1) _id_ trong Phương trình 130 sẽ được lấy bằng 0.
 
@@ -4471,7 +4471,7 @@ Không cấu tạo móc chống động đất cho các loại cốt thép có g
 
 #### 10.3.1 Cự ly tối thiểu của các thanh cốt thép
 
-## _10.3.1.1 Bê tông đúc tại chỗ_
+##### 10.3.1.1 Bê tông đúc tại chỗ
 
 Đối với bê tông đúc tại chỗ, cự ly tịnh giữa các thanh song song trong một lớp không được nhỏ hơn:
 
@@ -4481,7 +4481,7 @@ Không cấu tạo móc chống động đất cho các loại cốt thép có g
 
 - 38 mm
 
-## _10.3.1.2  Bê tông đúc sẵn_
+##### 10.3.1.2  Bê tông đúc sẵn
 
 Đối với bê tông đúc sẵn được sản xuất trong điều kiện khống chế của nhà máy, cự ly tịnh giữa các thanh song song trong một lớp không được nhỏ hơn:
 
@@ -4499,15 +4499,15 @@ Không cấu tạo móc chống động đất cho các loại cốt thép có g
 
 - 25 mm.
 
-## _10.3.1.3  Nhiều lớp cốt thép_
+##### 10.3.1.3  Nhiều lớp cốt thép
 
 Trừ trong các bản mặt cầu, khi có cốt thép song song được đặt thành hai hoặc nhiều lớp, với cự ly tịnh giữa các lớp không vượt quá 150mm, các thanh ở các lớp trên phải được đặt thẳng ngay ở phía trên những thanh của lớp dưới, và cự ly giữa các lớp không được nhỏ hơn hoặc 25 mm hoặc đường kính danh định của thanh.
 
-## _10.3.1.4 Các mối nối_
+##### 10.3.1.4 Các mối nối
 
 Các giới hạn về cự ly tịnh giữa các thanh quy định trong các Điều 10.3.1.1 và 10.3.1.2 cũng được áp dụng cho cự ly tịnh giữa một mối nối chồng và các mối nối hoặc thanh liền kề.
 
-## _10.3.1.5. Bó thanh_
+##### 10.3.1.5. Bó thanh
 
 Số lượng các thanh song song được bó lại để làm việc như một đơn vị không được vượt quá bốn trong mỗi bó, trong các bộ phận chịu uốn, số lượng các thanh đường kính lớn hơn 36 mm không được vượt quá hai trong mỗi bó.
 
@@ -4521,7 +4521,7 @@ Trong các vách hộp và bản, trừ  khi được quy định khác, cự ly
 
 #### 10.3.3 Cự ly tối thiểu của các bó cáp và ống bọc cáp dự ứng lực
 
-## _10.3.3.1 Tao cáp dự ứng lực kéo trước_
+##### 10.3.3.1 Tao cáp dự ứng lực kéo trước
 
 Khoảng trống giữa các tao cáp dự ứng lực kéo trước, bao gồm cả các bó có ống bọc, ở đầu cấu kiện và trong phạm vi chiều dài khai triển, được quy định trong Điều 11.4.2, không được lấy nhỏ hơn 1,33 lần kích cỡ lớn nhất của cốt liệu cấp phối và cũng không được nhỏ hơn cự ly tim đến tim được quy định trong Bảng 12.
 
@@ -4550,7 +4550,7 @@ Khoảng trống tối thiểu giữa các nhóm bó tao cáp không được nh
 
 Các tao cáp dự ứng lực căng trước trong cấu kiện có thể được nhóm lại theo dạng chồng khít lên nhau trong một mặt phẳng thẳng đứng  giữa các neo định vị. Nếu bố trí nhóm bó tao cáp theo kiểu khác, không trên một mặt phẳng đứng thì phải giới hạn chỉ 4 tao cáp một bó.
 
-## _10.3.3.2 Các ống bọc kéo sau không cong trong mặt bằng_
+##### 10.3.3.2 Các ống bọc kéo sau không cong trong mặt bằng
 
 Trừ trường hợp quy định tại Điều này, khoảng trống giữa các ống bọc thẳng kéo sau không được nhỏ hơn 38 mm hoặc 1,33 lần kích thước lớn nhất của cốt liệu thô. Đối với kết cấu đúc sẵn phân đoạn có cáp dự ứng lực ngoài căng sau với một mối nối epoxy giữa các cấu kiện, khoảng trống giữa các ống thép căng sau không được nhỏ hơn giá trị lớn hơn của đường kính trong của ống bọc cáp hoặc 100 mm
 
@@ -4562,7 +4562,7 @@ Khoảng trống đứng tối thiểu giữa các bó không được nhỏ hơ
 
 Với thi công đúc sẵn, khoảng trống ngang tối thiểu giữa các nhóm ống có thể giảm xuống 75mm.
 
-## _10.3.3.3 Các ống bọc cáp kéo sau cong trong mặt bằng_
+##### 10.3.3.3 Các ống bọc cáp kéo sau cong trong mặt bằng
 
 Khoảng trống tối thiểu giữa các ống bọc cong phải giống như yêu cầu giới hạn của bó cáp quy định trong Điều 10.4.3. Cự ly đối với các ống cong không được nhỏ hơn đối với các ống thẳng.
 
@@ -4614,7 +4614,7 @@ Không được tổ hợp nhóm bó cáp vượt quá ba bó trong một nhóm 
 
 _10.4.3.1 Bố trí cốt thép neo giữ cáp chịu lực thứ cấp hướng tâm  trong mặt phẳng tuyến cáp_
 
-## _10.4.3.1.1 Lực thứ cấp hướng tâm  trong mặt phẳng_
+###### 10.4.3.1.1 Lực thứ cấp hướng tâm  trong mặt phẳng
 
 Ứng lực hướng  tâm trong mặt phẳng tuyến cáp dự ứng lực do các bó cáp đổi hướng được lấy bằng:
 
@@ -4631,7 +4631,7 @@ R = bán kính cong của bó cáp ở vị trí xem xét (mm)
 
 Lực hướng tâm tối đa phải được xác định trên cơ sở tất cả các bó cáp, kể cả bó cáp  được kéo tạm thời trong thi công.
 
-## _10.4.3.1.2 Sức kháng cắt chống bong bật_
+###### 10.4.3.1.2 Sức kháng cắt chống bong bật
 
 Sức kháng cắt trên chiều dài đơn vị của lớp bê tông bảo vệ chống lại lực hướng tâm đẩy ra, Vr, phải lấy bằng:
 
@@ -4692,7 +4692,7 @@ Nếu lực hướng tâm tính toán trong mặt phẳng vượt quá sức kh�
 
 ## Hình 8 - Cấu tạo cốt đai vòng và móc chịu lực cắt, neo giữ bó cáp
 
-## _10.4.3.1.3 Nứt lớp bê tông bảo vệ_
+###### 10.4.3.1.3 Nứt lớp bê tông bảo vệ
 
 Khi cự ly tịnh giữa các ống bọc cáp xếp theo hàng phương thẳng đứng nhỏ hơn 40mm thì các bó cáp này được coi là trong một cụm cáp. Phải kiểm tra sức kháng nứt của bê tông bảo hộ không có cốt thép bên ngoài cụm cáp tại vị trí các đầu mép và ở giữa hàng cáp trên phương thẳng đứng như trên Hình 9.
 
@@ -4759,7 +4759,7 @@ hc =  Chiều cao thành hộp tính từ mặt trên của bản đáy đến m
 
 **TCVN 11823-5:2017**
 
-## _10.4.3.2 Các ứng lực hướng ra ngoài mặt phẳng_
+##### 10.4.3.2 Các ứng lực hướng ra ngoài mặt phẳng
 
 Ứng lực hướng ra ngoài mặt phẳng do tác động nêm ép của các tao cáp lên vách ống bọc có thể tính như sau :
 
@@ -4905,7 +4905,7 @@ Với các neo trung gian, vùng neo phải được xem là mở về phía đ�
 
 #### 10.9.2 Vùng chung và vùng cục bộ
 
-## _10.9.2.1 Tổng quát_
+##### 10.9.2.1 Tổng quát
 
 Xét theo mục tiêu thiết kế, vùng neo phải được xem là bao gồm hai vùng :
 
@@ -4913,13 +4913,13 @@ Xét theo mục tiêu thiết kế, vùng neo phải được xem là bao gồm 
 
 - Vùng cục bộ, áp dụng các quy định của Điều 10.9.2.3.
 
-## _10.9.2.2 Vùng chung_
+##### 10.9.2.2 Vùng chung
 
 Phạm vi của vùng chung phải được lấy đồng nhất với phạm vi của cả vùng neo xác định trong Điều 10.9.1, bao gồm cả vùng cục bộ.
 
 Thiết kế vùng chung phải phù hợp với các qui định của Điều 10.9.3.
 
-## _10.9.2.3 Vùng cục bộ_
+##### 10.9.2.3 Vùng cục bộ
 
 Thiết kế các vùng cục bộ phải theo qui định của Điều 10.9.7 hoặc phải dựa trên các kết quả thí nghiệm theo quy định của Điều 10.9.7.3 tiêu chuẩn này và Điều 10.3.2.3 của Tiêu chuẩn kỹ thuật thi công cầu đường bộ AASHTO LRFD.
 
@@ -4941,7 +4941,7 @@ thu theo Điều 10.9.7.3 tiêu chuẩn này và Điều 10.3.2.3 tiêu chuẩn 
 
 #### 10.9.3 Thiết kế vùng chung
 
-## _10.9.3.1 Các phương pháp thiết kế_
+##### 10.9.3.1 Các phương pháp thiết kế
 
 Để thiết kế các vùng chung, có thể dùng các phương pháp sau đây, phù hợp với các qui định của Điều 10.9.3.2:
 
@@ -4959,7 +4959,7 @@ Khi thiết kế vùng chung phải bỏ qua sức kháng kéo của bê tông.
 
 Sức kháng kéo danh định của cốt thép dính bám phải được giới hạn ở fy đối với cả cốt thép không dự ứng lực lẫn cốt thép dự ứng lực có dính bám. Sức kháng kéo danh định của cốt thép dự ứng lực không dính bám phải được giới hạn ở fpe+ 105 MPa. Để an toàn trong thiết kế, có thể bỏ qua sự tham gia chịu lực của mọi cốt thép vùng cục bộ vào sức kháng của vùng chung.
 
-## _10.9.3.2 Nguyên lý thiết kế_
+##### 10.9.3.2 Nguyên lý thiết kế
 
 Các ứng suất nén trong bê tông ở đằng trước thiết bị neo phải thoả mãn các qui định của Điều 10.9.7.2.
 
@@ -5013,17 +5013,17 @@ Có thể xác định các lực kéo ở mép bằng cách dùng mô hình ch�
 
 - Cốt thép chịu kéo ở mép dọc và cốt thép chống ép vỡ đối với các thiết bị neo lệch tâm phải liên tục, cốt thép đặt dọc theo mặt chịu kéo trên suốt chiều dài của vùng neo và dọc theo mặt chịu tải từ mép dọc cho tới phía bên kia của thiết bị neo lệch tâm hoặc của nhóm thiết bị neo.
 
-## _10.9.3.3 Các thiết bị neo đặc biệt_
+##### 10.9.3.3 Các thiết bị neo đặc biệt
 
 Trong trường hợp phải sử dụng các thiết bị neo đặc biệt không thoả mãn các yêu cầu của Điều 10.9.7.2 thì ở các miền tương ứng của vùng neo phải đặt cốt thép giống nhau về mặt hình dạng và ít nhất có tỷ lệ khối lượng tương đương với cốt thép phụ thêm ở ngoại vi theo các quy định của Điều 10.3.2.3.4 Tiêu chuẩn thi công cầu AASHTO LRFD.
 
-## _10.9.3.4 Các bộ phận neo trung gian_
+##### 10.9.3.4 Các bộ phận neo trung gian
 
-## _10.9.3.4.1 Tổng quát_
+###### 10.9.3.4.1 Tổng quát
 
 Không được dùng các neo trung gian ở những vùng mà ở đó phát sinh lực kéo đáng kể ở sau neo do các tải trọng khác. Trong trường hợp xét thấy hợp lý thì cần đặt ụ neo ở góc giữa bản cánh và bản bụng dầm hoặc phải kéo suốt bề rộng bản cánh hoặc chiều cao bản bụng để tạo thành một sườn liên tục. Trường hợp phải làm vấu neo đơn lẻ ở bản cánh hoặc bản bụng thì trong thiết kế phải xem xét tới lực cắt cục bộ, uốn và ảnh hưởng của lực tác dụng trực tiếp vào nó.
 
-## _10.9.3.4.2 Kiểm soát nứt phía sau neo trung gian_
+###### 10.9.3.4.2 Kiểm soát nứt phía sau neo trung gian
 
 Trừ trường hợp có quy định khác, phải đặt cốt thép có dính bám để giằng néo ít nhất bằng 25% lực căng không nhân hệ số của neo trung gian vào mặt cắt bê tông ở phía sau bộ neo. ứng suất trong phần cốt thép dính bám này không được vượt quá trị số tối đa là 0,6 fy hoặc 240MPa. Nếu ứng suất nén thường xuyên phát sinh phía sau bộ phận neo do các tải trọng khác thì lượng cốt thép để giằng neo có thể giảm đi, tính theo Phương trình 154
 
@@ -5054,7 +5054,7 @@ Phải đặt thép chịu uốn cục bộ trong vấu neo và sườn gia cố
 
 Phải đặt cốt thép để chịu các lực căng do sự truyền lực neo từ vấu neo hoặc sườn gia cố vào toàn bộ kết cấu theo Điều 10.9.3.2.
 
-## _10.9.3.5 Các vách ngăn_
+##### 10.9.3.5 Các vách ngăn
 
 Đối với các bó cáp được neo trong vách ngăn thì ứng suất nén của bê tông phải được giới hạn trong phạm vi vách ngăn theo qui định của Điều 10.9.3.2. Các ứng suất nén cũng phải được tính toán ở chỗ chuyển tiếp từ vách ngăn sang bản bụng và bản cánh của cấu kiện.
 
@@ -5062,7 +5062,7 @@ Phải đặt cốt thép để bảo đảm truyền hoàn toàn tải trọng 
 
 Cũng phải đặt cốt thép để giằng néo các lực chuyển hướng đo độ cong của bó cáp.
 
-## _10.9.3.6 Nhóm nhiều neo cho bản dự ứng lực_
+##### 10.9.3.6 Nhóm nhiều neo cho bản dự ứng lực
 
 Trừ trường hợp đã được tính toán chi tiết hơn, phải đặt lượng cốt thép tối thiểu theo qui định ở đây để chịu lực xé vỡ và lực kéo ở mép.
 
@@ -5098,23 +5098,23 @@ trong đó:
 
 Đối với các neo bản với khoảng cách mép nhỏ hơn hai lần chiều rộng bản neo, hoặc một lần chiều rộng bản mặt cầu, cốt thép chịu kéo ở mép phải được bố trí để chịu 25% tải trọng tính toán của bó cáp. Cốt thép này phải có dạng các kẹp tóc và phải được phân bố trong phạm vi một chiều rộng bản neo ở đằng trước neo. Các nhánh của các cốt thép trên phải kéo dài từ mép bản dầm vượt qua neo liền kề nhưng không nhỏ hơn một khoảng bằng năm lần chiều rộng bản neo cộng thêm chiều dài khai triển.
 
-## _10.9.3.7 Các yên chuyển hướng_
+##### 10.9.3.7 Các yên chuyển hướng
 
 Cần phải dùng mô hình chống và giằng hoặc dùng các phương pháp dựa vào kết quả thí nghiệm để thiết kế các yên chuyển hướng. Lấy hệ số tải trọng 1,7 cho lực chuyển hướng lớn nhất. Nếu dùng kết quả thí nghiệm để thiết kế thì dùng hệ số sức kháng 0,9 cho kéo trực tiếp và 0,85 cho cắt.
 
 #### 10.9.4 Áp dụng mô hình chống-và-giằng để thiết kế vùng chung
 
-## _10.9.4.1 Tổng quát_
+##### 10.9.4.1 Tổng quát
 
 Dòng lực trong vùng neo có thể được mô tả gần đúng bằng mô hình chống-và-giằng như quy định trong Điều 6.3.
 
 Tất cả các lực tác động lên vùng neo phải được xét đến bằng lựa chọn mô hình chống-vàgiằng, đi theo dòng đường lực từ neo đến cuối vùng neo.
 
-## _10.9.4.2 Các nút_
+##### 10.9.4.2 Các nút
 
 Các vùng cục bộ thoả mãn các qui định của Điều 10.9.7 Tiêu chuẩn này hoặc Điều 10.3.2.3 của Tiêu chuẩn kỹ thuật thi công cầu AASHTO LRFD có thể được coi là được cấu tạo đúng đắn và là những nút phù hợp. Các nút  khác trong vùng neo có thể được coi là phù hợp nếu các ứng suất bê tông có hiệu trong các thanh chống thoả mãn các yêu cầu của Điều 10.9.4.3 và các đai thanh chịu kéo được cấu tạo để làm việc tới giới hạn chảy của cốt thép.
 
-## _10.9.4.3  Các thanh chống_
+##### 10.9.4.3  Các thanh chống
 
 Ứng suất nén tính toán không được vượt quá các giới hạn quy định trong Điều 10.9.3.1.
 
@@ -5132,7 +5132,7 @@ Với các bộ phận mỏng, kích thước của thanh chống theo phía dà
 
 Ứng suất nén được coi là có chiều song song với trục của thanh chống và được phân bố đều trên mặt cắt ngang của nó.
 
-## _10.9.4.4 Các thanh giằng_
+##### 10.9.4.4 Các thanh giằng
 
 Các thanh giằng là cốt thép không dự ứng lực hoặc thép dự ứng lực phải chịu toàn bộ lực kéo.
 
@@ -5146,7 +5146,7 @@ Nếu các ứng suất nén trong bê tông ở phía trước của thiết b�
 
 #### 10.9.6 Các phân tích ứng suất và thiết kế gần đúng
 
-## _10.9.6.1 Các giới hạn áp dụng_
+##### 10.9.6.1 Các giới hạn áp dụng
 
 Các ứng suất nén của bê tông ở phía trước neo, vị trí và độ lớn của lực xé vỡ và các lực kéo mép có thể được tính theo các Phương trình từ 157 đến 159 miễn là:
 
@@ -5170,7 +5170,7 @@ Các ứng suất nén của bê tông ở phía trước neo, vị trí và đ�
 
 - -5,0<sup>0</sup> và +20,0<sup>0</sup> .
 
-## _10.9.6.2 Các ứng suất nén_
+##### 10.9.6.2 Các ứng suất nén
 
 Ứng suất nén của bê tông ở mặt trước neo, fca được tính theo Phương trình 157  không được vượt quá giới hạn quy định trong Điều 10.9.3.1:
 
@@ -5250,7 +5250,7 @@ Tburst = lực kéo trong vùng neo tác động ở phía trước thiết bị
 
 - h = kích thước ngang của mặt cắt ngang trên hướng xem xét (mm) α = góc nghiêng của lực bó cáp so với trục của bộ phận kết cấu là dương đối với các bó thép đồng tâm hoặc lực neo hướng vào trọng tâm mặt cắt, là âm nếu lực neo hướng ra ngoài trọng tâm mặt cắt.
 
-## _10.9.6.4 Các lực kéo ở mép_
+##### 10.9.6.4 Các lực kéo ở mép
 
 ## Hình 10 - Mô hình xác định lực kéo ở mép của neo đặt lệch tâm
 
@@ -5266,7 +5266,7 @@ Lực kéo ở mép dọc có thể được xác định từ việc phân tíc
 
 #### 10.9.7 Thiết kế các vùng cục bộ
 
-## _10.9.7.1 Các kích thước vùng cục bộ_
+##### 10.9.7.1 Các kích thước vùng cục bộ
 
 Trong các trường hợp:
 
@@ -5300,7 +5300,7 @@ Chiều dài vùng cục bộ dọc theo trục bó cáp không được lấy n
 
 Chiều dài của vùng cục bộ không được lấy lớn hơn 1,5 lần chiều rộng của vùng cục bộ.
 
-## _10.9.7.2 Sức kháng ép tựa_
+##### 10.9.7.2 Sức kháng ép tựa
 
 Các thiết bị neo thông thường phải phù hợp với các yêu cầu quy định trong điều này. Các thiết bị neo đặc biệt phải phù hợp với các yêu cầu quy định trong Điều 10.9.7.3.
 
@@ -5366,7 +5366,7 @@ Với các bản đỡ không thoả mãn độ mảnh yêu cầu quy định �
 
 - Đối với các neo không có bản nêm riêng: Diện tích về mặt hình học tương đương với chu vi ngoài của các lỗ nêm, với kích thước tăng thêm hai lần chiều dày bản đỡ tựa.
 
-## _10.9.7.3 Các thiết bị neo đặc biệt_
+##### 10.9.7.3 Các thiết bị neo đặc biệt
 
 Có thể dùng các thiết bị neo đặc biệt không thoả mãn các yêu cầu quy định trong Điều 10.9.7.2, miễn là chúng được thử bởi một cơ quan thí nghiệm độc lập và đáp ứng các tiêu
 
@@ -5449,7 +5449,7 @@ Các yêu cầu về cốt thép ngang ở đỉnh và chân cột phải theo q
 
 #### 10.11.4 Vùng động đất 3
 
-## _10.11.4.1 Các yêu cầu đối với cột_
+##### 10.11.4.1 Các yêu cầu đối với cột
 
 Theo qui định của điều này, một bệ đỡ đứng được coi là cột nếu tỷ lệ giữa chiều cao tịnh với kích thước mặt phẳng lớn nhất của bệ đỡ không nhỏ hơn 2,5. Đối với cột loe kích thước mặt phẳng lớn nhất phải lấy ở mặt cắt loe nhỏ nhất. Đối với bệ đỡ mà tỷ lệ trên nhỏ hơn 2,5 phải áp dụng các quy định đối với trụ của Điều 10.11.4.2.
 
@@ -5463,7 +5463,7 @@ Một trụ có thể được thiết kế như một trụ ở hướng khoẻ
 
 **TCVN 11823-5:2017**
 
-## _10.11.4.1.1 Cốt thép dọc_
+###### 10.11.4.1.1 Cốt thép dọc
 
 Diện tích cốt thép dọc không được nhỏ hơn 0,01 hoặc lớn hơn 0,04 lần diện tích mặt cắt nguyên Ag.
 
@@ -5580,7 +5580,7 @@ Cốt thép ngang để bó phải :
 
 - Và được bố trí cách nhau không quá 1/4 kích thước nhỏ nhất của cột, 6 lần đường kính cốt thép dọc hoặc 105 mm từ tim đến tim.
 
-## _10.11.4.1.6 Mối nối_
+###### 10.11.4.1.6 Mối nối
 
 Thiết kế các mối nối phải theo quy định của Điều 11.5.
 
@@ -5590,7 +5590,7 @@ Khoảng cách của các cốt thép ngang trên chiều dài mối nối khôn
 
 Các mối nối liên kết hàn hoàn toàn hoặc cơ khí hoàn toàn, theo qui định Điều 11.5 có thể chấp nhận được sử dụng miễn là trong mỗi lớp cốt thép dọc tại mặt cắt nối các thanh so le nhau và khoảng cách các mối nối của các thanh kề nhau lớn hơn 600 mm đo theo trục dọc của cột.
 
-## _10.11.4.2 Yêu cầu đối với trụ-dạng-tường_
+##### 10.11.4.2 Yêu cầu đối với trụ-dạng-tường
 
 Các quy định của điều này phải được áp dụng để thiết kế trụ theo phương khoẻ. Phương yếu của trụ có thể thiết kế theo mô hình cột theo các quy định của Điều 10.11.4.1, với hệ số đáp ứng điều chỉnh đối với cột dùng để xác định các lực thiết kế. Nếu trụ không thiết kế như một cột trong phương yếu của trụ, phải sử dụng các hạn chế đối với sức kháng cắt tính toán được quy định ở đây.
 
@@ -5620,7 +5620,7 @@ trong đó :
 
 Các lớp cốt thép thẳng đứng và nằm ngang nên bố trí trên từng mặt của trụ. Các mối nối cốt thép nằm ngang phải đặt so le và các mối nối trong trường hợp có 2 lớp cốt thép không được đặt trên cùng một vị trí.
 
-## _10.11.4.3 Mối nối cột_
+##### 10.11.4.3 Mối nối cột
 
 Lực thiết kế để nối cột với dầm xà mũ kết cấu phần trên, bệ cọc hoặc đế móng mở rộng phải theo quy định trong Điều 9.9.4.3 Phần 3 bộ tiêu chuẩn này. Chiều dài triển khai đối với tất cả thép dọc phải bằng 1,25 lần chiều dài triển khai cốt thép được yêu cầu để cốt thép làm việc tới giới hạn chảy hoàn toàn như quy định trong Điều 11.
 
@@ -5636,7 +5636,7 @@ Vn ≤ 1,0 bd f c ′  và  (173)<br>•<br>Đối với bê tông nhẹ :<br><!
 <!-- Start of picture text -->
 Vn ≤  0,75 bd f c ′     (174)<br><!-- End of picture text -->
 
-## _10.11.4.4 Các mối nối thi công ở trụ và cột_
+##### 10.11.4.4 Các mối nối thi công ở trụ và cột
 
 Khi lực cắt được chống đỡ tại mối nối thi công duy nhất bằng tác động chốt và ma sát bề mặt bê tông nhám, sức kháng cắt danh định đi qua mối nối, Vn,  phải tính bằng:
 
@@ -5709,7 +5709,7 @@ Các ứng lực tính toán trong cốt thép tại mỗi mặt cắt phải đ
 
 #### 11.1.2 Triển khai cốt thép chịu uốn
 
-## _11.1.2.1 Tổng quát_
+##### 11.1.2.1 Tổng quát
 
 Vị trí mặt cắt khống chế cho việc triển khai cốt thép trong các cấu kiện chịu uốn phải được lấy tại các điểm có ứng suất lớn nhất và tại các điểm nằm bên trong khẩu độ mà ở đó cốt thép kề bên kết thúc hoặc được uốn lên.
 
@@ -5747,11 +5747,11 @@ Phải bố trí các neo bổ sung cho cốt thép chịu  kéo của cấu ki�
 
 - Cốt thép chịu kéo trong cấu kiện không song song với mặt chịu nén.
 
-## _11.1.2.2 Cốt thép chịu mô men dương_
+##### 11.1.2.2 Cốt thép chịu mô men dương
 
 Ít nhất một phần ba cốt thép chịu mô men dương trong các kết cấu nhịp giản đơn và 1/4 cốt thép chịu mômen dương trong các kết cấu liên tục phải kéo dài tới cùng một bề mặt của kết cấu ở bên ngoài đường tim gối. Ở các dầm, cốt thép này phải kéo qua tim gối ít nhất 150mm.
 
-## _11.1.2.3 Cốt thép chịu mômen âm_
+##### 11.1.2.3 Cốt thép chịu mômen âm
 
 Ít nhất một phần ba tổng cốt thép chịu kéo được bố trí để chịu mômen âm tại gối phải có chiều dài ngàm cách xa điểm uốn không nhỏ hơn:
 
@@ -5761,7 +5761,7 @@ Phải bố trí các neo bổ sung cho cốt thép chịu  kéo của cấu ki�
 
 - 0,0625 lần chiều dài nhịp tịnh.
 
-## _11.1.2.4 Mối nối chịu mô men_
+##### 11.1.2.4 Mối nối chịu mô men
 
 Cốt thép chịu uốn trong các cấu kiện liên tục, ngàm hoặc hẫng hoặc bất kỳ cấu kiện nào của khung cứng, phải bố trí cốt thép liên tục tại các chỗ giao nhau với các cấu kiện khác sao cho phát triển được sức kháng mômen danh định của mối nối.
 
@@ -5785,7 +5785,7 @@ Các qui định này cũng có thể áp dụng cho các thanh cốt thép đư
 
 Với các thanh cốt thép thẳng có cường độ chảy tối thiểu qui định lớn hơn 520 MPa, thì phải có bố trí cốt thép ngang thỏa mãn các yêu cầu của Điều 8.2.5 cho kết cấu dầm và Điều 10.6.3 cho kết cấu cột.
 
-## _11.2.1.1 Chiều dài triển khai cốt thép chịu kéo_
+##### 11.2.1.1 Chiều dài triển khai cốt thép chịu kéo
 
 Chiều dài triển khai cốt thép kéo λd, phải không được nhỏ hơn tích số chiều dài triển khai cốt thép chịu kéo cơ bản λdb được quy định tại đây, nhân với các hệ số điều chỉnh hoặc hệ số như được quy định trong các Điều 11.2.1.2 và 11.2.1.3. Chiều dài triển khai cốt thép chịu kéo không được nhỏ hơn 300 mm, trừ chiều dài triển khai cốt thép chống cắt theo quy định trong Điều 11.2.6.
 
@@ -5821,7 +5821,7 @@ trong đó:
 
 Các hệ số điều chỉnh cho chiều dài triển khai cơ bản của cốt thép để xét đến các hiệu ứng khác nhau được qui định tại điều này. Ngoài các qui định điều chỉnh tăng chiều dài<sup>λ</sup> d trong Điều 11.2.1.2 và điều chỉnh giảm trong Điều 11.2.1.3, hệ số điều chỉnh được lấy bằng 1,0.
 
-## _11.2.1.2 Các h� s� đi�u ch�nh làm tăng_<sup>λ</sup> _d_
+##### 11.2.1.2 Các hệ số điều chỉnh làm tăng_<sup>λ</sup> _d
 
 129
 
@@ -5845,7 +5845,7 @@ Chiều dài triển khai cơ bản, λdb, phải nhân với một hệ số ho
 
 Tích số nhận được khi tổ hợp hệ số đối với cốt thép nằm ngang với hệ số thích hợp dùng cho các thanh bọc êpôxy (λrl  × λcf) không được lớn hơn 1,7.
 
-## _11.2.1.3  Hệ số điều chỉnh làm giảm_ λ _d_
+##### 11.2.1.3  Hệ số điều chỉnh làm giảm_ λ _d
 
 Chiều dài triển khai cơ bản, λdb, qui định trong Điều 11.2.1.1  được điều chỉnh theo các hệ số như quy định trong Điều 11.2.1.2 khi thích hợp, đồng thời được nhân với hệ số hoặc các hệ số sau đây:
 
@@ -5872,7 +5872,7 @@ n = số thanh hoặc sợi triển khai trong mặt phẳng nứt tách
 
 #### 11.2.2 Cốt thép có gờ chịu nén
 
-## _11.2.2.1 Chiều dài triển khai cốt thép chịu nén_
+##### 11.2.2.1 Chiều dài triển khai cốt thép chịu nén
 
 Chiều dài triển khai cốt thép có gờ trong vùng chịu nén λ d không được nhỏ hơn tích số của chiều dài triển khai cơ bản theo quy định tại điều này với  các hệ số điều chỉnh thích hợp như được quy định trong Điều 11.2.2.2 hoặc 200 mm.
 
@@ -5889,7 +5889,7 @@ db
 
 - = đường kính thanh (mm)
 
-## _11.2.2.2 Các hệ số điều chỉnh_
+##### 11.2.2.2 Các hệ số điều chỉnh
 
 Chiều dài triển khai cơ bản, λ db, có thể được nhân với các hệ số thích hợp, khi :
 
@@ -5921,7 +5921,7 @@ Các qui định của điều này cũng có thể áp dụng cho cốt thép �
 
 Với các đầu móc của cốt thép có cường độ chảy lớn hơn 520 MPa, phải bố trí cốt thép đai giằng theo các qui định của Điều 11.2.4.3. Các móc không ở vùng kích thước đột biến của cấu kiện, có thể áp dụng hệ số điều chỉnh theo Điều 11.2.4.2.
 
-## _11.2.4.1 Chi�u dài tri�n khai c� b�n c�a thanh có đ�u u�n móc_
+##### 11.2.4.1 Chiều dài triển khai cơ bản của thanh có đầu uốn móc
 
 Chiều dài triển khai, λdh, tính theo mm, đối với các thanh có gờ chịu kéo, đầu thanh có móc tiêu chuẩn như quy định trong Điều 10.2.1, phải được xác định bằng tích số của chiều dài triển khai cơ bản λhb tính theo Phương trình178 với hệ số điều chỉnh thích hợp, như được quy định trong Điều 11.2.4.2 nhưng không được nhỏ hơn giá trị nhỏ của các trị số sau:
 
@@ -5942,7 +5942,7 @@ fc′ = cường độ chịu nén của bê tông được quy định dùng tr
 
 fy       =      giới hạn chảy của thanh cốt thép  (MPa)
 
-## _11.2.4.2 Các h� s� đi�u ch�nh_
+##### 11.2.4.2 Các hệ số điều chỉnh
 
 Chiều dài triển khai cơ bản của cốt thép có đầu móc, λ hb, phải được nhân với một hệ số hoặc các hệ số sau thích hợp khi:
 
@@ -5970,7 +5970,7 @@ Chiều dài triển khai cơ bản của cốt thép có đầu móc, λ hb, ph
 
 - λer = A s bè trÝ)
 
-## _11.2.4.3 Cấu tạo cốt thép giằng đối với thanh có đầu móc_
+##### 11.2.4.3 Cấu tạo cốt thép giằng đối với thanh có đầu móc
 
 Đối với các thanh được triển khai có móc tiêu chuẩn tại các đầu mút hẫng của các cấu kiện với cả hai lớp bê tông bảo vệ bên cạnh và trên đỉnh hoặc ở đáy nhỏ hơn 64 mm, thanh có móc phải được bao trong các thanh giằng hoặc cốt đai đặt dọc trên toàn chiều dài triển khai, λdh, cách nhau không quá 3db như đã chỉ ra trong Hình 11, không dùng hệ số theo quy định ở Điều 11.2.4.2 đối với cốt thép hướng ngang.
 
@@ -5980,7 +5980,7 @@ Chiều dài triển khai cơ bản của cốt thép có đầu móc, λ hb, ph
 
 **11.2.5 Tấm lưới sợi thép hàn**
 
-## _11.2.5.1 Lưới sợi thép có gờ_
+##### 11.2.5.1 Lưới sợi thép có gờ
 
 Khi dùng cốt thép không phải với mục đích chống cắt thì chiều dài triển khai λhd (mm) của lưới sợi hàn có gờ tính từ điểm mặt cắt khống chế cho đến đầu của sợi thép không được nhỏ hơn một trong hai giá trị dưới đây:
 
@@ -6014,7 +6014,7 @@ sw = khoảng cách các sợi thép được nối hoặc được triển khai
 
 Chiều dài triển khai cơ bản của tấm lưới sợi thép  hàn có gờ không có các sợi thép ngang ở trong chiều dài triển khai, phải xác định như đối với sợi thép có gờ, theo Điều 11.2.1.1
 
-## _11.2.5.2 Tấm lưới sợi thép trơn_
+##### 11.2.5.2 Tấm lưới sợi thép trơn
 
 Để tấm lưới sợi thép trơn hàn làm việc đến giới hạn chảy phải ngàm 2 sợi thép ngang với một sợi thép ngang gần hơn, tối thiểu 50 mm tính từ điểm mặt cắt khống chế tính toán, nếu không thì chiều dài triển khai, λd, được đo từ điểm mặt cắt khống chế tới sợi thép ngang ngoài cùng phải bằng:
 
@@ -6025,7 +6025,7 @@ Chiều dài khai triển được điều chỉnh các hệ số theo trường
 
 #### 11.2.6 Cốt thép chống cắt
 
-## _11.2.6.1 Tổng quát_
+##### 11.2.6.1 Tổng quát
 
 Cốt thép đai trong cống bê tông phải thoả mãn các quy định của Điều 10.4.2.7 Phần 12 bộ tiêu chuẩn này và không theo các quy định của Điều này.
 
@@ -6043,7 +6043,7 @@ Giữa các móc neo, tại chỗ uốn cong trong đoạn liền của cốt đ
 
 Khi uốn các thanh cốt thép dọc để cấu tạo làm việc như côt thép ngang, nếu uốn đưa vào vùng chịu kéo thì cần nối liên tục với cốt thép dọc, nếu uốn đưa vào vùng chịu nén thì phải kéo triển khai vượt  qua giữa chiều cao, h/2 dầm như theo qui định cho chiều dài triển khai để phất triển ứng suất trong cốt thép làm việc thỏa mãn Phương trình 76.
 
-## _11.2.6.2 Neo cốt thép có gờ_
+##### 11.2.6.2 Neo cốt thép có gờ
 
 Các đầu của thanh đơn, thanh U đơn, hoặc các cốt đai U nhiều nhánh được neo như sau:
 
@@ -6056,7 +6056,7 @@ neo bằng một móc đai tiêu chuẩn quanh một thanh dọc, cộng với m
 <!-- Start of picture text -->
 λ e ≥ ,017 d b f y (186)<br>f c ,<br><!-- End of picture text -->
 
-## _11.2.6.3 Neo cốt thép tấm lưới sợi thép_
+##### 11.2.6.3 Neo cốt thép tấm lưới sợi thép
 
 Mỗi chân của tấm lưới sợi thép trơn tạo thành các cốt đai U giản đơn phải được neo theo cách:
 
@@ -6066,7 +6066,7 @@ Mỗi chân của tấm lưới sợi thép trơn tạo thành các cốt đai U
 
 Trên mỗi đầu của cốt đai chân giản đơn của tấm lưới sợi thép có gờ hoặc trơn hàn phải bố trí hai sợi thép dọc đặt cách nhau ít nhất là 50 mm và sợi ở phía trong không nhỏ hơn d/4 hoặc 50 mm từ nửa chiều cao cấu kiện. Sợi thép dọc phía ngoài tại mặt chịu kéo không được xa hơn cốt thép chủ chịu uốn sát nhất tới mặt chịu kéo.
 
-## _11.2.6.4 Các cốt đai bao kín_
+##### 11.2.6.4 Các cốt đai bao kín
 
 Đối với các cặp cốt đai : hay các đai giằng được bố trí để tạo thành một cốt đai bao kín phải được cấu tạo neo chắc chắn và được nối nếu chiều dài đoạn chồng không nhỏ hơn 1,7 λd , trong đó λd là chiều dài khai triển đối với các thanh chịu kéo.
 
@@ -6182,7 +6182,7 @@ Các vị trí, hình loại và kích thước cho phép của các mối nối
 
 #### 11.5.2 Yêu cầu tổng quát
 
-## _11.5.2.1 Mối nối chồng_
+##### 11.5.2.1 Mối nối chồng
 
 Chiều dài chồng của các mối nối chồng các thanh riêng lẽ phải theo các quy định trong các Điều 11.5.3.1 và 11.5.5.1.
 
@@ -6223,7 +6223,7 @@ ful = cường độ chịu kéo tối thiểu của cốt thép dọc cột (MP
 
 k = hệ số đại diện tỷ lệ của cốt thép chịu kéo của cột với toàn bộ cốt thép của cột theo sức kháng danh định
 
-## _11.5.2.2 Mối nối cơ khí_
+##### 11.5.2.2 Mối nối cơ khí
 
 Sức kháng của một mối nối cơ khí đầy đủ phải không được nhỏ hơn 125% cường độ chảy quy định của thanh chịu kéo hoặc chịu nén, tuỳ yêu cầu. Tổng độ trượt của thanh nằm trong ống bọc mối nối của đầu nối sau khi chất tải kéo tới 207 MPa và giảm tải tới 20 MPa không được vượt quá các chuyển vị sau đây được đo giữa các điểm định cỡ trống của ống bọc mối nối:
 
@@ -6231,7 +6231,7 @@ Sức kháng của một mối nối cơ khí đầy đủ phải không đượ
 
 - Với các thanh đường kính 57 mm   ....................................................................... 0,75mm
 
-## _11.5.2.3 Mối nối hàn_
+##### 11.5.2.3 Mối nối hàn
 
 Việc hàn các mối nối hàn phải theo bản hiện hành của TCVN 9392:2012.
 
@@ -6243,7 +6243,7 @@ Không được dùng mối nối hàn cốt thép của bản mặt cầu.
 
 Các qui định trong Điều này cũng có thể áp dụng cho cốt thép thanh đường kính 36 mm hoặc nhỏ hơn trong bê tông thường có cường độ chịu  nén thiết kế (fc’) trong khoảng 70 MPa đến 105 MPa. Khi cường độ chịu nén của bê tông lớn hơn 70 MPa, phải bố trí các thanh giằng hoặc cốt đai có đường kính 10 mm hay lớn hơn với khoảng cách 250 mm, dọc trên toàn chiều dài triển khai ít nhất phải có 3 thanh giằng hoặc cốt đai.
 
-## _11.5.3.1 Mối nối chồng chịu kéo_
+##### 11.5.3.1 Mối nối chồng chịu kéo
 
 Chiều dài chồng lấn tối thiểu của các mối nối chồng chịu kéo phải theo yêu cầu các mối nối chồng loại A hay B như sau nhưng không nhỏ hơn 300 mm. Mối nối chồng loại A  ...................................................................................................... 1,0 λd
 
@@ -6267,7 +6267,7 @@ Trừ các trường hợp được qui định sau đây, mối nối chồng c
 
 Với các mối nối chồng của cốt thép có fy > 520 MPa, phải bố trí cốt thép đai trên suốt chiều dài nối chồng yêu cầu theo qui định của Điều 8.2.5 cho kết cấu dầm và Điều 10.6.3 cho kết cấu cột.
 
-## _11.5.3.2 Mối nối cơ khí hoặc mối nối hàn chịu kéo_
+##### 11.5.3.2 Mối nối cơ khí hoặc mối nối hàn chịu kéo
 
 Các mối nối cơ khí hoặc các mối nối hàn chịu kéo, được sử dụng khi diện tích cốt thép bố trí it hơn hai lần diện tích cần thiết theo tính toán, phải đáp ứng các yêu cầu của loại mối nối cơ khí toàn phần hoặc của các mối nối hàn toàn phần.
 
@@ -6301,7 +6301,7 @@ Ví dụ như thanh căng trong kết cấu vòm thanh căng, thanh treo hoặc 
 
 #### 11.5.5 Mối nối thanh chịu nén
 
-## _11.5.5.1  Mối nối chồng chịu nén_
+##### 11.5.5.1  Mối nối chồng chịu nén
 
 Chiều dài chồng lấn λc, của các mối nối chồng chịu nén phải không nhỏ hơn hoặc 300 mm hoặc như sau:
 
@@ -6325,11 +6325,11 @@ trong đó :
 
 Khi các thanh có kích thước khác nhau được nối chồng với nhau chịu nén, chiều dài chồng lấn phải không được nhỏ hơn hoặc chiều dài triển khai của thanh lớn hơn, hay là chiều dài chồng lấn của thanh nhỏ hơn. Các thanh đường kính 43 mm và đường kính 57 mm có thể được nối chồng với thanh đường kính 36 mm và các thanh nhỏ hơn.
 
-## _11.5.5.2  Mối nối cơ khí hoặc mối nối hàn chịu nén_
+##### 11.5.5.2  Mối nối cơ khí hoặc mối nối hàn chịu nén
 
 Các mối nối cơ khí hoặc các mối nối hàn chịu nén được dùng phải thoả mãn các yêu cầu đối với các mối nối cơ khí toàn phần hoặc các mối nối được hàn toàn phần theo quy định trong các Điều 11.5.2.2 và Điều 11.5.2.3 tương ứng.
 
-## _11.5.5.3  Mối nối ép mặt đối đầu thanh_
+##### 11.5.5.3  Mối nối ép mặt đối đầu thanh
 
 Trong các thanh chỉ yêu cầu chịu nén, lực nén có thể được truyền bởi ép mặt trên các đầu cắt vuông được giữ tiếp xúc đồng tâm bằng một cơ cấu thích hợp. Các mối nối ép mặt đầu thanh chỉ được dùng trong các cấu kiện được các cốt đai ngang giằng kín, cốt đai kín hoặc đai xoắn ốc.
 
@@ -6534,7 +6534,7 @@ Các thanh cốt thép dọc có dính bám sẽ được bố trí phân bố v
 
 #### 13.2.4 Dầm hẫng ngắn và dầm chìa
 
-## _13.2.4.1  Tổng quát_
+##### 13.2.4.1  Tổng quát
 
 Các bộ phận được coi như là dầm hẫng ngắn, hoặc dầm chìa khi av nhỏ hơn d, như đã chỉ ra trong Hình 12 dưới đây. Nếu av lớn hơn d, bộ phận đó phải được thiết kế như một dầm hẫng.
 
@@ -6562,7 +6562,7 @@ Chiều cao tại mép ngoài của diện tích gối đỡ không được nh�
 
 **TCVN 11823-5:2017**
 
-## _13.2.4.2 Phương pháp thiết kế theo mô hình chống-và-giằng_
+##### 13.2.4.2 Phương pháp thiết kế theo mô hình chống-và-giằng
 
 Mặt cắt tại mặt gối các dầm hẫng ngắn và dầm chìa có thể thiết kế  theo phương pháp tính mô hình chống-và-giằng được quy định trong Điều 6.3, hoặc theo các quy định của Điều 13.2.4.1, trừ khi:
 
@@ -6614,7 +6614,7 @@ bw = bề rộng sườn dầm (mm) de = chiều cao trọng tâm thép (mm) Avf
 
 #### 13.2.5 Đầu dầm cắt khấc
 
-## _13.2.5.1 Tổng quát_
+##### 13.2.5.1 Tổng quát
 
 Đầu dầm khấc như được minh hoạ trong Hình13, phải chịu các lực:
 
@@ -6630,7 +6630,7 @@ bw = bề rộng sườn dầm (mm) de = chiều cao trọng tâm thép (mm) Avf
 
 Đầu dầm khấc có thể  thiết kế theo mô hình chống và giằng hoặc theo qui định của các Điều 13.2.5.2 tới 13.2.5.5 . Các thanh thể hiện trong Hình từ 14 tới 18 phải được bố trí  thích hợp theo qui định của Điều 11.1.1.
 
-## _13.2.5.2 Thiết kế chịu lực cắt_
+##### 13.2.5.2 Thiết kế chịu lực cắt
 
 Việc thiết kế các đầu dầm khấc chịu cắt phải theo đúng các yêu cầu đối với cắt qua mặt tiếp xúc như được quy định trong Điều 8.4. Sức kháng cắt danh định mặt tiếp xúc phải xác định theo các Phương trình 195 đến 198 trong đó chiều rộng của mặt bê tông , bw, được giả định tham gia vào lực kháng cắt phải không vượt quá S, hoặc (W + 4av), hoặc 2c, như được minh hoạ trong Hình14.
 
@@ -6644,7 +6644,7 @@ Việc thiết kế các đầu dầm khấc chịu cắt phải theo đúng cá
 
 **TCVN 11823-5:2017**
 
-## _13.2.5.3 Thiết kế chịu lực ngang và chịu uốn_
+##### 13.2.5.3 Thiết kế chịu lực ngang và chịu uốn
 
 Diện tích toàn bộ cốt thép chịu kéo chủ, As, phải thỏa mãn qui định của Điều 13.2.4.2.
 
@@ -6652,7 +6652,7 @@ Cốt thép chịu kéo chủ được bố trí dải đều trong phạm vi v�
 
 **Hình 15-  Thiết kếđầu dầm cắt khấc chịu lực uốn và lực nằm ngang**
 
-## _13.2.5.4 Thiết kế chống lực cắt xuyên_
+##### 13.2.5.4 Thiết kế chống lực cắt xuyên
 
 Các hình lăng trụ cụt, được giả định như là các bề mặt phá hoại cắt xuyên, như minh hoạ trong Hình 16, phải không chồng lên nhau.
 
@@ -6689,7 +6689,7 @@ trong đó:
 
 **Hình 16 - Thiết kếđầu dầm khấc chịu lực cắt xuyên**
 
-## _13.2.5.5 Thiết kế cốt thép treo_
+##### 13.2.5.5 Thiết kế cốt thép treo
 
 Cốt thép treo được quy định ở đây phải bố trí thêm vào vùng ít yêu cầu cốt thép chịu cắt  hơn ở cả hai bên của phản lực dầm đang được đỡ.
 
@@ -6744,7 +6744,7 @@ Khoảng cách tới mép giữa bệ kê gối phía ngoài với đầu dầm 
 
 Các dầm T ngược phải thoả mãn các quy định về mô men xoắn như Quy định trong các Điều 8.3.6 và 8.2.1.
 
-## _13.2.5.6 Thiết kế gối đỡ_
+##### 13.2.5.6 Thiết kế gối đỡ
 
 Phải áp dụng các quy định của Điều 7.5 để thiết kế các mặt đỡ gối của dầm khấc.
 
@@ -6809,7 +6809,7 @@ trong đó :
 
 #### 13.3.6 Lực cắt trong bản và đế móng
 
-## _13.3.6.1 Các mặt cắt nguy hiểm về lực cắt_
+##### 13.3.6.1 Các mặt cắt nguy hiểm về lực cắt
 
 Khi xác định sức kháng cắt của các bản và các đế móng ở vùng lân cận vị trí các tải trọng tập trung hoặc các phản lực, phải lấy điều kiện nguy hiểm nhất trong số những điều kiện nêu đưới đây làm điều kiện khống chế:
 
@@ -6821,11 +6821,11 @@ Khi xác định sức kháng cắt của các bản và các đế móng ở v�
 
 Nếu có một phần của cọc nằm trong mặt cắt nguy hiểm thì phải xét tải trọng cọc là phân bố đều trên toàn chiều rộng hay đường kính của cọc, đồng thời phải đưa phần tải trọng nằm ngoài mặt cắt nguy hiểm vào trong tính toán lực cắt đối với mặt cắt nguy hiểm .
 
-## _13.3.6.2 Sức kháng cắt theo mô hình làm việc một hướng_
+##### 13.3.6.2 Sức kháng cắt theo mô hình làm việc một hướng
 
 Sức kháng cắt của đế móng theo mô hình làm việc một hướng phải thoả mãn các yêu cầu quy định trong Điều 8.3, không kể đối với các cống dưới nền đắp 600 mm hoặc lớn hơn phải theo quy định của Điều 14.5.3.
 
-## _13.3.6.3 Sức kháng cắt theo mô hình làm việc hai  hướng_
+##### 13.3.6.3 Sức kháng cắt theo mô hình làm việc hai  hướng
 
 Theo mô hình làm việc hai hướng, sức kháng cắt danh định của bê tông, Vn, tính bằng đơn vị N, đối với các mặt cắt không có cốt thép ngang phải tính như sau:
 
@@ -6925,7 +6925,7 @@ Các mối nối của các cọc bê tông phải đủ truyền sức kháng d
 
 #### 13.4.3 Cọc bê tông đúc sẵn
 
-## _13.4.3.1 Kích thước cọc_
+##### 13.4.3.1 Kích thước cọc
 
 Các cọc bê tông đúc sẵn có thể có dạng mặt cắt đều hoặc mặt cắt thay đổi tạo dáng thon. Các cọc dạng thon không được dùng để làm giá đỡ thi công, trừ khi là đoạn đó nằm dưới đất hoặc ở bất kỳ vị trí nào mà các cọc làm việc như là các cột.
 
@@ -6933,7 +6933,7 @@ Khi các cọc bê tông không tiếp xúc với nước chứa muối, các c�
 
 Đường kính của các cọc dạng thon được đo tại điểm cách mũi cọc lên phía trên 600 mm không được nhỏ hơn 200 mm cho tất cả các loại mặt cắt ngang, ở đây đường kính được định nghĩa là kích thước nhỏ nhất qua tim mặt cắt ngang.
 
-## _13.4.3.2 Cốt thép_
+##### 13.4.3.2 Cốt thép
 
 Cốt thép dọc phải có không ít hơn 4 thanh đặt theo các khoảng cách đều xung quanh chu vi cọc. Diện tích cốt thép không được nhỏ hơn 1,5% diện tích mặt cắt nguyên bê tông đo bên trên  điểm thon.
 
@@ -6941,7 +6941,7 @@ Toàn bộ chiều dài của cốt thép dọc phải được bao bằng cốt
 
 **13.4.4 Cọc bê tông dự ứng lực đúc sẵn**
 
-## _13.4.4.1 Kích thước cọc_
+##### 13.4.4.1 Kích thước cọc
 
 Các cọc bê tông dự ứng lực đúc sẵn có thể là hình bát giác, vuông hoặc tròn và phải tuân thủ theo các kích thước tối thiểu như quy định trong Điều 13.4.3.1.
 
@@ -6949,11 +6949,11 @@ Các cọc bê tông dự ứng lực có thể là đặc hoặc rỗng. Đối
 
 Chiều dày vách cọc tròn rỗng không được nhỏ hơn 125 mm
 
-## _13.4.4.2 Chất lượng bê tông_
+##### 13.4.4.2 Chất lượng bê tông
 
 Cường độ chịu nén của cọc khi đóng không được nhỏ hơn 35 MPa. Cọc cho kết cấu trong vùng môi trường biển phải dùng loại bê tông thích hợp trong vùng môi trường biển.
 
-## _13.4.4.3 Cốt thép_
+##### 13.4.4.3 Cốt thép
 
 Trừ khi có quy định khác, các tao cáp dự ứng lực nên được đặt và tạo ứng suất sao cho ứng suất nén đồng đều trên mặt cắt ngang cọc, và sau tổn thất ứng suất nén không được nhỏ hơn 5 MPa.
 
@@ -6993,13 +6993,13 @@ Các cọc đúc trong lỗ khoan có thể được sử dụng khi các điề
 
 Các vỏ thép dùng cho các cọc đúc tại chỗ phải có đủ độ dày và cường độ để duy trì hình dạng cọc và không xuất hiện các cong vênh nghiêm trọng khi đóng hoặc sau khi vỏ thép của cọc kề bên được đóng xong hoặc lõi đóng, nếu có, được kéo lên.
 
-## _13.4.5.1 Các kích thước cọc_
+##### 13.4.5.1 Các kích thước cọc
 
 Các cọc bê tông đúc tại chỗ có thể có mặt cắt đều đặn hoặc có thể có mặt cắt thay đổi tạo dạng thon trên một đoạn bất kỳ nếu đúc trong các vỏ ống thép hoặc có mở rộng ở chân nếu đúc trong các lỗ hoặc giếng khoan.
 
 Diện tích chân cọc nhỏ nhất phải là 64 500 mm<sup>2</sup> . Diện tích mặt cắt ngang ở mũi cọc ít nhất phải là 32300 mm<sup>2</sup> . Với các đoạn kéo dài phía trên chân cọc, kích thước nhỏ nhất phải lấy theo quy định đối với cọc đúc sẵn trong Điều 13.4.3.
 
-## _13.4.5.2 Cốt thép_
+##### 13.4.5.2 Cốt thép
 
 Diện tích cốt thép dọc không được nhỏ hơn 0,8%  của diện tích mặt cắt ngang nguyên của cọc, Ag, với cốt thép xoắn đường kính không nhỏ hơn 5,6 mm, và bước xoắn 150 mm. Cốt thép phải được kéo dài  thêm 3000 mm xuống phía dưới mặt phẳng mà tại đó đất tạo ra độ ngàm đầy đủ.
 
@@ -7017,13 +7017,13 @@ Vỏ ống thép có chiều dày lớn hơn 3 mm, có thể được xem như l
 
 #### 13.4.6 Các yêu cầu về động đất
 
-## _13.4.6.1 Vùng động đất 1_
+##### 13.4.6.1 Vùng động đất 1
 
 Với vùng 1 không cần thiết xem xét các quy định thiết kế đặc biệt
 
-## _13.4.6.2 Vùng động đất 2_
+##### 13.4.6.2 Vùng động đất 2
 
-## _13.4.6.2.1  Tổng quát_
+###### 13.4.6.2.1  Tổng quát
 
 Các cọc dùng trong các kết cấu tại vùng động đất 2 có thể dùng để chịu cả hai loại tải trọng dọc trục và tải trọng ngang. Chiều sâu tối thiểu về độ chôn sâu và sức kháng dọc trục và ngang của cọc yêu cầu đối với các tải trọng động đất phải được xác định theo các tiêu chuẩn thiết kế được thiết lập theo các khảo sát điều tra địa chất riêng và địa kỹ thuật tại vị trí công trình.
 
@@ -7031,11 +7031,11 @@ Các cọc bê tông phải được neo vào bệ cọc hoặc mũ trụ cọc 
 
 Các cọc ống thép nhồi bê tông phải được neo với các neo kiểu chốt thép theo quy định trong Điều 13.4.1 với tỷ lệ thép nhỏ nhất là 0,01. Các chốt phải được chôn sâu theo yêu cầu của các cọc bê tông. Các cọc thép, kể cả các cọc ống không đựoc nhồi bê tông, phải bố trí các thiết bị neo để tăng các lực chống nhổ. Lực nhổ phải lấy không nhỏ hơn 10% của sức kháng nén dọc trục tính toán của cọc.
 
-## _13.4.6.2.2 Cọc đúc tại chỗ_
+###### 13.4.6.2.2 Cọc đúc tại chỗ
 
 Đối với các cọc đúc tại chỗ, cốt thép dọc phải được bố trí ở đầu trên cọc trong một đoạn dài không nhỏ hơn hoặc là một phần ba chiều dài cọc hoặc 2400 mm, với tỷ lệ thép tối thiểu là 0,005 và bằng ít nhất là 4 thanh. Cốt thép xoắn hoặc đai tương đương phải dùng các thanh đường kính không nhỏ hơn 10 mm và đặt cách khoảng không quá 225 mm, ngoại trừ trong phạm vi chiều dài bên dưới cốt thép bệ cọc một đoạn không nhỏ hơn giá trị lớn hơn của 600mm hoặc 1.5 lần đường kính cọc, bước cốt đai không vượt quá 100 mm. Theo qui định Điều 10.11.3 và 10.11.4.
 
-## _13.4.6.2.3 Cọc bê tông cốt thép thường đúc sẵn_
+###### 13.4.6.2.3 Cọc bê tông cốt thép thường đúc sẵn
 
 Với các cọc có cốt thép thường đúc sẵn, cốt thép dọc không được nhỏ hơn 1% diện tích mặt cắt ngang, được bố trí bằng ít nhất 4 thanh. Cốt thép xoắn hoặc các cốt đai tương đương đường kính không được nhỏ hơn 10 mm, được bố trí theo các khoảng cách không vượt quá 225 mm và khoảng cách 75 mm bố trí trong vùng bó tăng cường có chiều dài không nhỏ hơn 600 mm hoặc 1,5 lần đường kính các cọc tính từ bên dưới cốt thép bệ cọc.
 
@@ -7047,29 +7047,29 @@ Với các cọc có cốt thép thường đúc sẵn, cốt thép dọc không
 
 **TCVN 11823-5:2017**
 
-## _13.4.6.2.4 Cọc dự ứng lực đúc sẵn_
+###### 13.4.6.2.4 Cọc dự ứng lực đúc sẵn
 
 Đối với các cọc dự ứng lực đúc sẵn, các cốt đai phải tuân thủ theo các yêu cầu của các cọc đúc sẵn, như được quy định trong Điều 13.4.6.2.3.
 
-## _13.4.6.3 Vùng động đất 3_
+##### 13.4.6.3 Vùng động đất 3
 
-## _13.4.6.3.1 Tổng quát_
+###### 13.4.6.3.1 Tổng quát
 
 Ngoài việc phải tuân thủ quy định đối với vùng 2, khi thiết kế các cọc trong vùng động đất 3 phải tuân thủ theo quy định của Điều nầy.
 
-## _13.4.6.3.2 Chiều dài bó đai tăng cường_
+###### 13.4.6.3.2 Chiều dài bó đai tăng cường
 
 Đầu trên của mỗi cọc phải bố trí cốt thép và được bó đai tăng cường như là vùng có khả năng hình thành khớp dẻo, trừ khi tại đó có thể được đảm bảo là không có khả năng xảy ra bất kỳ độ võng ngang đáng kể nào cuả cọc. Vùng có thể phat sinh khớp dẻo phải kéo dài từ mặt dưới của bệ cọc đến một chiều dài không nhỏ hơn 2 lần đường kính cọc hoặc 600mm. Nếu khi phân tích cầu và hệ cọc thấy rằng có thể hình thành khớp dẻo ở cao độ thấp hơn, chiều dài bó tăng cường với cốt thép ngang quy định và bước cốt thép gần hơn phải kéo dài tới đó, theo như quy định ở Điều 13.4.6.2.
 
-## _13.4.6.3.3 Tỷ lệ thể tích đối với vùng bó tăng cường_
+###### 13.4.6.3.3 Tỷ lệ thể tích đối với vùng bó tăng cường
 
 Tỷ lệ cốt đai trong chiều dài vùng bó đai tăng cường phải lấy theo các cột như quy định trong Điều 10.11.4.1.4.
 
-## _13.4.6.3.4 Cọc đúc tại chỗ_
+###### 13.4.6.3.4 Cọc đúc tại chỗ
 
 Đối với  các cọc đúc tại chỗ, thép dọc phải được bố trí trên suốt chiều dài cọc. Hai phần ba đầu trên của cọc, tỷ lệ thép dọc không được nhỏ hơn 0,75% và bố trí không ít hơn 4 thanh. Đối với các cọc có đường kính nhỏ hơn 610mm, cốt thép xoắn hoặc thép đai tương đương không nhỏ hơn thanh số.10 với điều kiện là bước không vượt quá 255mm, riêng trong phạm vi từ cốt thép dưới của bệ cọc đến chiều dài không nhỏ hơn 1200mm thì tỉ lệ thể tích và chi tiết mối nối phải theo qui định của Điều 10.11.4.1.4, 10.11.4.1.5 và 10.11.4.1.6.
 
-## _13.4.6.3.5 Cọc đúc sẵn_
+###### 13.4.6.3.5 Cọc đúc sẵn
 
 Đối với các cọc đúc sẵn, các đai xoắn phải có đường kính không nhỏ hơn 10 mm ở các bước khoảng cách 225 mm, trừ đoạn đầu 1200 mm, ở đó bước khoảng cách phải là 75 mm và tỷ lệ theo thể tích và các chi tiết mối nối phải theo qui định của Điều 10.11.4.1.4.
 
@@ -7095,7 +7095,7 @@ Chiều rộng bản cánh được xem là có hiệu khi chịu uốn phải l
 
 #### 14.1.2 Phiến dầm bản bê tông cốt thép đúc sẵn
 
-## _14.1.2.1  Giơí  hạn các kích thước_
+##### 14.1.2.1  Giơí  hạn các kích thước
 
 Chiều dày của bất kỳ phần nào của phiến dầm bản bê tông đúc sẵn không được nhỏ hơn:
 
@@ -7107,15 +7107,15 @@ Chiều dày của bất kỳ phần nào của phiến dầm bản bê tông đ
 
 Kích thước lớn nhất và trọng lượng của phiến dầm bản đúc sẵn tại các bãi đúc ở công trường được quyết định tùy thuộc vào điều kiện và khả năng vận chuyển ở hiện trường.
 
-## _14.1.2.2 Các chi tiết móc nâng dầm_
+##### 14.1.2.2 Các chi tiết móc nâng dầm
 
 Nếu có dự kiến đặt các neo dùng làm móc cẩu được chôn vào phía dưới mặt cấu kiện bị phơi lộ trong tầm nhìn, hoặc làm cho vật liệu trong kêt cấu sau khi hoàn thành bị ăn mòn, thì trong hồ sơ thiết kế phải qui định các vị trí của các thiết bị được chôn sâu để cẩu, chiều sâu bê tông được đục bỏ và phương pháp nhồi các hốc sau khi đục lấy móc neo. Chiều sâu đục bỏ không được nhỏ hơn chiều dày lớp bê tông bảo vệ yêu cầu đối với cốt thép.
 
-## _14.1.2.3  Thiết kế chi tiết_
+##### 14.1.2.3  Thiết kế chi tiết
 
 Mọi chi tiết về cốt thép, liên kết, gối đỡ tựa, các kết cấu chèn hoặc neo đối với các vách ngăn, lớp bảo vệ bê tông, các lỗ mở, các sai số về chế tạo và lắp đặt phải được thể hiện trong hồ sơ thiết kế.
 
-## _14.1.2.4 Cường độ bê tông_
+##### 14.1.2.4 Cường độ bê tông
 
 Đối với bê tông đông cứng chậm, có thể sử dụng cường độ chịu nén ở tuổi 90 ngày cho toàn bộ các tổ hợp ứng suất xảy ra sau 90 ngày, miễn là sự tăng cường độ được xác nhận qua việc thí nghiệm trước khi  sử dụng thiết kế cấp phối bê tông.
 
@@ -7131,7 +7131,7 @@ Mọi chi tiết về cốt thép, liên kết, gối đỡ tựa, các kết c�
 
 #### 14.1.3 Dầm đúc sẵn nối ghép
 
-## _14.1.3.1 Tổng quát_
+##### 14.1.3.1 Tổng quát
 
 Quy định trong điều này áp dụng cho dầm đúc sẵn từng đốt trong xưởng, nối hoặc ghép theo chiều dọc để tạo thành nhịp của kết cấu cầu hoàn thiện.
 
@@ -7159,15 +7159,15 @@ Dầm đúc sẵn ghép nối có thể làm việc như dầm liền khối li�
 
 **TCVN 11823-5:2017**
 
-## _14.1.3.2   Mối nối giữa các phân đoạn_
+##### 14.1.3.2   Mối nối giữa các phân đoạn
 
-## _14.1.3.2.1 Tổng quát_
+###### 14.1.3.2.1 Tổng quát
 
 Mối nối giữa các phân đoạn dầm phải được đổ bê tông tại chỗ (mối nối ướt) hoặc mối nối đúc ghép mộng (đúc in oản). Cấu tạo mối nối đúc ghép mộng phải theo các qui định của Điều 14.2.4.2.
 
 Trình tự đổ bê tông cho các mối ghép nối bê tông và bản mặt cầu phải quy định trong hồ sơ thiết kế.
 
-## _14.1.3.2.2 Chi tiết mối nối ướt_
+###### 14.1.3.2.2 Chi tiết mối nối ướt
 
 Cầu dầm bê tông đúc sẵn phân đoạn, có hoặc không bản đúc tại chỗ, có thể được nối liên tục theo chiều dọc cho cả tải trọng thường xuyên và tải trọng nhất thời bằng tổ hợp dự ứng lực căng sau và/hoặc cốt thép tại mối nối ướt.
 
@@ -7181,7 +7181,7 @@ _14.1.3.2.3 Chi tiết của mối nối đúc ghép mộng._
 
 Cấu tạo mối nối đúc ghép mộng cho dầm cầu đúc sẵn ghép nối theo qui định trong Điều 14.2.4.2.
 
-## _14.1.3.2.4 Thiết kế mối nối_
+###### 14.1.3.2.4 Thiết kế mối nối
 
 Giới hạn ứng suất cho ứng suất bê tông trong mối nối tức thời khi thi công, trước khi có các mất mát ứng suất theo quy định trong Điều 9.4.1 cho cầu thi công phân đoạn phải áp dụng tại mỗi giai đoạn dự ứng lực (căng trước hoặc căng sau). Giá trị cường độ bê tông tại thời điểm dự ứng lực tác dụng phải được thay thế cho f<sup>’</sup> ci<sup>trong biểu thức tính giới hạn ứng suất.</sup>
 
@@ -7199,7 +7199,7 @@ Phải áp dụng Hệ số sức kháng cho mối nối quy định trong Đi�
 
 Cường độ chịu nén của bê tông mối nối ướt ở tuổi quy định phải trong giới hạn ứng suất thiết kế.
 
-## _14.1.3.3  Thiết kế dầm thi công phân đoạn_
+##### 14.1.3.3  Thiết kế dầm thi công phân đoạn
 
 Giới hạn ứng suất cho ứng suất bê tông tức thời khi thi công trong dầm phân đoạn trước khi có các mất mát được quy định tại Điều 9.4.1 cho cầu thi công không phân đoạn phải được áp dụng cho mỗi giai đoạn của dự ứng lực (ứng lực trước hoặc sau) có tính đến tất cả sự tác dụng của tải trọng trong quá trình thi công. Giá trị cường độ bê tông tại thời điểm dự ứng lực tác dụng phải thay thế cho f<sup>’</sup> ci<sup>trong các biểu thức tính giới hạn ứng suất.</sup>
 
@@ -7209,7 +7209,7 @@ Khi dầm phân đoạn được đúc sẵn mà không cần cốt thép dự �
 
 Ở vị trí dầm phân đoạn có chiều cao thay đổi, ảnh hưởng của nén nghiêng phải được xem xét. Phải xem xét khả năng mất ổn định của bản bụng cao mỏng.
 
-## _14.1.3.4 Dự ứng lực căng sau_
+##### 14.1.3.4 Dự ứng lực căng sau
 
 Dự ứng lực căng sau có thể được căng trước hoặc sau khi đổ bê tông bản mặt cầu. Một phần dự ứng lực căng sau có thể được thực hiện để nối dầm liên tục trước khi đổ bê tông bản, phần dự ứng lực còn lại được thực hiện khi đổ bê tông bản mặt cầu.
 
@@ -7235,7 +7235,7 @@ Khi cần có một số bó cáp hoặc tất cả cáp dự ứng lực đư�
 
 #### 14.1.4  Cầu gồm các dầm nhịp giản đơn đúc sẵn được nối liên tục bằng bê tông đổ tại chỗ
 
-## _14.1.4.1 Tổng quát_
+##### 14.1.4.1 Tổng quát
 
 Quy định của Điều này áp dụng cho trạng thái giới hạn sử dụng và trạng thái giới hạn cường độ.
 
@@ -7247,13 +7247,13 @@ Các yêu cầu quy định tại Điều 14.1.4 bổ sung các yêu cầu của
 
 Cầu nhiều nhịp bao gồm các dầm đúc sẵn với các vách ngang liên tục tại các trụ phía trong được thiết kế như một loạt nhịp đơn giản, không cần thiết phải thỏa mãn các yêu cầu của Điều 14.1.4.
 
-## _14.1.4.2 Các mômen cưỡng bức_
+##### 14.1.4.2 Các mômen cưỡng bức
 
 Cầu phải được thiết kế với mô men cưỡng bức có thể phát sinh do hiệu ứng phụ thuộc thời gian hoặc các biến dạng khác, trừ khi cho phép theo Điều 14.1.4.4.
 
 Mô men cưỡng bức sẽ không đưa vào bất kỳ tổ hợp lực nào nếu hiệu ứng của mô men cưỡng bức làm giảm tổng mô men.
 
-## _14.1.4.3 Đặc tính của vật liệu_
+##### 14.1.4.3 Đặc tính của vật liệu
 
 Đặc tính từ biến và co ngót của dầm bê tông và đặc tính co ngót của bản bê tông mặt cầu được xác định từ một trong hai cách sau:
 
@@ -7271,7 +7271,7 @@ Hiệu ứng kiềm chế của cốt thép tới sự co ngót của bê tông 
 
 **TCVN 11823-5:2017**
 
-## _14.1.4.4 Tuổi của bê tông dầm khi cơ cấu dầm liên tục được thiết lập_
+##### 14.1.4.4 Tuổi của bê tông dầm khi cơ cấu dầm liên tục được thiết lập
 
 Tuổi tối thiểu của bê tông dầm đúc sẵn khi sơ đồ liên tục của dầm được thiết lập nên được quy định trong hồ sơ thiết kế. Tuổi này sẽ được sử dụng để tính toán mô men cưỡng bức do từ biến và co ngót. Nếu không có tuổi được quy định, thì một ước tính thiên về an toàn của thời gian liên tục được thiết lập phải sử dụng cho tất cả tính toán mô men cưỡng bức. Sự đơn giản hóa sau đây có thể được áp dụng nếu hồ sơ thiết kế qui định tuổi bê tông dầm tối thiểu  phải đạt tới 90 ngày khi tính liên tục được thiết lập:
 
@@ -7283,7 +7283,7 @@ Tuổi tối thiểu của bê tông dầm đúc sẵn khi sơ đồ liên tục
 
 Đối với các tuổi khác tại thời điểm liên tục, các thông số liên quan đến tuổi thiết kế, tư vấn thiết kế cần có tài liệu so sánh, kiến nghị, để được qui định trong hồ sơ thiết kế.
 
-## _14.1.4.5  Mức độ liên tục tại các trạng thái giới hạn khác nhau._
+##### 14.1.4.5  Mức độ liên tục tại các trạng thái giới hạn khác nhau.
 
 Phải bố trí cấu tạo liên kết chịu mô men dương và mô men âm cho tất cả vách ngang tại mối nối liên tục, như quy định trong Điều 14.1.4.8 và 14.1.4.9, bất kể mức độ liên tục theo quy định tại Điều này
 
@@ -7309,7 +7309,7 @@ Các tính chất của mặt cắt nguyên dầm liên hợp, bỏ qua nứt b�
 
 Nếu sức kháng mô men uốn âm của mặt cắt tại một gối tựa phía trong nhỏ hơn tổng giá trị yêu cầu, mô men thiết kế dương trong các nhịp bên cạnh phải được tăng phù hợp cho từng trạng thái giới hạn.
 
-## _14.1.4.6 Trạng thái giới hạn sử dụng_
+##### 14.1.4.6 Trạng thái giới hạn sử dụng
 
 Các dầm nhịp giản đơn đúc sẵn được liên tục hóa phải được thiết kế để đáp ứng giới hạn ứng suất ở trạng thái giới hạn sử dụng qui định trong Điều 9.4.
 
@@ -7321,13 +7321,13 @@ Ngoài ra, trên dầm đúc sẵn tại vị trí gối các trụ phía trong 
 
 Bản mặt cầu liên hợp đúc tại chỗ không phải chịu các giới hạn ứng suất kéo cho cho trạng thái giới hạn sử dụng sau mất mát quy định tại Bảng 9.
 
-## _14.1.4.7 Trạng thái giới hạn cường độ_
+##### 14.1.4.7 Trạng thái giới hạn cường độ
 
 Liên kết giữa dầm đúc sẵn vơi vách ngang tại mối nối liên tục được thiết kế theo trạng thái giới hạn cường độ.
 
 Cốt thép trong bản mặt cầu phải được bố trí đủ chịu mô men âm thiết kế theo trạng thái giới hạn cường độ.
 
-## _14.1.4.8 Mối nối chịu mô men âm_
+##### 14.1.4.8 Mối nối chịu mô men âm
 
 Cốt thép trong bản mặt cầu liên hợp đổ tại chỗ trong cầu dầm nhiều nhịp đúc sẵn tạo liên tục phải được bố trí đủ sức kháng chịu mô men thiết kế âm ở trạng thái giới hạn cường độ.
 
@@ -7347,9 +7347,9 @@ cầu được thiết kế liên hợp với bản mặt cầu và phải có k
 
 Áp dụng các qui định của Điều 7.3  cho cốt thép trong bản mặt cầu và tại vị trí mối nối mô men âm ở vách ngang của mối nối liên tục.
 
-## _14.1.4.9  Mối nối chịu mô men dương_
+##### 14.1.4.9  Mối nối chịu mô men dương
 
-## _14.1.4.9.1 Tổng quát_
+###### 14.1.4.9.1 Tổng quát
 
 Mối nối chịu mô men dương tại vách ngang liên tục được thực hiện với việc triển khai cốt thép vào trong các dầm và vách ngang liên tục. Ba loại mối nối được chấp thuận :
 
@@ -7381,7 +7381,7 @@ Các dầm đúc sẵn được thiết kế để chịu mô men cưỡng bức
 
 **TCVN 11823-5:2017**
 
-## _14.1.4.9.2 Sử dụng cốt thép thường cho mối nối chịu mô men dương_
+###### 14.1.4.9.2 Sử dụng cốt thép thường cho mối nối chịu mô men dương
 
 Chiều dài triển khai hoặc móc neo của cốt thép thường bố trí tại mối nối chịu mô men dương phải thỏa mãn các yêu cầu của Điều 11 và các yêu cầu bổ sung của Điều này. Trường hợp bố trí thêm cốt thép chịu mô men dương vào giữa các cáp dự ứng lực kéo trước, phải xem xét khả năng liền khối của bê tông và khả năng dính kết của cốt thép.
 
@@ -7411,7 +7411,7 @@ fpul<sup>**=**</sup> ứng suất trong cáp dự ứng lực ở trạng thái 
 
 _Tuyến_ hình cáp được  kéo dài ra ít nhất là 200 mm tính từ bề mặt dầm trước khi chúng được uốn cong.
 
-## _14.1.4.9.4 Chi tiết của mối nối mô men dương_
+###### 14.1.4.9.4 Chi tiết của mối nối mô men dương
 
 Cốt thép chịu mô men dương phải được bố trí trong một mảng đối xứng, hoặc gần như đối xứng có thể qua  đường tim của mặt cắt ngang.
 
@@ -7427,7 +7427,7 @@ Các vấn đề chế tạo và lắp đặt phải được tính đến khi �
 
 để khi lắp dựng không có xung đột đáng kể. Cốt thép phải được bố trí để có thể đặt các thanh neo và cốt thép khác trong vách ngang liên tục.
 
-## _14.1.4.10 Vách ngang tạo liên tục cho dầm._
+##### 14.1.4.10 Vách ngang tạo liên tục cho dầm.
 
 Thiết kế vách ngang tạo liên tục cho dầm tại vị trí gối trên các trụ phía trong có thể dựa trên cường độ của bê tông trong dầm đúc sẵn.
 
@@ -7439,9 +7439,9 @@ Trường hợp các đầu dầm không trực tiếp đối đầu nhau qua v�
 
 #### 14.1.5 Các dầm và các phiến dầm bản mặt cắt hộp và mặt cắt chữ T đúc tại chỗ
 
-## _14.1.5.1 Chiều dày bản cánh và sườn_
+##### 14.1.5.1 Chiều dày bản cánh và sườn
 
-## _14.1.5.1.1 Bản cánh trên_
+###### 14.1.5.1.1 Bản cánh trên
 
 Chiều dày các bản cánh trên dùng để làm các bản mặt cầu phải được xác định theo các điều kiện:
 
@@ -7451,7 +7451,7 @@ Chiều dày các bản cánh trên dùng để làm các bản mặt cầu ph�
 
 - Không nhỏ hơn 1/20 khoảng cách tịnh giữa các gờ vuốt, vút nách dầm hoặc khoảng cách giữa các sườn dầm, trừ khi có bố trí các sườn ngang theo cự ly bằng khoảng cách tịnh nói trên hoặc được bố trí dự ứng lực ngang.
 
-## _14.1.5.1.2 Bản cánh dưới_
+###### 14.1.5.1.2 Bản cánh dưới
 
 Chiều dày bản cánh dưới không được nhỏ hơn các khoảng cách sau:
 
@@ -7469,13 +7469,13 @@ Chiều dày bản cánh dưới không được nhỏ hơn các khoảng cách 
 
 **TCVN 11823-5:2017**
 
-## _14.1.5.1.3 Sườn dầm_
+###### 14.1.5.1.3 Sườn dầm
 
 Chiều dày các sườn dầm phải xác định theo các điều kiện chịu lực cắt, xoắn, lớp bê tông bảo vệ và thao tác đổ bê tông.
 
 Các thay đổi về chiều dày sườn dầm phải được vuốt thon đều trong khoảng cách tối thiểu bằng 12 lần hiệu số các bề dày sườn dầm.
 
-## _14.1.5.2 Cốt thép_
+##### 14.1.5.2 Cốt thép
 
 _14.1.5.2.1 Cốt thép bản mặt cầu đúc tại chỗ của dầm I và dầm hộp_
 
@@ -7511,15 +7511,15 @@ Phương pháp thi công được qui định trong thiết kế phải được
 
 #### 14.2.2 Phân tích kết cấu các cầu thi công phân đoạn
 
-## _14.2.2.1 Tổng quát_
+##### 14.2.2.1 Tổng quát
 
 Việc phân tích kết cấu các cầu thi công theo phân đoạn phải tuân thủ theo các qui định của Phần 4 bộ tiêu chuẩn này và các quy định tại điều này.
 
-## _14.2.2.2 Phân tích kết cấu trong giai đoạn thi công_
+##### 14.2.2.2 Phân tích kết cấu trong giai đoạn thi công
 
 Để phân tích kết cấu trong giai đoạn thi công, các tổ hợp tải trọng thi công, các kiểm soát về ứng suất và độ ổn định phải theo quy định trong Điều 14.2.3.
 
-## _14.2.2.3 Phân tích hệ kết cấu hoàn chỉnh cuối cùng_
+##### 14.2.2.3 Phân tích hệ kết cấu hoàn chỉnh cuối cùng
 
 Hệ kết cấu hoàn chỉnh cuối cùng để đưa vào khai thác phải được phân tích nhằm kiểm soát sự phân phối lại nội lực ở giai đoạn thi công do các biến dạng bên trong và các thay đổi về các điều kiện gối đỡ và kiềm chế kể cả tác dụng lực cưỡng bức tích lũy trong quá trình thi công.
 
@@ -7527,11 +7527,11 @@ Các mối nối trong các dầm phân đoạn được làm liên tục bằng
 
 #### 14.2.3 Thiết kế
 
-## _14.2.3.1 Tải trọng_
+##### 14.2.3.1 Tải trọng
 
 Các tải trọng thi công như quy định trong các Điều 14.2.3.2 tới 14.2.3.4 phải được tính thêm cùng với các tải trọng quy định trong Phần 3 bộ tiêu chuẩn này .
 
-## _14.2.3.2 Các tải trọng thi công_
+##### 14.2.3.2 Các tải trọng thi công
 
 Các tải trọng thi công và các điều kiện giả định trong thiết kế dùng để xác định các kích thước mặt cắt, độ vồng, cốt thép, và các yêu cầu về dự ứng lực phải được ghi rõ như là trị số cho phép tối đa trong hồ sơ thiết kế. Ngoài các tải trọng lắp dựng, bất kỳ các gối đỡ tạm thời hoặc giằng buộc được yêu cầu nào phải được định theo độ lớn hoặc được coi là một phần của thiết kế. Các lực hợp long cho phép do các chỉnh lý sai lệch về định vị phải được thuyết minh trong hồ sơ. Phải chiết giảm tất cả các ứng lực của bất kỳ các thay đổi của sơ đồ kết cấu tĩnh học trong khi thi công và việc lắp đặt, di chuyển hoặc tháo rỡ các điểm đỡ tạm thời của thiết bị đặc biệt do xét đến các tác động lực tích lũy, các biến dạng và các tác động ứng biến tạo ra bất kỳ.
 
@@ -7638,19 +7638,19 @@ _14.2.3.4.1 Kết cấu phần trên_
 <!-- Start of picture text -->
 Σ γ Q = DC  +  CEQ  +  A  +  AI  (216)<br><!-- End of picture text -->
 
-## _14.2.3.4.2  Kết cấu phần dưới_
+###### 14.2.3.4.2  Kết cấu phần dưới
 
 Áp dụng các tổ hợp tải trọng cường độ I, III, và V theo Bảng 3.Phần 3 bộ tiêu chuẩn này. Các tải trọng DIFF và CEQ với hệ số γ _DC_ , tải trọng WUP với hệ số<sup>γ</sup> ¦ _WS_ cũng bao gồm trong các tổ hợp này. Tải trọng CLL và WE phải được đưa vào ở vị trí của tải trọng LL và WL tương ứng.
 
 Tổ hợp tải trọng cường độ thi công bao gồm các tổ hợp theo các phương trình 215 và 216. Đáp ứng động học hay gia tăng xung kích (AI) chỉ áp dụng cho các phần kết cấu phía trên cọc khoan nhồi hay là bệ móng với phần thân trụ nối vào bệ móng
 
-## _14.2.3.5. Các tác động nhiệt trong khi thi công_
+##### 14.2.3.5. Các tác động nhiệt trong khi thi công
 
 Các tác động nhiệt có thể xảy ra trong khi thi công cầu phải được xem xét.
 
 Sự thay đổi nhiệt độ dùng cho các gối cầu và các khe có giãn phải được thuyết minh trong hồ sơ thiết kế.
 
-## _14.2.3.6 Từ biến và co ngót._
+##### 14.2.3.6 Từ biến và co ngót.
 
 Hệ số từ biến ψ(t, t1) phải được xác định hoặc theo Điều 4.2.3, hoặc bằng các thí nghiệm thích hợp. Các ứng suất phải được xác định theo sự phân bổ lại bởi các ứng suất cưỡng bức phát sinh do từ biến và co ngót theo trình tự thi công đã định công bố trong hồ sơ thiết kế.
 
@@ -7664,17 +7664,17 @@ Hệ số từ biến ψ(t, t1) phải được xác định hoặc theo Điều
 
 **TCVN 11823-5:2017**
 
-## _14.2.3.7 Mất mát dự ứng lực_
+##### 14.2.3.7 Mất mát dự ứng lực
 
 Phải áp dụng các quy định của Điều 9.5.
 
-## _14.2.3.8 Ống bọc cáp và neo kéo sau dự phòng._
+##### 14.2.3.8 Ống bọc cáp và neo kéo sau dự phòng.
 
-## _14.2.3.8.1 Tổng quát_
+###### 14.2.3.8.1 Tổng quát
 
 Các ống bọc cáp hoặc neo dự phòng dùng để phòng khi sau khi hoàn thành căng kéo dự ứng lực toàn bộ cáp mà vẫn chưa đủ lực dự ứng lực theo thiết kế do các tổn thất dự ứng lực không dự kiến, xẩy ra trong khi thi công sẽ luồn bó cáp bổ sung để kéo bù lực dự ứng lực  bị thiếu hoặc trong khai thác phải tăng thêm lực dự ứng lực do gia tăng tải trọng tĩnh tương lai, hoặc để khống chế về nứt và độ võng. Khi thực hiện các biện pháp dự phòng như trên phải theo quy định của Điều này.
 
-## _14.2.3.8.2 Các cầu có các ống bọc cáp đặt bên trong bê tông_
+###### 14.2.3.8.2 Các cầu có các ống bọc cáp đặt bên trong bê tông
 
 Đối với các cầu có dự ứng lực trong, lượng neo, ống bọc cáp dự phòng dùng cho các bó cáp chịu mômen âm và mô men dương được đặt  đối xứng đối với tim cầu để có thể căng thêm lực dự ứng lực theo yêu cầu tính toán thiết kế khi trong quá trình thi công do sự cố tổng lực căng cáp tính toán chưa đủ. Tổng khả năng lực dự phòng của cả neo  và ống bọc cáp cho mô men dương và mô men âm không được nhỏ hơn 5% tổng các lực dự ứng lực kéo sau chịu mô men dương và âm. Các neo dùng cho các lực dự ứng lực kéo trước dự phòng phải phân bố đều đặn qua 3 phân đoạn đặt dọc theo chiều dài cầu.
 
@@ -7682,11 +7682,11 @@ Mỗi sườn dầm phải bố trí ít nhất một ống bọc cáp dự phò
 
 Tất cả ống bọc dự phòng không sử dụng để điều chỉnh lực kéo sau phải được bơm vữa vào cùng lúc với các ống bọc khác ở trong nhịp.
 
-## _14.2.3.8.3 Dự phòng cho tĩnh tải tương lai hoặc điều chỉnh độ võng_
+###### 14.2.3.8.3 Dự phòng cho tĩnh tải tương lai hoặc điều chỉnh độ võng
 
 Phải bố trí dự phòng các ụ neo, các lỗ mở người đi và các yên chuyển hướng để trong tương lai nếu cần lắp đặt bổ xung các bó cáp dự ứng lực ngoài không dính bám được chống ăn mòn và đặt bên trong mặt cắt hộp một cách đối xứng với tim cầu có khả năng tạo lực kéo sau không nhỏ hơn 10% của lực dự ứng lực kéo sau cho mô men dương và mô men âm.
 
-## _14.2.3.9 Trình bày hồ sơ bản vẽ_
+##### 14.2.3.9 Trình bày hồ sơ bản vẽ
 
 Hồ sơ thiết kế phải có bản vẽ miêu tả một phương pháp thi công đã được dự định làm cơ sở cho tính toán thiết kế. Bản vẽ của hồ sơ thiết kế phải chi tiết theo quy định của Tiêu chuẩn kỹ thuật thi công cầu AASHTO LRFD, Phần 10, “Dự ứng lực”
 
@@ -7702,7 +7702,7 @@ Mặt cắt ngang bê tông được định kích thước để bố trí hệ
 
 _14.2.3.10  Kích thước và chi tiết mặt cắt ngang dầm hộp_
 
-## _14.2.3.10.1 Chiều dày tối thiểu của mặt hộp_
+###### 14.2.3.10.1 Chiều dày tối thiểu của mặt hộp
 
 Bề dày của bản mặt trên và bản đáy hộp không được nhỏ hơn bất kỳ trị số nào dưới đây:
 
@@ -7730,7 +7730,7 @@ _14.2.3.10.4 Các kích thước chung của mặt cắt ngang_
 
 Kích thước phủ bì của mặt cắt ngang của dầm hộp thường phải lấy không nhỏ hơn các kích thước theo yêu cầu để giới hạn độ võng do hoạt tải với lực xung kích gây ra là 1/1000 nhịp, tính với mô-men quán tính của mặt cắt nguyên và mô-đun đàn hồi cát tuyến. Hoạt tải phải bao gồm tất cả các làn xe được chất tải đầy và phải hiệu chỉnh số làn chất tải theo chỉ dẫn ở Điều 6.1.1.2. Phần 3 bộ tiêu chuẩn này. Phải coi hoạt tải là phân bố đều trên tất cả các cấu kiện chịu uốn dọc.
 
-## _14.2.3.11 Thiết kế chống động đất_
+##### 14.2.3.11 Thiết kế chống động đất
 
 Trong thiết kế kết cấu phần trên thi công phân đoạn có cột chịu mô-men tại các vị trí liên kết của kết cấu phần trên, phải xem xét các lực khớp dẻo từ các cột theo Điều 9.9.4.3 Phần 3 bộ tiêu chuẩn này. Các kết cấu phần trên của cầu nằm trong các vùng động đất 3 có cột chịu mô-men từ các liên kết của kết cấu phần trên phải được gia cường bằng
 
@@ -7750,11 +7750,11 @@ Thép dự ứng lực kết cấu phần trên phải được thiết kế đ�
 
 #### 14.2.4 Các loại cầu thi công phân đoạn
 
-## _14.2.4.1 Tổng quát_
+##### 14.2.4.1 Tổng quát
 
 Các cầu có các kết cấu phần trên thiết kế với dự kiến sẽ được thi công phân đoạn phải tuân thủ các yêu cầu được quy định tại Điều này, tùy theo phương pháp đổ bê tông và các phương pháp thi công.
 
-## _14.2.4.2 Các cấu tạo chi tiết về thi công đúc sẵn_
+##### 14.2.4.2 Các cấu tạo chi tiết về thi công đúc sẵn
 
 Cường độ chịu nén của các phân đoạn bê tông đúc sẵn trước khi tháo ván khuôn không được nhỏ hơn 17 MPa và phải có đủ tuổi tương đương với 14 ngày ở 21<sup>o</sup> C trước khi lắp vào kết cấu.
 
@@ -7774,7 +7774,7 @@ Các mối nối dùng trong các cầu thi công phân đoạn đúc sẵn ph�
 
 Khi ép mối nối, dự ứng lực tạm thời phải tạo ra một ứng suất chịu nén nhỏ nhất bằng 0,21 MPa và ứng suất trung bình bằng 0,28 MPa trên toàn mối nối cho tới khi êpôxy đã đông cứng.
 
-## _14.2.4.3 Các cấu tạo chi tiết cho thi công đúc tại chỗ_
+##### 14.2.4.3 Các cấu tạo chi tiết cho thi công đúc tại chỗ
 
 Phải xử lý các mối nối giữa các phân đoạn đúc tại chỗ hoặc bằng cách làm nhám gồ ghề bằng cách tạo cho bề mặt bê tông lộ ra các cốt liệu thô hoặc bằng cách sử dụng các mộng chống cắt.
 
@@ -7790,7 +7790,7 @@ Phải làm các vách ngăn ở các vị trí trên mố, trụ, các mối n�
 
 **TCVN 11823-5:2017**
 
-## _14.2.4.4 Thiết kế kết cấu để thi công hẫng_
+##### 14.2.4.4 Thiết kế kết cấu để thi công hẫng
 
 Các quy định tại Điều này dùng cho cả hai phương pháp thi công lắp hẫng đúc sẵn và thi công đúc hẫng tại chỗ.
 
@@ -7804,15 +7804,15 @@ Các chiều dài phân đoạn hoạch định trong thiết kế phải đư�
 
 Trọng lượng xe đúc giả định trong tính toán ứng suất và độ vồng phải được ghi rõ trong các bản vẽ.
 
-## _14.2.4.5 Thi công phân đoạn theo từng nhịp_
+##### 14.2.4.5 Thi công phân đoạn theo từng nhịp
 
 Khi thiết kế các cầu thi công theo phân đoạn từng nhịp, phải xác đinh các ứng suất thi công tích luỹ do có thay đổi sơ đồ kết cấu theo tiến trình thi công để qui định trong hồ sơ thiết kế.
 
 Các ứng suất sinh ra do các thay đổi sơ đồ tĩnh học hệ kết cấu, đặc biệt là các tác động của việc đặt tải lên một hệ và dỡ nó khỏi hệ khác phải được tính tới. Sự phân phối lại ứng suất do từ biến và các gia số thay đổi của tỷ lệ và độ lớn từ biến phải được xem xét.
 
-## _14.2.4.6 Thi công theo phương pháp đúc đẩy_
+##### 14.2.4.6 Thi công theo phương pháp đúc đẩy
 
-## _14.2.4.6.1 Tổng quát_
+###### 14.2.4.6.1 Tổng quát
 
 Các ứng suất trong tất cả các giai đoạn lao dầm không được vượt quá các giới hạn quy định trong Điều 9.4 đối với các cấu kiện có cốt thép dính bám qua mối nối và các bó cáp dự ứng lực trong.
 
@@ -7826,7 +7826,7 @@ Phải dự kiến sức kháng kết cấu phần dưới do lực ma sát tác
 
 **TCVN 11823-5:2017**
 
-## _14.2.4.6.2 Các ứng lực phát sinh do các sai số thi công_
+###### 14.2.4.6.2 Các ứng lực phát sinh do các sai số thi công
 
 Phải cộng tác dụng các nội lực gây ra  do các tải trọng trọng lực với nội lực do các sai số thi công cho phép sau đây gây ra:
 
@@ -7842,7 +7842,7 @@ Lực nằm ngang tác động lên các giá dẫn hướng ngang của các g�
 
 Để tính các ứng suất trong khi thi công, phải lấy một nửa các nội lực do các sai số thi công gây ra và một nửa các nội lực do nhiệt độ gây ra theo Điều 14.2.3, cộng tác dụng với các nội lực do các tải trọng trọng lực. Các ứng suất chịu kéo của bê tông do các mô men tổ hợp này phải không được vượt quá 0,58 fc′ .
 
-## _14.2.4.6.3 Thiết kế các chi tiết_
+###### 14.2.4.6.3 Thiết kế các chi tiết
 
 Các trụ và các vách ngăn kết cấu phần trên tại các trụ phải được thiết kế để cho phép kích kết cấu phần trên trong tất cả các giai đoạn lao và để lắp đặt các gối đỡ vĩnh cửu. Các lực ma sát  trong khi lao phải được xem xét trong thiết kế kết cấu phần dưới.
 
@@ -7866,7 +7866,7 @@ Các bó cáp thẳng cần cho việc lao dầm phải được đặt trong c�
 
 **TCVN 11823-5:2017**
 
-## _14.2.4.6.4 Thiết kế thiết bị thi công_
+###### 14.2.4.6.4 Thiết kế thiết bị thi công
 
 Khi trong hồ sơ thiết kế có chỉ định thiết bị thi công theo phương pháp đúc đẩy, thì việc lựa chọn các thiết bị đó phải dựa trên các cơ sở nhưng không giới hạn các tiêu chí nêu dưới đây:
 
@@ -7884,11 +7884,11 @@ Khi trong hồ sơ thiết kế có chỉ định thiết bị thi công theo ph
 
 #### 14.2.5 Thiết kế kết cấu phần dưới của cầu thi công phân đoạn
 
-## _14.2.5.1 Tổng quát_
+##### 14.2.5.1 Tổng quát
 
 Thiết kế mố và trụ phải theo qui định ở Phần 11 bộ tiêu chuẩn này và các quy định trong tiêu chuẩn này. Khi thiết kế phải xét các tải trọng lắp ráp, mômen và lực cắt tác dụng lên mố, trụ do phương pháp xây dựng được thể hiện trong các hồ sơ thiết kế. Các trụ và giằng liên kết phụ tạm phải được thể hiện rõ ràng theo sự cần thiết. Phải thiết kế các trụ đúc sẵn phân đoạn hình chữ nhật rỗng theo Điều 7.4.7. Có thể tính toán diện tích cốt thép thường dọc không liên tục theo quy định của Điều 14.2.5.3.
 
-## _14.2.5.2 Tổ hợp tải trọng thi công_
+##### 14.2.5.2 Tổ hợp tải trọng thi công
 
 Phải tính ứng suất kéo trong các kết cấu phần dưới dự ứng lực thẳng đứng trong quá trình thi công với các tổ hợp tải trọng qui định trong Bảng 14
 
@@ -7970,7 +7970,7 @@ Bố trí thép chịu co ngót ngang và cốt thép chống nhiệt ở đỉn
 
 ## 14..4.2 Kết cấu bản rỗng đúc tại chỗ
 
-## _14.4.2.1 Các kích thước mặt cắt ngang_
+##### 14.4.2.1 Các kích thước mặt cắt ngang
 
 Các kết cấu phần trên bản rỗng đúc tại chỗ có thể được bố trí dự ứng lực kéo sau theo cả hai hướng dọc và ngang.
 
@@ -7998,17 +7998,17 @@ Nếu tỷ lệ rỗng vượt quá 40%, kết cấu phần trên phải đượ
 
 - Môi trường liên tục (Continum) ba chiều.
 
-## _14.4.2.2 Cấu tạo đặt số lượng gối ít nhất_
+##### 14.4.2.2 Cấu tạo đặt số lượng gối ít nhất
 
 Để tối thiểu hóa số lượng đặt gôi của cầu, có thể cấu tạo các cột nối ngàm vào kết cấu phần trên, hoặc chỉ cấu tạo đặt một gối đỡ đơn trên các trụ trung gian của các kết cấu dầm liên tục. Khi đó it nhất phải có 2 gối đặt trên các mố hoặc trụ ngoài cùng của liên cầu.
 
 Chuyển vị xoay theo hướng ngang của kết cấu phần trên phải không được vượt quá 0,5% với tổ hợp lực trạng thái giới hạn sử dụng.
 
-## _14.4.2.3 Cấu tạo các mặt cắt đặc đầu bản_
+##### 14.4.2.3 Cấu tạo các mặt cắt đặc đầu bản
 
 Phải bố trí cấu tạo tại hai đầu nhịp mặt cắt đặc với một đoạn dài tối thiểu 900 mm, nhưng không nhỏ hơn 5% chiều dài nhịp. Các vùng neo kéo sau phải thoả mãn các yêu cầu quy định trong Điều 10.9. Khi không thể phân tích mô hình chi tiết, các mặt cắt đặc của mặt cầu có thể được phân tích như mô hình dầm ngang bằng cách phân bố các lực tới các gối cầu và tới các neo kéo sau.
 
-## _14.4.2.4 Các yêu cầu thiết kế tổng quát_
+##### 14.4.2.4 Các yêu cầu thiết kế tổng quát
 
 Đối với các bản rỗng tuân thủ theo các qui định của Điều 14.4.2.1, các ứng lực tổng thể và cục bộ do các tải trọng bánh xe không cần được tổ hợp. Bản mặt đỉnh của mặt cầu có các lỗ rỗng hình chữ nhật có thể hoặc được phân tích thiết kế theo một bản khung, hoặc được thiết kế với các quy định của phương pháp kinh nghiệm như được quy định trong Điều 7.2 Phần 9 bộ tiêu chuẩn này.
 
@@ -8016,11 +8016,11 @@ Phần mặt bản bên trên các lỗ rỗng hình tròn được làm với c
 
 Phải bố trí thép chịu co ngót ngang và thép chống nhiệt tại đáy bản rỗng thoả mãn các yêu cầu theo quy định trong Điều 10.8.
 
-## _14.4.2.5 Các khu vực chịu nén trong vùng mô men âm_
+##### 14.4.2.5 Các khu vực chịu nén trong vùng mô men âm
 
 Tại vị trí các trụ trung gian, một phần mặt cắt ngang, (của kết cấu bản) chịu các ứng suất nén có thể được xét như cột nằm ngang và được bố trí cốt thép phù hợp.
 
-## _14.4.2.6 Thoát nước cho các ống rỗng trong dầm bản_
+##### 14.4.2.6 Thoát nước cho các ống rỗng trong dầm bản
 
 Phải bố trí đầy đủ cấu tạo thoát nước cho các lỗ ống rỗng trong dầm bản theo các quy định của Điều 6.6.5 Phần 2 bộ tiêu chuẩn này.
 
@@ -8034,33 +8034,33 @@ Phải bố trí đầy đủ cấu tạo thoát nước cho các lỗ ống r�
 
 #### 14.4.3 Cầu có bản mặt cầu đúc sẵn
 
-## _14.4.3.1 Tổng quát_
+##### 14.4.3.1 Tổng quát
 
 Các đơn nguyên bê tông đúc sẵn lắp đặt kề nhau theo phương dọc có thể được nối với nhau theo hướng ngang để tạo thành hệ mặt cầu. Các đơn nguyên bê tông đúc sẵn có thể là bản liên tục chỉ khi làm việc dưới tải trọng nhất thời hoặc cho cả khi làm việc dưới tác dụng cả hai loại tải trọng thường xuyên và nhất thời. Khi thực hiện nối liên tục hóa các nhịp giản đơn được lắp đặt theo trình tự từng nhịp, phải theo các quy định trong Điều 14.1.3.2
 
 Khi không bố trí lớp bê tông phủ thêm bên trên bê tông kết cấu, chiều dày nhỏ nhất của bê tông phải bằng 90 mm ở đỉnh của lỗ rỗng trong bản rỗng và 140 mm cho tất cả các bộ phận khác.
 
-## _14.4.3.2 Các mối nối truyền lực cắt_
+##### 14.4.3.2 Các mối nối truyền lực cắt
 
 Các bộ phận đúc sẵn hướng dọc có thể được nối với nhau theo chiều ngang bởi khoá chống cắt có chiều cao không nhỏ hơn 175 mm. Khi phân tích mô hình tính, các mối nối truyền lực cắt theo phương dọc phải được mô hình hoá như các chốt.
 
 Mối nối phải được lấp đầy bằng vữa không co ngót với cường độ nén ít nhất bằng 35 MPa ở tuổi 24 gìờ.
 
-## _14.4.3.3 Các mối nối truyền lực cắt-uốn_
+##### 14.4.3.3 Các mối nối truyền lực cắt-uốn
 
 ###### 14.4.3.3.1 Tổng quát
 
 Các phiến dầm đúc sẵn theo phương dọc có thể được nối với nhau bằng dự ứng lực ngang kéo sau, bằng mối nối đúc tại chỗ, bằng lớp bê tông đổ tại chỗ phủ bên trên kết cấu hoặc tổ hợp các giải pháp đó.
 
-## _14.4.3.3.2 Thiết kế_
+###### 14.4.3.3.2 Thiết kế
 
 Các mặt cầu có các mối nối truyền lực cắt uốn cần được tính theo mô hình các bản liên tục, trừ khi áp dụng phương pháp thiết kế theo kinh nghiệm qui định tại Điều 7.2 Phần 7 bộ tiêu chuẩn này. Các mối nối phải được thiết kế như là các bộ phận chịu uốn, theo quy định của Điều 14.4.3.3.4.
 
-## _14.4.3.3.3 Dự ứng lực kéo sau_
+###### 14.4.3.3.3 Dự ứng lực kéo sau
 
 Phải bố trí dự ứng lực kéo sau theo phương ngang phân bố đều dọc theo nhịp cầu. Có thể cấu tạo các khối nhô ra ngoài sử dụng để nối các ống bọc cáp kéo sau dễ dàng. Chiều cao chịu nén của mối nối phải không được nhỏ hơn 175 mm, và tạo dự ứng lực trong mối nối tới mức không được nhỏ hơn 1,7 MPa sau toàn bộ các mất mát ứng suất.
 
-## _14.4.3.3.4  Các mối nối thi công theo phương dọc_
+###### 14.4.3.3.4  Các mối nối thi công theo phương dọc
 
 Mối nối thi công dọc ở giữa các cấu kiện bê tông đúc sẵn phải có khóa được nhồi vữa không co ngót đạt cường độ chịu nén 35 MPa trong vòng 24 giờ. Chiều sâu khóa không được nhỏ hơn 125 mm.
 
@@ -8327,7 +8327,7 @@ b. Sau mất mát (Điều 9.4.2)
 
       - (1) Sức kháng cắt danh định (Điều 8.3.3)
 
-      - (2) xác định β và � (Điều 8.3.4)
+      - (2) xác định β và ờ (Điều 8.3.4)
 
       - (3) Cốt thép dọc (Điều 8.3.5)
 

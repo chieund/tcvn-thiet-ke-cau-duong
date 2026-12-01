@@ -5,7 +5,7 @@
 > công thức bị vỡ khi trích text (dấu căn, chỉ số, phân số).
 > Trước khi trích dẫn số liệu: mở đúng trang trong PDF gốc để đọc lại.
 >
-> PDF gốc: `tcvn-11823-2017-phan-06-ket-cau-thep.pdf` (243 trang) — https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/releases/download/tcvn-11823-2017/tcvn-11823-2017-phan-06-ket-cau-thep.pdf
+> PDF gốc: `tcvn-11823-2017-phan-06-ket-cau-thep.pdf` (243 trang) — https://chieund.github.io/tieu-chuan-cau-duong-viet-nam/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-06-ket-cau-thep.pdf
 > Quy đổi: trang in = trang PDF + 1. Dấu `〔Trang in N · PDF M〕` đánh dấu đầu mỗi trang.
 
 ---
@@ -1195,7 +1195,7 @@ Bulông neo phải có cấu tạo theo các tiêu chuẩn: • ASTM A307 cấp 
 
 #### 4.3.2 Đai ốc
 
-## _4.3.2.1 Đai �c dùng cho bu lông liên k�t  m�i n�i k�t c�u_
+##### 4.3.2.1 Đai ốc dùng cho bu lông liên kết  mối nối kết cấu
 
 Trừ chú thích ở dưới, các đai ốc cho các bulông AASHTO M164M (ASTM A325M) phải tuân theo tiêu chuẩn kỹ thuật đối với các đai ốc thép các bon và hợp kim, AASHTO M291M (ASTM A563M), cấp 8S, 8S3, 10S or 10S3.
 
@@ -1207,7 +1207,7 @@ Các đai ốc phải có độ cứng tối thiểu là 89 HRB.
 
 Các đai ốc để sử dụng theo AASHTO M164M (ASTM A325M), các bulông loại 3 phải là cấp 8S 3 hoặc 10S3. Các đai ốc để sử dụng theo AASHTO M253M (ASTM A490M), các bulông loại 3 phải là cấp 10S3.
 
-## _4.3.2.2 Đai �c dùng cho Bulông neo_
+##### 4.3.2.2 Đai ốc dùng cho Bulông neo
 
 Đai ốc dùng cho bulông neo phải được cấu tạo phù hợp với các tiêu chuẩn sau đây. Các Đai ốc dùng cho bulông neo chế tạo theo ASTM A307 cấp C và ASTM F1554 phải cấu tạo theo AASHTO M 291 (ASTM A563) với kích cỡ, cấp tương ứng của bulông neo. Các đai ốc mạ phải được sử lý nhiệt Cấp 10S hoặc 10S3. Phải áp dụng các qui định của Điều 4.3.1. Các đai ốc mạ nên được bôi trơn bằng dầu nhờn có màu sắc trông thấy được
 
@@ -1433,7 +1433,7 @@ Tất cả các hệ số sức kháng đối với trạng thái giới hạn �
 
 #### 6.1.2. Mỏi do tải trọng gây ra
 
-## _6.1.2.1 C� s� thi�t k� ch�u m�i_
+##### 6.1.2.1 Cơ sở thiết kế chịu mỏi
 
 Tác dụng lực để thiết kế chịu mỏi của chi tiết cầu thép phải là biên độ ứng suất của hoạt tải. Đối với bộ phận chịu uốn có neo chống cắt trên toàn chiều dài, và có bản bê tông cốt thép thỏa mãn các quy định của Điều 10.1.7, ứng suất do tĩnh tải và hoạt tải và biên độ ứng suất thiết kế mỏi tại tất cả các mặt cắt của cấu kiện do tải trọng tác dụng lên mặt cắt liên hợp có thể được tính dựa trên giả thiết bản bê tông có hiệu cho cả mô men dương và mô men âm. Đặc trưng mặt cắt liên hợp theo dài hạn tính với tĩnh tải,  đặc trưng liên hợp ngắn hạn của mặt cắt liên hợp được tính với hoạt tải .
 
@@ -1441,7 +1441,7 @@ Các ứng suất dư không được xét đến trong thiết kế chịu mỏ
 
 Các quy định này chỉ áp dụng cho các chi tiết chịu ứng suất kéo thực. Trong các vùng mà các tải trọng thường xuyên không nhân với hệ số, gây ra lực nén, thì chỉ kiểm tra mỏi nếu như ứng suất  nén này nhỏ hơn ứng suất kéo lớn nhất gây ra do hoạt tải từ tổ hợp tải trọng mỏi I quy định trong Bảng 3 Phần 3 bộ tiêu chuẩn này.
 
-## _6.1.2.2 Các tiêu chí thi�t k�_
+##### 6.1.2.2 Các tiêu chí thiết kế
 
 Khi kiểm tra độ chịu mỏi do tải trọng gây ra, mỗi chi tiết phải thỏa mãn điều kiện:
 
@@ -1464,7 +1464,7 @@ trong đó:
 
 - (∆F)n = sức chịu mỏi danh định quy định trong Điều 6.1.2.5 (MPa)
 
-## _6.1.2.3 Phân lo�i các chi ti�t_
+##### 6.1.2.3 Phân lo�i các chi tiết
 
 Các bộ phận và các chi tiết phải được thiết kế để thỏa mãn các yêu cầu của các loại chi tiết tương ứng tóm tắt trong Bảng.3. Các lỗ bu lông được mô tả trong Bảng 3 phải được chế tạo phù hợp với quy định tại Điều 11.4.8.5 của Tiêu chuẩn kỹ thuật thi công cầu đường bộ AASHTO LRFD.  Trừ những quy định riêng, lỗ bu lông ở khung giằng ngang, dầm ngang và các cấu kiện giằng biên và những bản liên kết của nó phải được giả định đục lỗ kích thước đầy đủ khi thiết kế.
 
@@ -1812,11 +1812,11 @@ Hằng số Ngưỡng<br>           Mô tả Loại A  mỏi  Điểm  Thí dụ
 |E|3530|
 |E'|6485|
 
-## _6.1.2.4 C�u t�o chi ti�t đ� gi�m ch�u l�c cư�ng b�c_
+##### 6.1.2.4 Cấu t�o chi tiết để giảm chịu lực cưỡng bức
 
 Tận dụng tới mức cao nhất có thể của khả năng thi công để  thiết kế cấu tạo chi tiết kết cấu hàn sao cho tránh tạo ra mối nối bị cưỡng bức cao và kích thước hình học bị thay đổi đột ngột giống như khe nứt dẫn đến phá hoại nứt gẫy do ứng suất kiềm chế. Mối hàn song song với ứng suất chính nhưng bị gián đoạn bởi các cấu kiện nối trực giao nhau phải được cấu tạo chi tiết  để có một khe hở tối thiểu 25 mm giữa các chân mối hàn.
 
-## _6.1.2.5 S�c kháng m�i_
+##### 6.1.2.5 Sức kháng mỏi
 
 Trừ trường hợp quy định dưới đây, sức kháng mỏi danh định phải được tính như sau:
 
@@ -1937,7 +1937,7 @@ Phải cấu tạo chi tiết các đường truyền lực đảm bảo đủ �
 
 **TCVN 11823 - 6:2017**
 
-## _6.1.3.1 Các b�n liên k�t ngang_
+##### 6.1.3.1 Các bản liên kết ngang
 
 Các bản liên kết phải được hàn hoặc bắt bulông vào cả các bản cánh chịu nén và chịu kéo của mặt cắt ngang mà ở đó:
 
@@ -1955,7 +1955,7 @@ Khi không có nhiều thông tin hơn, cần thiết kế liên kết bằng h�
 
 Có thể liên kết vách ngăn vào bản bụng dầm thép cán bằng bu lông hoặc hàn trên phạm vi nhỏ hơn toàn bộ chiều cao của thép góc ở đầu vách ngăn hoặc của bản liên kết. Chiều cao của bản liên kết hoặc thép góc ở đầu mút vách ngăn tối thiểu phải bằng hai phần ba chiều cao bản bụng dầm. Đối với các thép góc liên kết bằng bu lông thì phải để chừa một khoảng trông giữa lỗ bu lông trên đỉnh cũng như lỗ bu lông ở đáy tới mặt hộp trên và đáy hộp (tương ứng) một khoảng tối thiểu bằng 75mm. Cự ly của bu lông phải theo qui định của Điều 13.2.6 Đối với các thép góc và bản liên kết của vách ngăn liên kết hàn phải để một khoảng trống 75mm giưa đầu trên cũng như đầu dưới của thép góc hoặc bản liên kết với bản mặt hộp và bản đáy hộp tương ứng; Cánh của thép góc hoặc mép bản liên kết được hàn vào bụng dầm. Không được hàn đầu trên và đầu dưới của thép góc hoặc bản liên kết vào bụng dầm.
 
-## _6.1.3.2 B�n liên k�t n�m ngang_
+##### 6.1.3.2 Bản liên kết nằm ngang
 
 Nếu gắn nối các bản liên kết nằm ngang vào các bản cánh là không thực hiện được, thì các bản liên kết nằm ngang trên các bản bụng có gờ tăng cường cần được đặt ở một khoảng cách thẳng đứng không nhỏ hơn một nửa chiều rộng của bản cánh kể từ trên hoặc phía dưới bản cánh. Các bản liên kết nằm ngang gắn nối vào các bản bụng không có sườn tăng cường cần được đặt ít nhất là 150 mm ở trên hoặc ở dưới bản cánh, nhưng không nhỏ hơn một nửa chiều rộng của bản cánh như quy định ở trên.
 
@@ -1971,7 +1971,7 @@ Các đầu của các bộ phận liên kết nằm ngang trên bản liên k�
 
 Ở những nơi có gờ tăng cường, thì các bản liên kết nằm ngang phải được định tâm trên gờ tăng cường, dù bản này có ở cùng phía với gờ tăng cường trên bản bụng hay không. Ở chỗ nào bản liên kết nằm ngang ở cùng phía với gờ tăng cường, thì bản đó phải được gắn nối vào gờ tăng cường. Thanh tăng cường ngang ở vị trí nào phải được liên tục từ bản cánh chịu nén đến bản cánh chịu kéo và phải được gắn nối vào cả hai bản cánh.
 
-## _6.1.3.3 M�t c�u thép b�n tr�c hư�ng_
+##### 6.1.3.3 Mặt cầu thép bản trực hướng
 
 Chi tiết cấu tạo phải thỏa mãn tất cả các qui định của Điều 8.3.6 Phần 9 bộ tiêu chuẩn này
 
@@ -2225,7 +2225,7 @@ Phải bố trí các chốt sao cho giảm thiểu được các tác dụng c�
 
 #### 7.6.2 Sức kháng
 
-## _7.6.2.1 U�n và c�t k�t h�p_
+##### 7.6.2.1 Uốn và cắt kết hợp
 
 Các chốt chịu uốn và cắt kết hợp phải có kích thước tương xứng để thỏa mãn điều kiện:
 
@@ -2242,7 +2242,7 @@ Các chốt chịu uốn và cắt kết hợp phải có kích thước tương
 
 - trong đó: D    = đường kính của chốt (m) Mu = mômen do các tải trọng tính toán (N-mm) Vu = lực cắt do các tải trọng tính toán (N) Fy    = cường độ chảy nhỏ nhất quy định của chốt (MPa) ϕf = hệ số sức kháng uốn như quy định trong Điều 5.4.2 ϕv   = hệ số sức kháng cắt như quy định trong Điều 5.4.2 Mômen Mu, và lực cắt Vu cần được lấy ở cùng mặt cắt thiết kế dọc theo chốt.
 
-## _7.6.2.2 Ép m�t_
+##### 7.6.2.2 Ép mặt
 
 Sức kháng ép mặt tính toán trên các chốt phải được tính như sau:
 
@@ -2718,7 +2718,7 @@ trong đó:
 
 #### 9.4.1 Sức kháng nén danh định
 
-## _9.4.1.1 T�ng quát_
+##### 9.4.1.1 Tổng quát
 
 Sức kháng nén danh định Pn phải là giá trị nhỏ nhất của các giá trị xác định theo dạng thức mất ổn định có thể xảy ra là mất ổn định uốn, mất ổn định xoắn và mất ổn định uốn xoắn như sau:
 
@@ -2835,7 +2835,7 @@ Việc lựa chọn các dạng thức mất ổn định phù hợp để xác 
 
 **TCVN 11823 - 6:2017**
 
-## _9.4.1.2 S�c kháng �n đ�nh đàn h�i ch�u u�n_
+##### 9.4.1.2 Sức kháng ổn định đàn hồi chịu uốn
 
 Sức kháng tới hạn ổn định đàn hồi, Pe, theo dạng thức mất ổn định uốn phải tính như sau:
 
@@ -2846,7 +2846,7 @@ Trong đó:
 
 As   = diện tích mặt cắt ngang nguyên (mm<sup>2</sup> ) K = hệ số chiều dài có hiệu quy định trong Điều 6.2.5 Phần 4 bộ tiêu chuẩn này. λ = chiều dài không giằng trong mặt phẳng mất ổn định (mm) rs = bán kính hồi chuyển theo mặt phẳng  mất ổn định (mm)
 
-## _9.4.1.3 S�c kháng �n đ�nh đàn h�i ch�u xo�n và ch�u xo�n u�n_
+##### 9.4.1.3 Sức kháng ổn định đàn hồi chịu xoắn và chịu xoắn uốn
 
 Đối với các cấu kiện có mặt cắt hở đối xứng đôi, sức kháng tới hạn ổn định đàn hồi chịu xoắn được xác định như sau :
 
@@ -2898,7 +2898,7 @@ _K x_ l _x_ = chiều dài có hiệu xét mất ổn định uốn quanh trục
 
 #### 9.4.2 Các chi tiết không mảnh và mảnh của cấu kiện
 
-## _9.4.2.1 Các chi ti�t c�u ki�n không m�nh_
+##### 9.4.2.1 Các chi tiết cấu kiện không mảnh
 
 Các chi tiết cấu kiện không mảnh phải thỏa mãn yêu cầu giới hạn độ mảnh qui định tại Điều khoản này. Hệ số triết giảm độ mảnh Q qui định ở Điều 9.4.1.1 lấy bằng 1,0 đối với các mặt cắt của cấu kiện chịu nén được tổ hợp bởi toàn bộ các chi tiết không mảnh.
 
@@ -2992,7 +2992,7 @@ Mux = mô men uốn quanh trục x do tải trọng tính toán (N.mm) Muy = mô
 |||•<br>Khoảng cách tĩnh giữa cácđỡmépđối với tất<br>cảcác cấu kiện khác|
 |Các bản nắp có khoét lỗ|1,86|•<br>Khoảng cách tịnh giữa cácđỡmép; xem thêm<br>doạn cuối củaĐiều 9.4.3.2|
 
-## _9.4.2.2 Các chi ti�t c�u ki�n m�nh_
+##### 9.4.2.2 Các chi tiết cấu kiện mảnh
 
 Các chi tiết cấu kiện không thỏa mãn giới hạn độ mảnh qui định tại Điều 9.4.2.1 sẽ được phân loại thành chi tiết mảnh và phải tuân theo các yêu cầu qui định tại Điều này.
 
@@ -3090,7 +3090,7 @@ Trong đó: b, D, t và kc được lấy theo qui định trong Điều 9.4.2.1
 
 #### 9.4.3 Các cấu kiện tổ hợp
 
-## _9.4.3.1 T�ng quát_
+##### 9.4.3.1 Tổng quát
 
 Phải áp dụng các quy định của Điều 9.4.2. Với các cấu kiện tổ hợp gồm hai hoặc nhiều hơn nhánh thép hình, tỷ số độ mảnh của mỗi thép hình thành phần được nối với nhau bởi bu lông hoặc hàn không được lớn hơn 75% tỷ số độ mảnh khống chế của cầu kiện tổ hợp. Phải dùng bán kính quán tính nhỏ nhất để tính tỷ số độ mảnh của nhánh thép hình trên phạm vi chiều dài giữa các giằng liên kết.
 
@@ -3127,7 +3127,7 @@ Trong đó:
 
 - h = khoảng cách giữa trọng tâm của các thép hình riêng với trục mất ổn định của cấu kiện theo phương vuông góc (mm)
 
-## _9.4.3.2 Các b�n khoét l�_
+##### 9.4.3.2 Các bản khoét lỗ
 
 Các bản khoét lỗ phải thỏa mãn các qui định của các Điều 9.4.2 và 8.5.2 và phải được thiết kế cho tổng lực cắt do các tải trọng tính toán và một lực cắt phụ lấy như sau:
 
@@ -3270,7 +3270,7 @@ A s F e<br>    Pe =    (64)<br>λ<br><!-- End of picture text -->
 
 #### 9.5.2 Các giới hạn
 
-## _9.5.2.1 T�ng quát_
+##### 9.5.2.1 Tổng quát
 
 Sức kháng nén phải được tính toán phù hợp với Điều 9.5.1, nếu diện tích mặt cắt ngang của mặt cắt thép gồm ít nhất 4% tổng diện tích mặt cắt ngang của cột.
 
@@ -3284,11 +3284,11 @@ Sự truyền tất cả tải trọng trong cột liên hợp phải được x
 
 Mặt cắt ngang phải có ít nhất một trục đối xứng
 
-## _9.5.2.2 Các �ng nh�i  bê tông_
+##### 9.5.2.2 Các ống nhồi  bê tông
 
 Các yêu cầu về chiều dày của vách đối với các ống thép không nhồi quy định trong Điều 9.4.2 phải áp dụng cho các ống thép liên hợp nhồi bê tông.
 
-## _9.5.2.3 Các thép hình b�c bê tông_
+##### 9.5.2.3 Các thép hình bọc bê tông
 
 Các thép hình bọc bê tông phải được tăng cường bằng cốt thép dọc và ngang. Bố trí cốt thép phải theo các quy định của Điều 7.4.6 Phần 5 bộ tiêu chuẩn này, trừ khoảng cách thẳng đứng của các thanh cốt đai phải không được vượt quá trị số nhỏ nhất của:
 
@@ -3340,7 +3340,7 @@ t = chiều dày của thành ống thép (mm)
 
 #### 9.6.3 Nén và uốn kết hợp
 
-## _9.6.3.1 T�ng quát_
+##### 9.6.3.1 Tổng quát
 
 Tải trọng nén dọc trục, Pu, tác dụng đồng thời với mô men uốn, Mu, được tính theo mức tải trọng tính toán bằng phương pháp giải tích đàn hồi phải thỏa mãn quan hệ tương tác P-M dựa trên ổn định lực nén tính toán. Đường cong sức kháng tính toán tương tác được xây dựng bằng cách áp dụng hệ số sức kháng, ϕc, cho trường hợp nén uốn kết hợp của ống
 
@@ -3486,9 +3486,9 @@ Các mặt cắt bao gồm thành phần bản bê tông cốt thép có khả n
 
 **TCVN 11823 - 6:2017**
 
-## _10.1.1.1  �ng su�t_
+##### 10.1.1.1  ứng suất
 
-## _10.1.1.1.1 Trình tự chất tải_
+###### 10.1.1.1.1 Trình tự chất tải
 
 Ứng suất đàn hồi tại bất cứ vị trí nào trong mặt cắt liên hợp do tải trọng tác dụng phải được lấy là tổng của các ứng suất do tải trọng tác dụng riêng biệt trên:
 
@@ -3500,7 +3500,7 @@ Các mặt cắt bao gồm thành phần bản bê tông cốt thép có khả n
 
 Khi thi công không đà giáo đỡ, tính tải dài hạn tác dụng trước khi bản bê tông đông cứng hoặc được liên hợp phải được giả thiết là do mặt cắt thép chịu; các tĩnh tải dài hạn và hoạt tải sau giai đoạn này phải giả thiết do mặt cắt liên hợp chịu. Khi thi công có đà giáo đỡ, tất cả tĩnh tải dài hạn phải được giả thiết tác dụng sau khi bản bê tông đông cứng hoặc được liên hợp và hồ sơ thiết kê phải qui định điều này.
 
-## _10.1.1.1.2  ứng suất trong mặt cắt tại vùng mô men uốn dương_
+###### 10.1.1.1.2  ứng suất trong mặt cắt tại vùng mô men uốn dương
 
 Khi tính toán ứng suất trong mặt cắt chịu mô men uốn dương, mặt cắt liên hợp phải bao gồm mặt cắt thép và diện tích tính đổi của bề rộng có hiệu của bản bê tông. Bê tông ở phía chịu kéo của trục trung hòa sẽ không được tính ở trạng thái giới hạn cường độ.
 
@@ -3515,7 +3515,7 @@ Trong đó:
 
 Ec  = Mô đun đàn hồi của bê tông xác định theo Điều 4.2.4 Phần 5 bộ tiêu chuẩn này (MPa)
 
-## _10.1.1.1.3 Ứng suất trong mặt cắt trong vùng mô men uốn âm_
+###### 10.1.1.1.3 Ứng suất trong mặt cắt trong vùng mô men uốn âm
 
 Khi tính toán ứng suất uốn trong mặt cắt với mô men uốn âm, mặt cắt liên hợp cho cả mô men uốn dài hạn và ngắn hạn phải bao gồm mặt cắt thép và cốt thép dọc trong phạm vi bề
 
@@ -3529,11 +3529,11 @@ Khi tính toán ứng suất uốn trong mặt cắt với mô men uốn âm, m�
 
 rộng có hiệu của bản bê tông, trừ các ngoại lệ được quy định tại Điều 6.1.2.1, Điều 10.1.1.1.4  hoặc Điều 10.4.2.1.
 
-## _10.1.1.1.4 Ứng suất trong bản bê tông_
+###### 10.1.1.1.4 Ứng suất trong bản bê tông
 
 Khi tính toán ứng suất uốn dọc trong bản bê tông do tất cả tải trọng dài hạn hoặc tức thời, phải tính theo tỷ số mô đun đàn hồi ngắn hạn, n.
 
-## _10.1.1.1.5 Bề rộng có  hiệu của bản bê tông_
+###### 10.1.1.1.5 Bề rộng có  hiệu của bản bê tông
 
 Xác định bề rộng có hiệu của bản bê tông theo qui định Điều 6.2.6 Phần 4 bộ tiêu chuẩn này.
 
@@ -3686,7 +3686,7 @@ Fu = cường độ chịu kéo đứt nhỏ nhất quy định của thép bả
 
 **10.1.9 Sức kháng oằn của bản bụng**
 
-## _10.1.9.1 B�n b�ng không có sư�n tăng c�ng d�c_
+##### 10.1.9.1 Bản bụng không có sườn tăng cứng dọc
 
 Sức kháng oằn danh định của bản bụng phải được tính như sau:
 
@@ -3719,7 +3719,7 @@ Rh  = hệ số lai xác định theo Điều 10.1.10.1
 
 Khi cả hai mép của bản bụng chịu nén, k phải lấy bằng 7,2.
 
-## _10.1.9.2 B�n b�ng có sư�n tăng c�ng d�c_
+##### 10.1.9.2 Bản bụng có sườn tăng cứng dọc
 
 Thay cho một phân tích chính xác khác, sức kháng uốn oằn danh định có thể được xác định theo Phương trình 81, với hệ số ổn định lấy như sau:
 
@@ -3734,7 +3734,7 @@ Khi cả hai mép của bản bụng đều chịu nén, k phải lấy bằng 7
 
 **10.1.10  Hệ số giảm cường độ bản cánh**
 
-## _10.1.10.1  H� s� lai, Rh_
+##### 10.1.10.1  Hệ số lai, Rh
 
 Với các thép hình cán, mặt cắt tổ hợp được làm từ thép đồng nhất và mặt cắt tổ hợp có thép bản bụng có cường độ cao hơn thép bản cánh, Rh phải được lấy là 1,0. Nếu không, thay cho một phân tích chính xác, hệ số lai có thể được lấy bằng:
 
@@ -3764,7 +3764,7 @@ Dn =  khoảng cách lớn hơn từ trục trung hòa đàn hồi của mặt c
 
 fn = với các mặt cắt khi hiện tượng chảy xảy ra trong bản cánh trước, một bản phủ hoặc cốt thép dọc trên trục trung hòa phía tương ứng với Dn, giá trị lớn nhất của cường độ chảy nhỏ nhất quy định của mỗi thành phần đã nêu khi tính Afn (MPa). Mặt khác, giá trị lớn nhất của ứng suất đàn hồi trong bản cánh, bản phủ hoặc cốt thép dọc phía ngoài của trục trung hòa tương ứng Dn khi hiện tượng chảy xuất hiện đầu tiên ở phía ngược lại của trục trung hòa.
 
-## _10.1.10.2 H� s� phân tán t�i tr�ng b�n b�ng, Rb_
+##### 10.1.10.2 Hệ số phân tán tải trọng bản bụng, Rb
 
 Khi kiểm tra khả năng thi công theo quy định của Điều 10.3.2, nếu:
 
@@ -3820,7 +3820,7 @@ Trong đó:
 
 **10.2.1 Các tỷ lệ bản bụng**
 
-**_10.2.1.1  B�n b�ng không có sư�n tăng c�ng d�c:_** Bản bụng phải có tỷ lệ như sau: _D_ ≤ 150 (93)<sup>_t_</sup> _w_ **_10.2.1.2  B�n b�ng có sư�n tăng c�ng d�c_** Bản bụng phải có tỷ lệ như sau:
+**_10.2.1.1  Bản bụng không có sườn tăng cứng dọc:_** Bản bụng phải có tỷ lệ như sau: _D_ ≤ 150 (93)<sup>_t_</sup> _w_ **_10.2.1.2  Bản bụng có sườn tăng cứng dọc_** Bản bụng phải có tỷ lệ như sau:
 
 103
 
@@ -3873,7 +3873,7 @@ Các mối nối bu lông chịu lực trong cấu kiện chịu uốn hoặc n�
 
 #### 10.3.2 Sức kháng uốn
 
-## _10.3.2.1 B�n cánh ch�u nén đư�c gi�ng gián đo�n_
+##### 10.3.2.1 Bản cánh chịu nén được giằng gián đo�n
 
 Trong từng giai đoạn thi công, phải kiểm soát kết cấu theo các quy định sau. Với mặt cắt có bản bụng mảnh, không cần kiểm tra theo Phương trình 99 khi fι bằng không. Với mặt cắt có bản bụng đặc chắc hay không, phải kiểm tra theo Phương trình101.
 
@@ -3898,7 +3898,7 @@ Myc   =     mô men chảy tương ứng với bản cánh chịu nén xác dị
 
 - Sxc    =     mô đun mặt cắt đàn hồi theo trục chính của mặt cắt cho cánh chịu nén lấy bằng Myc/Fyc (mm<sup>3</sup> )
 
-## _10.3.2.2 B�n cánh ch�u kéo đư�c gi�ng gián đo�n_
+##### 10.3.2.2 Bản cánh chịu kéo được giằng gián đo�n
 
 Trong các giai đoạn thi công, ứng suất bản cánh phải thỏa mãn điều kiện sau:
 
@@ -3914,7 +3914,7 @@ _fbu_ + _f_ λ ≤φ _f RhFyt_
 
 **TCVN 11823 - 6:2017**
 
-## _10.3.2.3 B�n cánh ch�u kéo ho�c nén đư�c gi�ng liên t�c_
+##### 10.3.2.3 Bản cánh chịu kéo hoặc nén được giằng liên tục
 
 Trong các giai đoạn thi công, ứng suất bản cánh phải thỏa mãn điều kiện sau:
 
@@ -3922,7 +3922,7 @@ _fbu_ ≤φ _f Rh Fyf_ (103)
 
 Với mặt cắt không liên hợp có bản bụng mảnh, bản cánh chịu nén phải thỏa mãn điều kiện theo Phương trình 101.
 
-## _10.3.2.4 B�n bê tông_
+##### 10.3.2.4 Bản bê tông
 
 Ứng suất kéo dọc trục trong bản bê tông liên hợp do tải trọng tính toán không được vượt quá  φfr trong tất cả các giai đoạn thi công, trừ khi bố trí cốt thép dọc, theo Điều 10.1.7. Ứng suất trong bản bê tông phải xác định theo Điều 10.1.1.1.4,  φ và fr được lấy theo Điều 10.1.7.
 
@@ -3943,13 +3943,13 @@ Vcr =  sức kháng cắt-chảy hoặc sức kháng cắt oằn xác định th
 
 #### 10.3.4 Lắp đặt bản mặt cầu
 
-## _10.3.4.1 T�ng quát_
+##### 10.3.4.1 Tổng quát
 
 Mặt cắt liên hợp vào giai đoạn kết cấu hoàn thành chịu uốn dương, nhưng không liên hợp trong quá trình thi công, phải kiểm tra uốn theo các quy định của Điều 10.3.2 trong suốt các giai đoạn lắp đặt bản mặt cầu.
 
 Chỉ được dùng các đặc trưng hình học, chiều dài giằng và ứng suất của mặt cắt thép để tính sức kháng uốn danh định. Phải xem xét sự thay đổi của tải trọng, độ cứng và liên kết trong suốt các giai đọan lắp đặt bản mặt cầu. Phải xét đến các hiệu ứng lực của giá đỡ phần hẫng của bản mặt cầu lên dầm ngoài.
 
-## _10.3.4.2 Đ� gia tăng chuy�n v� t�ng th� c a phi�n d�m I m�nh_
+##### 10.3.4.2 Độ gia tăng chuyển vị tổng thể c a phiến dầm I mảnh
 
 106
 
@@ -4021,7 +4021,7 @@ Phải theo các quy định của Điều 5.2.6, Phần 2 bộ tiêu chuẩn n�
 
 #### 10.4.2 Biến dạng không hồi phục
 
-## _10.4.2.1 T�ng quát_
+##### 10.4.2.1 Tổng quát
 
 Để kiểm tra theo qui định của Điều này, phải áp dụng tổ hợp tải trọng Sử dụng II qui định trong Bảng 3 Phần 3 bộ tiêu chuẩn này.
 
@@ -4043,7 +4043,7 @@ Có thể sử dụng các phương pháp sau để tính ứng suất trong k�
 
 **TCVN 11823 - 6:2017**
 
-## _10.4.2.2 Bi�n d�ng do u�n_
+##### 10.4.2.2 Biến d�ng do uốn
 
 Để ngăn ngừa các biến dạng không hồi phục do hoạt tải gây ra, các bản cánh phải thỏa mãn yêu cầu sau.
 
@@ -4126,11 +4126,11 @@ Theo yêu cầu của Điều này, phải áp dụng tổ hợp tải trọng c
 
 #### 10.6.2  Các điều kiện kháng uốn của mặt cắt
 
-## _10.6.2.1  T�ng quát_
+##### 10.6.2.1  Tổng quát
 
 Nếu bản cánh chịu kéo có lỗ khoét tại vị trí đang xét thì bản cánh chịu kéo phải thỏa mãn các qui định của Điều 10.1.8.
 
-## _10.6.2.2  M�t c�t liên h�p ch�u u�n dư�ng_
+##### 10.6.2.2  Mặt cắt liên hợp chịu uốn dương
 
 Phải xét các mặt cắt liên hợp của các dâm thép đặt theo đường dây cung liên tục hoặc dầm thép cong trong cầu cong như các mặt cắt không đặc chắc và kiểm tra theo các yêu cầu của Điều 10.7.2.
 
@@ -4153,7 +4153,7 @@ Mặt cắt đặc chắc phải thỏa mãn các qui định của Điều 10.7
 
 Mặt cắt đặc chắc và không đặc chắc phải thỏa mãn các qui định về tính dẻo của Điều 10.7.3.
 
-## _10.6.2.3  M�t c�t không liên h�p ch�u mô men  âm và m�t c�t không liên h�p_
+##### 10.6.2.3  Mặt cắt không liên hợp chịu mô men  âm và mặt cắt không liên hợp
 
 Các mặt cắt liên hợp của các dâm thép đặt theo đường dây cung liên tục hoặc dầm thép cong trong cầu cong liên hợp phải thỏa mãn theo các qui định của Điều 10.8.
 
@@ -4203,7 +4203,7 @@ Phải áp dụng các quy định của Điều 10.10.4.
 
 #### 10.7.1  Mặt cắt đặc chắc
 
-## _10.7.1.1  T�ng quát_
+##### 10.7.1.1  Tổng quát
 
 Ở trạng thái giới hạn cường độ, sức kháng uốn của mặt cắt phải thỏa mãn điều kiện:
 
@@ -4230,7 +4230,7 @@ Trong đó:
 
 - (N-mm) Sxt _=_ mô đun mặt cắt đàn hồi xung quang trục chính mặt cắt đối với bản cánh chịu kéo: Myt/Fyt(mm<sup>3</sup> )
 
-**_10.7.1.2  S�c kháng u�n danh đ�nh_**
+**_10.7.1.2  Sức kháng uốn danh định_**
 
 Sức kháng uốn danh định của mặt cắt phải được lấy bằng:
 
@@ -4271,7 +4271,7 @@ và:
 
 #### 10.7.2  Mặt cắt không đặc chắc
 
-## _10.7.2.1  T�ng quát_
+##### 10.7.2.1  Tổng quát
 
 Bản cánh chịu nén ở trạng thái giới hạn cường độ phải thỏa mãn điều kiện:
 
@@ -4301,7 +4301,7 @@ Trong đó:
 
 ứng suất nén cực đại trong bản bê tông ở trạng thái giới hạn cường độ, xác định theo Điều 10.1.1.1.4, không được vượt quá 0,6f<sup>’</sup> c<sup>.</sup>
 
-## _10.7.2.2  S�c kháng u�n danh đ�nh_
+##### 10.7.2.2  Sức kháng uốn danh định
 
 Sức kháng uốn danh định của bản cánh chịu nén được tính như sau:
 
@@ -4344,7 +4344,7 @@ Dt = tổng chiều cao mặt cắt liên hợp (mm)
 
 #### 10.8.1 Tổng quát
 
-## _10.8.1.1 B�n cánh ch�u nén có gi�ng gián đo�n_
+##### 10.8.1.1 Bản cánh chịu nén có giằng gián đo�n
 
 Ở trạng thái giới hạn cường độ, ứng suất bản cánh phải đạt được điều kiện sau:
 
@@ -4359,7 +4359,7 @@ Trong đó:
 
 - Fnc = sức kháng uốn danh định của bản cánh chịu kéo xác định theo Điều 10.8.2 (MPa)
 
-## _10.8.1.2  B�n cánh ch�u kéo có gi�ng gián đo�n_
+##### 10.8.1.2  Bản cánh chịu kéo có giằng gián đo�n
 
 Ở trạng thái giới hạn cường độ, ứng suất bản cánh phải được thỏa mãn điều kiện sau:
 
@@ -4370,7 +4370,7 @@ Trong đó:
 
 Fnt = sức kháng uốn danh định của bản cánh xác định theo Điều 10.8.3 (MPa)
 
-## _10.8.1.3 B�n cánh ch�u kéo ho�c nén có gi�ng liên t�c_
+##### 10.8.1.3 Bản cánh chịu kéo hoặc nén có giằng liên tục
 
 Ở trạng thái giới hạn cường độ, ứng suất bản cánh phải được thỏa mãn điều kiện sau:
 
@@ -4379,11 +4379,11 @@ fbu ≤φ f RhFyf (127)<br><!-- End of picture text -->
 
 #### 10.8.2 Sức kháng uốn của bản cánh chịu nén
 
-## _10.8.2.1 T�ng quát_
+##### 10.8.2.1 Tổng quát
 
 Phải kiểm tra điều kiện ổn định cục bộ và ổn định xoắn ngang theo Phương trình 125 với việc dùng giá trị Fnc thích hợp cho từng trường hợp như qui định ở Điều 10.8.2.2 và Điều 10.8.2.3.
 
-## _10.8.2.2  S�c kháng �n đ�nh c�c b�_
+##### 10.8.2.2  Sức kháng ổn định cục bộ
 
 Sức kháng oằn cục bộ của bản cánh chịu nén được xác định như sau:
 
@@ -4421,7 +4421,7 @@ Fyr  = ứng suất trong bản cánh chịu nén ngay khi bắt đầu xuất h
 
 Rb  =  Hệ số phân tán tải trọng bản bụng xác định như qui định ở Điều 10.1.10.2 Rh  = Hệ số lai như qui định ở Điều 10.1.10.1
 
-## _10.8.2.3 S�c kháng �n đ�nh xo�n ngang_
+##### 10.8.2.3 Sức kháng ổn định xoắn ngang
 
 Sức kháng chịu ổn định xoắn ngang của bản cánh chịu nén có dạng hình lăng trụ trong phạm vi các chiều dài vùng không có giằng, được xác định như sau :
 
@@ -4586,11 +4586,11 @@ Vn = sức kháng cắt danh định (N)
 
 #### 10.9.3 Sức kháng danh định của các bản bụng được tăng cứng
 
-## _10.9.3.1 T�ng quát_
+##### 10.9.3.1 Tổng quát
 
 Sức kháng cắt danh định của các khoang phía trong của bản bụng được tăng cứng bằng sườn ngang hoặc cả sườn ngang và sườn dọc phải được lấy bằng sức kháng cắt theo cường độ chảy hoặc tổng của sức kháng ổn định chịu cắt và sức kháng cắt sau mất ổn định oằn do sự làm việc của vùng chịu kéo  như quy định trong các Điều 10.9.3.2 . Sức kháng cắt danh định của các khoang biên  (đầu dầm) của bản bụng được tăng cứng ngang hoặc cả ngang và dọc phải lấy bằng sức kháng cắt theo cường độ chảy hoặc sức kháng ổn định chịu cắt như quy định trong các Điều 10.9.3.3. Tổng chiều cao bản bụng, D, phải được sử dụng khi xác định sức kháng cắt danh định của các khoang bản bụng có các sườn tăng cứng dọc. Phải lấy lực cắt lớn nhất trong khoang để  tính các sườn tăng cứng  ngang và bố trí khoảng cách giữa chúng. Các sườn tăng cứng phải thỏa mãn các yêu cầu quy định trong Điều 10.11.
 
-## _10.9.3.2  Các khoang phía trong c a b�ng d�m_
+##### 10.9.3.2  Các khoang phía trong c a bụng dầm
 
 Sức kháng cắt danh định của khoang bụng phía trong phải tính theo các quy định của Điều 10.9.1, và với mặt cắt trong phạm vi khoang phải có cấu tạo thỏa mãn:
 
@@ -4634,7 +4634,7 @@ Nếu khác điều kiện trên, sức kháng cắt danh định phải đượ
 <!-- Start of picture text -->
  <br> <br> 0 , 87 ( 1− C ) <br>Vn = V p  C + 2  (155)<br> 1+  d 0  + d 0 <br>  D  D <br><!-- End of picture text -->
 
-**_10.9.3.3  Khoang biên c a b�n b�ng (Khoang đ�u d�m)_**
+**_10.9.3.3  Khoang biên c a bản bụng (Khoang đầu dầm)_**
 
 Sức kháng cắt danh định của khoang bụng biên được tính như sau:
 
@@ -4676,7 +4676,7 @@ Trong các mặt cắt liên hợp, phải bố trí các neo thép hình U ho�
 
 Ở các cầu liên hợp liên tục cong phải làm bố trí neo chống cắt dọc trên toàn chiều dài dầm.
 
-## _10.10.1.1 Các ki�u neo_
+##### 10.10.1.1 Các kiểu neo
 
 Phải thiết kế các neo thép hình U và neo đinh chống cắt theo các quy định của Điều này.
 
@@ -4686,7 +4686,7 @@ Tỷ lệ của chiều cao với đường kính của neo đinh chịu cắt k
 
 Các neo thép hình U chống cắt phải có các đường hàn góc không nhỏ hơn 5 mm đặt dọc theo lưng và cánh của thép U.
 
-## _10.10.1.2 Bư�c neo_
+##### 10.10.1.2 Bước neo
 
 Bước của các neo chống cắt phải được xác định để thỏa mãn điều kiện chịu lực ở trạng thái giới hạn mỏi theo quy định trong Điều 10.10.2 và 10.10.3. Số lượng của các neo chống cắt không được nhỏ hơn số lượng yêu cầu để thỏa mãn điều kiện chịu lực ở trạng thái giới hạn cường độ theo  quy định trong Điều 10.10.4.
 
@@ -4750,7 +4750,7 @@ Bước từ tim đến tim của các neo chống cắt không được vượt
 
 **TCVN 11823 - 6:2017**
 
-## _10.10.1.3 Kho�ng cách ngang_
+##### 10.10.1.3 Khoảng cách ngang
 
 Các neo đinh chống cắt phải được đặt theo chiều ngang, trên mặt bản cánh trên của tiết diện thép và có thể bố trí theo khoảng cách với cự ly đều hoặc thay đổi.
 
@@ -4758,11 +4758,11 @@ Cự ly từ tim đến tim neo đinh theo chiều vuông góc với trục dọ
 
 Khoảng cách tịnh giữa mép của bản cánh trên và mép của neo chống cắt gần nhất không được nhỏ hơn 25 mm.
 
-## _10.10.1.4 L�p bê tông ph neo và chi!u sâu ng"m neo trong bê tông_
+##### 10.10.1.4 Lớp bê tông ph neo và chi!u sâu ng"m neo trong bê tông
 
 Chiều cao tịnh của lớp bê tông phủ ở trên các đỉnh của các neo chống cắt không được nhỏ hơn 50 mm. Các neo chống cắt cần được chôn sâu ít nhất 50 mm vào trong bản bê tông mặt cầu.
 
-## _10.10.2 S�c kháng m�i_
+#### 10.10.2 Sức kháng mỏi
 
 Sức kháng mỏi của neo chống cắt riêng lẻ, Z, phải được lấy như sau:
 
@@ -4843,7 +4843,7 @@ Các neo chống cắt bổ sung phải được đặt trong phạm vi khoảng
 
 #### 10.10.4 Trạng thái giới hạn cường độ
 
-## _10.10.4.1 T�ng quát_
+##### 10.10.4.1 Tổng quát
 
 Sức kháng tính toán của các neo chống cắt đơn Qr phải được lấy như sau ở trạng thái giới hạn cường độ:
 
@@ -4867,7 +4867,7 @@ trong đó:
 
 Qr _=_ sức kháng cắt tính toán của một neo xác định theo Phương trình 170 (N)
 
-## _10.10.4.2 L�c c�t danh đ�nh_
+##### 10.10.4.2 Lực cắt danh định
 
 Với các nhịp giản đơn và nhịp liên tục không liên hợp trong vùng chịu mô men âm ở giai đoạn khai thác cầu, tổng lực cắt danh định, P, trong phạm vi từ điểm có mô men dương lớn nhất do hoạt tải có xung kích  đến điểm có mô men bằng không kề đó phải lấy bằng:
 
@@ -4940,7 +4940,7 @@ Trong đó:
 
 - R _=_ bán kính cong nhỏ nhất của dầm trong toàn chiều dài, Ln (mm) Với các nhịp thẳng và đoạn dầm thẳng, FT có thể lấy bằng không.
 
-## _10.10.4.3 S�c kháng c�t danh đ�nh_
+##### 10.10.4.3 Sức kháng cắt danh định
 
 Sức kháng cắt danh định của một neo đinh chịu cắt được ngàm trong bản bê tông phải được lấy như sau:
 
@@ -4988,7 +4988,7 @@ Qn =  0,3 ( t f + 0,5t w ) L c f' c E c (182)<br><!-- End of picture text -->
 
 #### 10.11.1 Sườn tăng cứng ngang
 
-## _10.11.1.1 T�ng quát_
+##### 10.11.1.1 Tổng quát
 
 Các sườn tăng cứng ngang là các thép bản hoặc thép góc được hàn hoặc liên kết bằng bulông vào  một hoặc cả hai bên của bản bụng.
 
@@ -5000,7 +5000,7 @@ Khoảng cách giữa đầu của mối hàn sườn tăng cứng vào bản b�
 
 Phải bố trí các sườn tăng cứng ngang với cự ly không lớn quá 1,5D trong các khoang bản bụng có sườn tăng cứng dọc.
 
-## _10.11.1.2 Chi!u r�ng nhô ra c a sư�n_
+##### 10.11.1.2 Chi!u rộng nhô ra c a sườn
 
 Chiều rộng, bt, của phần nhô ra của mỗi sườn tăng cứng phải thỏa mãn:
 
@@ -5026,7 +5026,7 @@ bf = với mặt cắt chữ I, toàn bộ bề rộng cánh chịu nén chỗ r
 
 tp = chiều dày của phần sườn nhô ra (mm)
 
-## _10.11.1.3  Mômen quán tính_
+##### 10.11.1.3  Mômen quán tính
 
 Với sườn tăng cứng ngang kề với các khoang bản bụng không chịu  tác động của trườngkéo- chéo  sau  mất ổn định oằn, mô men quán tính của sườn tăng cứng ngang phải lấy bằng giá trị nhỏ hơn trong các giới hạn sau:
 
@@ -5035,7 +5035,7 @@ Với sườn tăng cứng ngang kề với các khoang bản bụng không ch�
 Và
 
 <!-- Start of picture text -->
-It ≥ It2                                                                                                                       (186)<br>đó: ó:<br>3<br>It 1 = btwJ (187)<br>1.5<br>It 2 = D 4 ρ t 1.3   F y w                                                                                                 (188)<br>40  E <br>� J = ( d 2/ , D 5 )2 − 0,2 ≥ 5,0 (189)<br>0 , 31 E<br>Fcrs =  b t 2 ≤ Fys (190)<br>  t  <br> p <br><!-- End of picture text -->
+It ≥ It2                                                                                                                       (186)<br>đó: ó:<br>3<br>It 1 = btwJ (187)<br>1.5<br>It 2 = D 4 ρ t 1.3   F y w                                                                                                 (188)<br>40  E <br>ở J = ( d 2/ , D 5 )2 − 0,2 ≥ 5,0 (189)<br>0 , 31 E<br>Fcrs =  b t 2 ≤ Fys (190)<br>  t  <br> p <br><!-- End of picture text -->
 
 Trong đó: ó:
 
@@ -5130,9 +5130,9 @@ trong đó:
 
 _Tác động trường- kéo- chéo_ là nói về khả năng bản bụng của dầm có thể chịu thêm lực cắt sau khi bản bụng bị oằn
 
-## _10.11.2 Sư�n tăng c�ng � v� trí g�i_
+#### 10.11.2 Sườn tăng cứng ở vị trí gối
 
-## _10.11.2.1 T�ng quát_
+##### 10.11.2.1 Tổng quát
 
 Các sườn tăng cứng gối phải được bố trí tại bản bụng của các dầm tổ hợp ở tất cả các vị trí gối. Ở vị trí gối trên thép hình cán hoặc các vị trí khác trên dầm mặt cắt tổ hợp hoặc các thép hình cán chịu lực tập trung, khi tải trọng không truyền qua bản mặt cầu hoặc hệ bản mặt cầu, phải sử dụng các sườn tăng cứng gối hoặc bản bụng phải thỏa mãn các yêu cầu của Điều D5 Phụ lục D.
 
@@ -5142,7 +5142,7 @@ Các sườn tăng cứng phải kéo dài trên toàn bộ chiều cao của b�
 
 Mỗi sườn tăng cứng phải được mài để lắp tựa khít đỡ bản cánh thông qua đó nó nhận được tải trọng, hoặc được gắn vào bản cánh đó bằng đường hàn rãnh ngấu hoàn toàn.
 
-## _10.11.2.2 Chi!u r�ng nhô ra c a sư�n_
+##### 10.11.2.2 Chi!u rộng nhô ra c a sườn
 
 Chiều rộng, bt, của mỗi phần nhô ra của sườn tăng cứng phải thỏa mãn
 
@@ -5163,7 +5163,7 @@ E<br>b t ≤ 0,48t p F (196)<br>ys<br><!-- End of picture text -->
 
 - Fys = cường độ chảy nhỏ nhất quy định của sườn tăng cứng  (MPa)
 
-## _10.11.2.3 S�c kháng t�a c a sư�n tăng c�ng g�i_
+##### 10.11.2.3 Sức kháng tựa c a sườn tăng cứng gối
 
 Sức kháng tựa tính toán cho sườn tăng cứng gối được lắp khít, phải được tính như sau:
 
@@ -5181,13 +5181,13 @@ Trong đó:
 
 - Fys = cường độ chảy nhỏ nhất quy định của sườn tăng cứng (MPa)
 
-## _10.11.2.4 S�c kháng d�c tr�c c a các sư�n tăng c�ng g�i_
+##### 10.11.2.4 Sức kháng dọc trục c a các sườn tăng cứng gối
 
-## _10.11.2.4.1 Tổng quát_
+###### 10.11.2.4.1 Tổng quát
 
 Sức kháng tính toán dọc trục, Pr, phải được xác định theo quy định của Điều 9.2.1 sử dụng cường độ chảy nhỏ nhất quy định của sườn tăng cứng Fy. Bán kính quán tính phải được tính đối với giữa chiều dày của bản bụng và chiều dài có hiệu phải bằng 0,75D, trong đó D là chiều cao của bản bụng.
 
-## _10.11.2.4.2 Mặt cắt có hiệu_
+###### 10.11.2.4.2 Mặt cắt có hiệu
 
 Đối với các sườn tăng cứng được bắt bulông vào bản bụng, mặt cắt cột có hiệu chỉ tính bao gồm các chi tiết của sườn tăng cứng.
 
@@ -5207,7 +5207,7 @@ Dải của bản bụng không được tính vào trong mặt cắt có hiệu
 
 #### 10.11.3 Các sườn tăng cứng dọc
 
-## _10.11.3.1 T�ng quát_
+##### 10.11.3.1 Tổng quát
 
 Khi  có yêu cầu, các sườn tăng cứng dọc nên gồm thép bản hàn vào một phía của bản bụng, hoặc thép góc được bắt bu lông vào bản bụng. Sườn tăng cứng dọc phải đặt tại vị trí vuông góc với bản bụng sao cho thỏa mãn Phương trình 101 khi kiểm tra khả năng thi công, phải thỏa mãn Phương trình 111 ở trạng thái giới hạn sử dụng, và phải thỏa mãn tất cả các yêu cầu thiết kế tương ứng ở trạng thái giới hạn cường độ.
 
@@ -5222,7 +5222,7 @@ trong đó:
 
 φf **=** hệ số sức kháng uốn theo Điều 5.4.2 Fys = Cường độ chảy nhỏ nhất quy định của sườn tăng cường (MPa) Rh = hệ số lai xác định theo Điều 10.1.10.1
 
-## _10.11.3.2  Chi!u r�ng ph�n nhô ra c a sư�n tăng c�ng d�c_
+##### 10.11.3.2  Chi!u rộng phần nhô ra c a sườn tăng cứng dọc
 
 Chiều rộng phần nhô ra, bt, của sườn tăng cứng phải thỏa mãn:
 
@@ -5233,7 +5233,7 @@ E<br>b λ ≤ 0,48t s (200)<br>F<br>ys<br><!-- End of picture text -->
 
 ts = chiều dày của sườn tăng cứng  (mm)
 
-## _10.11.3.3 Mômen quán tính và bán kính quán tính_
+##### 10.11.3.3 Mômen quán tính và bán kính quán tính
 
 Độ cứng của các sườn tăng cứng dọc phải đảm bảo điều kiện:
 
@@ -5309,7 +5309,7 @@ Các bản táp có thể rộng hơn hoặc hẹp hơn bản cánh mà chúng �
 
 #### 10.12.2 Các yêu cầu về đầu nối bản táp
 
-## _10.12.2.1 T�ng quát_
+##### 10.12.2.1 Tổng quát
 
 Điểm dừng đầu nối tính toán lý thuyết của bản táp phải được xác định tại vị trí mặt cắt mà mômen, Mu, hoặc ứng suất uốn, fbu, do các tải trọng tính toán bằng sức kháng uốn tính toán của bản cánh. Bản táp phải được kéo dài đủ xa quá điểm dừng tính toán để cho:
 
@@ -5319,13 +5319,13 @@ Các bản táp có thể rộng hơn hoặc hẹp hơn bản cánh mà chúng �
 
 Chiều rộng ở các đầu của các bản táp vuốt thon không được nhỏ hơn 75 mm.
 
-## _10.12.2.2  Các yêu c�u v! đ�u n�i b�n táp_
+##### 10.12.2.2  Các yêu cầu v! đầu nối bản táp
 
 Các mối hàn liên kết bản táp vào bản cánh ở giữa các điểm dừng tính toán và đầu bản táp thực tế phải đầy đủ để phát triển lực tính toán trong bản táp  tại điểm dừng tính toán.
 
 Ở chỗ nào các bản táp rộng hơn bản cánh, các mối hàn không được bao quanh các đầu của bản táp.
 
-## _10.12.2.3 Các đ�u b�n táp n�i bulông_
+##### 10.12.2.3 Các đầu bản táp nối bulông
 
 Các bulông trong các mối nối ma sát của bản táp vào bản cánh trong phạm vi giữa các điểm dừng  tính toán và đầu bản táp thực tế phải đầy đủ để chịu lực do các tải trọng tính toán trong bản táp tại điểm dừng lý thuyết.
 
@@ -5432,11 +5432,11 @@ Các lỗ kiểm tra trong mặt cắt hộp nên đặt ở bản đáy hộp t
 
 #### 11.2.1 Các kích thước thành hộp
 
-## _11.2.1.1 T�ng quan_
+##### 11.2.1.1 Tổng quan
 
 Thành hộp có thể thẳng đứng hoặc xiên. Độ xiên của thành hộp với mặt phẳng vuông góc với đáy hộp không nên vượt quá 1/4. Trong trường hợp thành xiên, kích thước xiên của thành hộp phải được dùng để kiểm tra tất cả các yêu cầu thiết kế. Bản thành phải được nối vào chính giữa của bản cánh trên trong dầm lòng máng.
 
-## _11.2.1.2 Thành h�p không có sư�n tăng c�ng d�c_
+##### 11.2.1.2 Thành hộp không có sườn tăng cứng dọc
 
 Bản thành hộp phải thỏa mãn:
 
@@ -5445,7 +5445,7 @@ D<br>≤ 150 (208)<br>t w<br><!-- End of picture text -->
 
 Trong đó: D= chiều cao thành hộp tw = Chiều dày thành hộp
 
-## _11.2.1.3 Thành h�p có sư�n tăng cư�ng d�c_
+##### 11.2.1.3 Thành hộp có sườn tăng cường dọc
 
 Bản thành phải thỏa mãn:
 
@@ -5620,11 +5620,11 @@ Trừ khi cường độ và ổn định tương ứng của một kết cấu 
 
 #### 11.6.2 Yêu cầu cấu tạo mặt cắt chịu uốn
 
-## _11.6.2.1 T�ng quan_
+##### 11.6.2.1 Tổng quan
 
 Nếu có các lỗ trong bản cánh mặt hộp chịu kéo của mặt cắt đang xét, bản cánh chịu kéo phải thỏa mãn các yêu cầu của Điều 10.1.8.
 
-## _11.6.2.2 M�t c�t ch�u u�n dư�ng_
+##### 11.6.2.2 Mặt cắt chịu uốn dương
 
 Mặt cắt trong cầu dầm thép cong phải được xem là không đặc chắc và phải thỏa mãn các yêu cầu của Điều 11.7.2.
 
@@ -5652,7 +5652,7 @@ Mặt cắt đặc chắc phải thỏa mãn các yêu cầu của Điều 11.7.
 
 Mặt cắt đặc chắc và không đặc chắc phải thỏa mãn các yêu cầu về tính dẻo theo Điều 10.7.3.
 
-## _11.6.2.3 M�t c�t ch�u mô men u�n âm_
+##### 11.6.2.3 Mặt cắt chịu mô men uốn âm
 
 Phải áp dụng các quy định của Điều 11.8. Không áp dụng các quy định của Phụ lục A. Không được áp dụng phương pháp trong Phụ lục B khi xác định phân bố lại mô men âm ở đỉnh trụ trung gian của dầm liên tục do tải trọng tính toán.
 
@@ -5676,7 +5676,7 @@ Phải áp dụng các quy định của Điều 10.10.4. Cũng phải áp dụn
 
 #### 11.7.1 Mặt cắt đặc chắc
 
-## _11.7.1.1 T�ng quát_
+##### 11.7.1.1 Tổng quát
 
 Ở trạng thái giới hạn cường độ, mặt cắt phải thỏa mãn điều kiện:
 
@@ -5688,13 +5688,13 @@ Trong đó:
 
 - Mn **=** sức kháng uốn danh định của mặt cắt theo Điều 11.7.1.2 (N-mm) Mu **=** mô men uốn quanh trục chính của mặt cắt do tải trọng tính toán tại mặt cắt đang xét (N-mm)
 
-## _11.7.1.2 S�c kháng u�n danh đ�nh_
+##### 11.7.1.2 Sức kháng uốn danh định
 
 Sức kháng uốn danh định của mặt cắt phải xác định theo Điều 10.7.1.2, trừ các nhịp liên tục, sức kháng uốn danh định luôn luôn bị giới hạn bởi Phương trình.119.
 
 #### 11.7.2 Mặt cắt không đặc chắc
 
-## _11.7.2.1 T�ng quát_
+##### 11.7.2.1 Tổng quát
 
 Ở trạng thái giới hạn cường độ, bản cánh chịu nén phải thỏa mãn:
 
@@ -5731,7 +5731,7 @@ Fnt **=** sức kháng uốn danh định của bản cánh chịu kéo xác đ�
 
 Ứng suất nén dọc lớn nhất trong bản bê tông ở trạng thái giới hạn cường độ, xác định theo Điều 10.1.1.1.4, không được vượt quá 0,6fc’.
 
-## _11.7.2.2 S�c kháng u�n danh đ�nh_
+##### 11.7.2.2 Sức kháng uốn danh định
 
 Sức kháng uốn danh định của bản cánh chịu nén trong mặt cắt hình chậu được tính bằng:
 
@@ -5787,7 +5787,7 @@ T<br>=        (228)<br>2 Ao t ft<br><!-- End of picture text -->
 
 #### 11.8.1 Tổng quát
 
-## _11.8.1.1 B�n cánh h�p ch�u nén_
+##### 11.8.1.1 Bản cánh hộp chịu nén
 
 Bản cánh hộp chịu nén phải thỏa mãn các yêu cầu sau ở trạng thái giới hạn cường độ:
 
@@ -5802,7 +5802,7 @@ Trong đó:
 
 - Fnc **=** sức kháng uốn danh định của bản cánh xác định theo Điều 11.8.2 (MPa)
 
-## _11.8.1.2 B�n cánh gi�ng liên t�c ch�u kéo_
+##### 11.8.1.2 Bản cánh giằng liên tục chịu kéo
 
 Phải thỏa mãn các yêu cầu sau ở trạng thái giới hạn cường độ:
 
@@ -5815,11 +5815,11 @@ Fnt **=** sức kháng uốn danh định của bản cánh xác định theo Đ
 
 #### 11.8.2 Sức kháng uốn của bản cánh hộp chịu nén
 
-## _11.8.2.1 T�ng quát_
+##### 11.8.2.1 Tổng quát
 
 Sức kháng uốn danh định của bản cánh hộp chịu nén không có sườn tăng cứng dọc được xác định theo Điều 11.8.2.2. Sức kháng uốn danh định của bản cánh hộp chịu nén có sườn tăng cứng dọc được xác định theo Điều 11.8.2.3
 
-## _11.8.2.2 B�n cánh m�t h�p không có sư�n tăng c�ng_
+##### 11.8.2.2 Bản cánh mặt hộp không có sườn tăng cứng
 
 Sức kháng uốn danh định của bản cánh chịu nén, Fnc, được xác định như sau:
 
@@ -5907,7 +5907,7 @@ Trong đó
 
 - = Nội lực xoắn do tải trọng tính toán (N-mm)
 
-## _11.8.2.3 B�n cánh m�t h�p có sư�n tăng c�ng d�c_
+##### 11.8.2.3 Bản cánh mặt hộp có sườn tăng cứng dọc
 
 Sức kháng uốn danh định của bản cánh mặt hộp chịu nén phải được tính như sức kháng uốn danh định của bản cánh mặt hộp chịu nén không có sườn tăng cứng dọc được xác định theo Điều 11.8.2.2,với các thay thế sau đây:
 
@@ -6091,7 +6091,7 @@ Phải áp dụng các quy định của Điều này cho các cấu kiện:
 
 #### 12.1.2 Trạng thái giới hạn cường độ
 
-## _12.1.2.1 U�n_
+##### 12.1.2.1 Uốn
 
 Sức kháng uốn tính toán, Mr, phải được tính như sau:
 
@@ -6106,13 +6106,13 @@ trong đó:
 
 Đường cong quan hệ tương tác P-M theo vật liệu của ống thép tròn nhồi bê tông (CFSTs) phải được xác định như qui định tại Điều 12.2.3.3
 
-## _12.1.2.2 T�i tr�ng d�c tr�c k�t h�p v�i u�n_
+##### 12.1.2.2 Tải trọng dọc trục kết hợp với uốn
 
 Phải áp dụng các quy định trong Điều 8.2.3 cho kéo dọc trục và uốn kết hợp, hoặc quy định trong Điều 9.2.2 cho nén dọc trục và uốn kết hợp.
 
-## _12.1.2.3 L�c c�t_
+##### 12.1.2.3 Lực cắt
 
-## _12.1.2.3.1 Tổng quát_
+###### 12.1.2.3.1 Tổng quát
 
 Sức kháng cắt tính toán, Vr, phải được tính như sau:
 
@@ -6125,11 +6125,11 @@ trong đó:
 
 φv = hệ số sức kháng đối với cắt quy định trong Điều 5.4.2 Với thân của thép T và các cánh thép hình I, H không liên hợp chịu lực quanh trục yếu, hệ số ổn định oằn chịu cắt, k, lấy bằng 1,2.
 
-## _12.1.2.3.2 cấu kiện thép mặt cắt rỗng hình vuông và hình chữ nhật HSS_
+###### 12.1.2.3.2 cấu kiện thép mặt cắt rỗng hình vuông và hình chữ nhật HSS
 
 Đối với mặt cắt cấu kiện thép mặt cắt rỗng hình vuông, chiều cao bản bụng, D, lấy bằng khoảng cách tịnh giữa hai bản cánh trừ đi các bán kính lượn góc phía trong và diện tích của cả hai bản bụng đều được tính tham gia chịu cắt.
 
-## _12.1.2.3.3 Thép ống hình tròn_
+###### 12.1.2.3.3 Thép ống hình tròn
 
 153
 
@@ -6169,7 +6169,7 @@ Trừ khi qui định ở đây, các quy định về oằn xoắn nằm ngang 
 
 #### 12.2.2 Các cấu kiện không liên hợp
 
-## _12.2.2.1 Các c�u ki�n hình I và H_
+##### 12.2.2.1 Các cấu kiện hình I và H
 
 Các quy định của Điều này áp dụng cho các cấu kiện hình I, H và các cấu kiện gồm hai thép hình  U liên kết với nhau bằng bản bụng.
 
@@ -6213,7 +6213,7 @@ trong đó:
 
 - Sy **=** mô đun mặt cắt đàn hồi quanh trục song song với bản bụng (mm<sup>3</sup> ) Zy **=** mô đun mặt cắt dẻo quanh trục song song với bản bụng (mm<sup>3</sup> )
 
-## _12.2.2.2 Các c�u ki�n hình h�p_
+##### 12.2.2.2 Các cấu kiện hình hộp
 
 Sức kháng uốn danh định của các cấu kiện có mặt cắt hình hộp đối xứng đôi, đồng nhất, chịu uốn quanh các trục của nó, phải được tính như sau:
 
@@ -6322,7 +6322,7 @@ D = khoảng cách tịnh giữa các bản cánh trừ đi bán kính góc lư�
 
 tw = chiều dày thiết kế của bản cánh thành hộp chịu nén lấy bằng 0,93 lần chiều dày cánh danh định đối với thép hình HSS tổ hợp hàn điện và bằng chiều dày  danh định đối với các trường hợp khác
 
-## _12.2.2.3 Các �ng tròn_
+##### 12.2.2.3 Các ống tròn
 
 Đối với thép ống tròn không liên hợp, kể cả thép mặt cắt rỗng tròn HSS, sức kháng uốn danh định lấy giá trị nhỏ hơn trong các giá trị tính theo giới hạn chảy hay tính theo điều kiện oằn cục bộ tương ứng. Tỷ lệ D/t của thép ống tròn dùng làm cấu kiện chịu uốn không được vượt quá 0.45E/Fy.
 
@@ -6347,7 +6347,7 @@ D 0 , 31 E<br>• Nếu ≤ , thì:<br>t F<br>y<br> <br> <br>0 , 021
 
 S = mô men tĩnh mặt cắt đàn hồi (mm<sup>3</sup> )
 
-## _12.2.2.4 Thép T và thép góc kép_
+##### 12.2.2.4 Thép T và thép góc kép
 
 Khi thép hình T và thép góc kép chịu tải trong mặt phẳng đối xứng, sức kháng uốn danh định lấy giá trị nhỏ nhất trong các giá trị tính theo giới hạn chảy, oằn do xoắn ngang, hoặc oằn cục bộ của các bộ phận.
 
@@ -6415,7 +6415,7 @@ bf = chiều rộng bản cánh (mm). Đối với thép góc kẹp đôi, bf l�
 
 Sxc = Mô men tĩnh mặt cắt đối với cánh chịu nén  (mm<sup>3</sup> ) tf   = chiều dày bản cánh (mm)
 
-## _12.2.2.5 Thép hình U_
+##### 12.2.2.5 Thép hình U
 
 Khi thép hình U chịu uốn quanh trục khỏe hay trục x, sức kháng uốn danh định của nó sẽ lấy theo giá trị nhỏ hơn giữa các giá trị xác định theo giới hạn chảy hoặc theo điều kiện oằn do xoắn ngang, khi thích hợp.
 
@@ -6471,11 +6471,11 @@ D = chiều cao bản bụng (mm)
 
 tw = chiều dày bản bụng (mm)
 
-## _12.2.2.6 Thép góc đ�n_
+##### 12.2.2.6 Thép góc đơn
 
 Không dùng thép góc đơn làm cấu kiện chịu uốn thuần túy. Các thép góc đơn chịu lực nén dọc trục kết hợp uốn có thể được thiết kế theo các qui định của Điều  9.4.4
 
-## _12.2.2.7 Thép thanh m�t c�t ch# nh"t và thép tròn đ�c_
+##### 12.2.2.7 Thép thanh mặt cắt ch# nh"t và thép tròn đặc
 
 Sức kháng uốn danh định của các thép thanh mặt cắt chữ nhật hoặc thép tròn đặc phải lấy theo giá trị nhỏ hơn giữa các giá trị xác định theo giới hạn chảy hay theo điều kiện oằn do xoắn ngang, khi thích hợp. Theo điều kiện chảy, sức kháng uốn danh định phải được xác định như sau:
 
@@ -6513,7 +6513,7 @@ Các thép thanh mặt cắt chữ nhật chịu uốn quanh trục phụ của 
 
 #### 12.2.3 Các kết cấu liên hợp
 
-## _12.2.3.1 Các thép hình đư�c b�c bê tông_
+##### 12.2.3.1 Các thép hình được bọc bê tông
 
 Đối với các cấu kiện thép hình bọc bê tông thỏa mãn các quy định của Điều 9.5.2.3, sức kháng uốn danh định của các thép hình bọc bê tông chịu uốn không nén, phải lấy theo trị số nhỏ hơn của:
 
@@ -6552,7 +6552,7 @@ Mn phải xác định bằng nội suy tuyến tính giữa trị số Mn cho b
 
 - Fyr = cường độ chảy nhỏ nhất quy định của cốt thép dọc (MPa)
 
-## _12.2.3.2 Các �ng thép nh�i bê tông_
+##### 12.2.3.2 Các ống thép nhồi bê tông
 
 Sức kháng uốn danh định của các ống thép nhồi bê tông trong lòng mà thỏa mãn các qui định trong Điều 9.5.2, có thể được xác định như sau:
 
@@ -6680,7 +6680,7 @@ trong đó:
 
 #### 12.3.2 Các ống  thép nhồi bê tông
 
-## _12.3.2.1 Các �ng hình ch# nh"t_
+##### 12.3.2.1 Các ống hình ch# nh"t
 
 Sức kháng cắt danh định có thể tính như sau:
 
@@ -6693,7 +6693,7 @@ trong đó:
 
 - tw =    chiều dày của ống (mm)
 
-## _12.3.2.2 Các �ng tròn_
+##### 12.3.2.2 Các ống tròn
 
 Sức kháng cắt danh định có thể tính bằng:
 
@@ -6739,7 +6739,7 @@ Các chi tiết bằng thép bắt bulông có thể được tráng phủ hoặ
 
 Các mối nối bulông cường độ cao phải được qui định rõ là liên kết ma sát hoặc liên kết ép tựa. Đối với các liên kết ma sát, trị số ma sát phải phù hợp với điều kiện quy định của các bề mặt được tạo nhám theo quy định trong Điều 13.2.8. Tất cả vật liệu trong phạm vi ép chặt của bulông phải bằng thép.
 
-## _13.2.1.1 Các liên k�t bu lông ma sát_
+##### 13.2.1.1 Các liên kết bu lông ma sát
 
 Các mối nối chịu sự đổi dấu của ứng suất, các tải trọng xung kích mạnh, dao động đáng kể hoặc ở chỗ mà ứng suất và ứng biến do sự trượt mối ghép có hại đến khả năng sử dụng được của kết cấu, thì  phải được chỉ định dùng liên kết bu lông ma sát. Các liên kết đó bao gồm:
 
@@ -6769,7 +6769,7 @@ Các mối nối chịu sự đổi dấu của ứng suất, các tải trọng
 
 Các liên kết khống chế làm việc theo trượt phải có cấu tạo hợp lý để ngăn bị trượt dưới tổ hợp tải trọng sử dụng II, quy định trong Bảng 3 Phần 3 bộ tiêu chuẩn này và  cấu tạo đủ sức kháng ép tựa, cắt và kéo ở các tổ hợp tải trọng trạng thái giới hạn cường độ. Phải áp dụng các quy định của Điều 13.2.2.
 
-## _13.2.1.2 Các liên k�t bu lông ch�u ép t�a_
+##### 13.2.1.2 Các liên kết bu lông chịu ép tựa
 
 Các liên kết ép tựa chỉ được phép sử dụng cho các mối nối chịu nén dọc trục, hoặc cho các mối nối trên các bộ phận hệ giằng ngang, và phải thoả mãn sức kháng tính toán, Rr, ở trạng thái giới hạn cường độ.
 
@@ -6830,11 +6830,11 @@ Tn  =   sức kháng danh định của bulông được tính như sau:
 
 #### 13.2.3 Bulông, đai ốc và vòng đệm
 
-## _13.2.3.1 Bulông và đai �c_
+##### 13.2.3.1 Bulông và đai ốc
 
 Phải áp dụng các quy định của Điều 4.3.
 
-## _13.2.3.2 Vòng đ�m_
+##### 13.2.3.2 Vòng đệm
 
 Vòng đệm sử dụng trong các liên kết bulông phải thỏa mãn các yêu cầu quy định ở Điều 4.3. Yêu cầu vòng đệm tôi cứng cho các liên kết bulông cường độ cao ở nơi mà:
 
@@ -6866,21 +6866,21 @@ Các thiết bị chỉ báo tải trọng không được đặt bên ngoài c�
 
 #### 13.2.4 Các lỗ
 
-## _13.2.4.1 Ki�u l�_
+##### 13.2.4.1 Kiểu lỗ
 
-## _13.2.4.1.1 Tổng quát_
+###### 13.2.4.1.1 Tổng quát
 
 Trừ khi có quy định khác, phải sử dụng các lỗ tiêu chuẩn trong các liên kết bulông cường độ cao.
 
-## _13.2.4.1.2 Các lỗ rộng quá cỡ_
+###### 13.2.4.1.2 Các lỗ rộng quá cỡ
 
 Các lỗ rộng quá cỡ có thể được sử dụng trong bất cứ lớp nào hoặc tất cả các lớp của các liên kết ma sát. Không được sử dụng các lỗ rộng quá cỡ trong các liên kết bu lông ép tựa.
 
-## _13.2.4.1.3 Các lỗ có dạng ô van ngắn_
+###### 13.2.4.1.3 Các lỗ có dạng ô van ngắn
 
 Các lỗ có dạng ô van ngắn ngắn có thể được sử dụng trong bất cứ lớp nào hoặc tất cả các lớp của các liên kết ma sát trượt hoặc kiểu ép tựa. Các lỗ dạng ô van có thể được sử dụng mà không chú ý đến phương của tải trọng trong các liên kết ma sát, nhưng chiều dài phải vuông góc với phương của tải trọng trong các liên kết bu lông chịu ép tựa.
 
-## _13.2.4.1.4 Các lỗ có dạng ô van dài_
+###### 13.2.4.1.4 Các lỗ có dạng ô van dài
 
 Các lỗ có dạng ô van dài có thể được sử dụng trong chỉ một lớp của hoặc liên kết ma sát hoặc kiểu ép tựa. Các lỗ có dạng ô van dài có thể được sử dụng mà không chú ý tới phương của tải trọng trong các liên kết ma sát, nhưng phải vuông góc với phương của tải trọng trong các liên kết bu lông chịu ép tựa.
 
@@ -6892,7 +6892,7 @@ Các lỗ có dạng ô van dài có thể được sử dụng trong chỉ mộ
 
 **TCVN 11823 - 6:2017**
 
-## _13.2.4.2 Kích thư�c_
+##### 13.2.4.2 Kích thước
 
 Kích thước của các lỗ không được vượt quá các trị số cho trong Bảng 13:
 
@@ -6938,9 +6938,9 @@ Các thép góc mà quy cách của nó không yêu cầu phải xác định b�
 
 #### 13.2.6 Khoảng cách của các bu lông
 
-## _13.2.6.1 Kho�ng cách t�nh và c� ly t�i thi�u_
+##### 13.2.6.1 Khoảng cách tịnh và cự ly tối thiểu
 
-Cự ly tim đến tim tối thiểu của bu lông với các lỗ tiêu chuẩn không được lấy nhỏ hơn ba lần đường kính bu lông. Khi dùng loại bu lông có lỗ quá cỡ hoặc các lỗ dạng ô van thì khoảng cách tịnh tối thiểu giữa các mép của các lỗ kề liền theo hướng truyền lực hay ngang với hướng lực không được lấy nhỏ hơn hai lần đường kính của bu lông. **_13.2.6.2 C� ly t�i đa c a các bu lông ch�ng th�m m�i n�i_**
+Cự ly tim đến tim tối thiểu của bu lông với các lỗ tiêu chuẩn không được lấy nhỏ hơn ba lần đường kính bu lông. Khi dùng loại bu lông có lỗ quá cỡ hoặc các lỗ dạng ô van thì khoảng cách tịnh tối thiểu giữa các mép của các lỗ kề liền theo hướng truyền lực hay ngang với hướng lực không được lấy nhỏ hơn hai lần đường kính của bu lông. **_13.2.6.2 Cự ly tối đa c a các bu lông chống thấm mối nối_**
 
 Để đảm bảo cách ẩm cho các mối nối, cự ly bu lông trên một tuyến tim đơn một hàng kề liền với mép ngoài cùng của bản táp ngoài hay thép hình phải thoả mãn:
 
@@ -6960,7 +6960,7 @@ trong đó:
 
 - g = khoảng cách giữa các bu lông (mm)
 
-## _13.2.6.3 C� ly t�i đa c a bu lông liên k�t - n�i ghép m�t c�t c�u ki�n t� h�p_
+##### 13.2.6.3 Cự ly tối đa c a bu lông liên kết - nối ghép mặt cắt cấu kiện tổ hợp
 
 Các bu lông- ghép được dùng trong các cấu kiện có mặt cắt ghép nối tổ hợp cơ khí mà mặt cắt ngang của nó có hai hay hơn hai tấm bản hoặc thép hình kẹp với nhau.
 
@@ -6981,17 +6981,17 @@ Cự ly giữa các bu lông trong các thanh chịu kéo không được vượ
 
 tổ hợp cơ khí không được vượt quá trị số nhỏ nhất giữa hai yêu cầu chống ẩm và ghép tổ hợp.
 
-## _13.2.6.4 C� ly t�i đa c a bu lông liên k�t -ghép t� h�p � đ�u mút c a c�u ki�n ch�u nén_
+##### 13.2.6.4 Cự ly tối đa c a bu lông liên kết -ghép tổ hợp ở đầu mút c a cấu kiện chịu nén
 
 Cự ly bu lông liên kết các bộ phận của cấu kiện chịu nén không được vượt quá bốn lần đường kính của bu lông trên một đoạn chiều dài bằng 1,5 lần bề rộng lớn nhất của cấu kiện. Bên ngoài phạm vi chiều dài này, Bước cự ly có thể được tăng dần trên một đoạn chiều dài bằng 1,5 lần chiều rộng tối đa của cấu kiện cho đến khi nào đạt được cự ly tối đa quy định trong Điều 13.2.6.3.
 
-**_13.2.6.5 C� ly � đ�u ngoài cùng c a chuôĩ hàng l� bu lông_**
+**_13.2.6.5 Cự ly ở đầu ngoài cùng c a chuôĩ hàng lỗ bu lông_**
 
 Cự ly đầu ngoài cùng của hàng lỗ bu lông với mọi loại lỗ được đo từ tâm bu lông không được nhỏ hơn khoảng cách đến mép quy định trong Bảng 14. Đối với lỗ ngoại cỡ hay các dạng ô van, cự ly tịnh tối thiểu đến mép không được nhỏ hơn đường kính bu lông.
 
 Khoảng cách ở đầu mút lớn nhất phải lấy bằng khoảng cách đến mép tối đa quy định trong Điều 13.2.6.6.
 
-## _13.2.6.6 Các kho�ng cách đ�n mép c�nh_
+##### 13.2.6.6 Các khoảng cách đến mép c�nh
 
 Khoảng cách đến mép tối thiểu theo quy định trong Bảng 14
 
@@ -7165,9 +7165,9 @@ trong đó:
 
 #### 13.2.10 Sức kháng kéo
 
-## _13.2.10.1 T�ng quát_
+##### 13.2.10.1 Tổng quát
 
-Các bulông cường độ cao chịu kéo dọc trục phải được căng đến lực quy định trong Bảng 15. Lực kéo căng trước trong bu lông được coi như lực do các tải trọng bên ngoài tính toán, cộng với bất kỳ lực kéo nào do tác động nhổ lên gây ra bởi sự biến dạng của các chi tiết liên kết theo quy định trong Điều 13.2.10.4. **_13.2.10.2 S�c kháng kéo danh đ�nh_**
+Các bulông cường độ cao chịu kéo dọc trục phải được căng đến lực quy định trong Bảng 15. Lực kéo căng trước trong bu lông được coi như lực do các tải trọng bên ngoài tính toán, cộng với bất kỳ lực kéo nào do tác động nhổ lên gây ra bởi sự biến dạng của các chi tiết liên kết theo quy định trong Điều 13.2.10.4. **_13.2.10.2 Sức kháng kéo danh định_**
 
 Sức kháng kéo danh định của bulông, Tn, độc lập với mọi lực xiết chặt ban đầu, phải tính như sau:
 
@@ -7178,7 +7178,7 @@ trong đó:
 
 Ab = diện tích của bulông tương ứng với đường kính danh định (mm<sup>2</sup> ) Fub = cường độ kéo nhỏ nhất quy định của bulông được quy định trong Điều 4.3 (MPa).
 
-## _13.2.10.3 S�c kháng m�i_
+##### 13.2.10.3 Sức kháng mỏi
 
 Khi các bulông cường độ cao làm việc kéo dọc trục chịu mỏi, biên độ ứng suất, Df, trong bulông, do hoạt tải mỏi thiết kế, cộng với tác động xung kích của tải trọng mỏi quy định trong Điều 6.1.4 Phần 3 bộ tiêu chuẩn này, cộng với lực kéo phát sinh do hiệu ứng cạy nắp mặt bích theo tác dụng lặp chu kỳ của tải trọng mỏi, phải thỏa mãn điều kiện tính theo Phương trình 1.
 
@@ -7186,7 +7186,7 @@ Khi tính biên độ ứng suất bulông, phải sử dụng giá trị đư�
 
 Các bulông thép cácbon thấp ASTM 307 không được sử dụng trong các liên kết chịu mỏi.
 
-## _13.2.10.4  L�c kéo do hi�u �ng c�y n�p m�t bích_
+##### 13.2.10.4  Lực kéo do hiệu ứng c�y nắp mặt bích
 
 Các bu lông thường xuyên chịu tải trọng kéo như mối mối mặt bích hay các kết cấu tương đương. Các ví dụ điển hình cho loại mối nối này là mối liên kết ở đầu thanh treo, liên kết đầu thanh giằng chéo vào bản bụng dầm chủ và mối nối của dầm vào cột (tương tự đầu dầm dọc vào bụng dầm ngang hệ mặt cầu). Tùy thuộc vào chiều của mô men uốn mà phía trên hoặc phía dưới bản nối đầu mặt bích chịu kéo. Khi có lực kéo, do biến dạng bản nối mặt bích mà phát sinh thêm lực kéo trong bu lông. Hiệu ứng này gọi là hiệu ứng cạy nắp mặt bích.
 
@@ -7285,19 +7285,19 @@ Phải sử dụng kim loại hàn tương hợp trong các mối hàn có vát 
 
 #### 13.3.2 Sức kháng tính toán
 
-## _13.3.2.1 T�ng quát_
+##### 13.3.2.1 Tổng quát
 
 Sức kháng tính toán của các liên kết hàn, Rr, ở trạng thái giới hạn cường độ phải được lấy theo quy định trong các Điều 13.3.2.2 và 13.3.2.4.
 
 Diện tích có hiệu của đường hàn phải lấy theo quy định trong Điều 13.3.3. Sức kháng tính toán của vật liệu liên kết phải lấy theo quy định trong Điều 13.5.
 
-## _13.3.2.2 Các liên k�t hàn có soi rãnh vát ng�u hoàn toàn_
+##### 13.3.2.2 Các liên kết hàn có soi rãnh vát ngấu hoàn toàn
 
-## _13.3.2.2.1 Chịu lực kéo và nén_
+###### 13.3.2.2.1 Chịu lực kéo và nén
 
 Sức kháng tính toán của các liên kết hàn có soi rãnh vát ngấu hoàn toàn chịu kéo hoặc nén trực giao với diện tích có hiệu hoặc song song với trục của đường hàn phải được lấy như sức kháng tính toán của kim loại cơ bản.
 
-## _13.3.2.2.2 Chịu lực cắt_
+###### 13.3.2.2.2 Chịu lực cắt
 
 Sức kháng tính toán của các liên kết hàn có soi rãnh vát ngấu hoàn toàn chịu cắt trên diện tích có hiệu  phải được lấy theo trị số nhỏ hơn của hoặc trị số tính theo Phương trình 334, hoặc 60% của sức kháng tính toán của kim loai cơ bản chịu kéo:
 
@@ -7317,9 +7317,9 @@ Fexx = cường độ theo phân loại của kim loại hàn (MPa)
 
 fe1 = hệ số sức kháng đối với kim loại hàn quy định trong Điều 5.4.2
 
-## _13.3.2.3 Các liên k�t hàn có soi rãnh vát ng�u không hoàn toàn_
+##### 13.3.2.3 Các liên kết hàn có soi rãnh vát ngấu không hoàn toàn
 
-## _13.3.2.3.1 Chịu lực kéo hoặc nén_
+###### 13.3.2.3.1 Chịu lực kéo hoặc nén
 
 Sức kháng tính toán của các liên kết hàn có soi rãnh vát ngấu không hoàn toàn chịu kéo hoặc nén song song với trục của đường hàn hoặc nén trực giao với diện tích có hiệu phải được lấy như sức kháng tính toán của kim loại cơ bản.
 
@@ -7332,7 +7332,7 @@ trong đó:
 
 fe1 =    hệ số sức kháng đối với kim loại hàn quy định trong Điều 5.4.2
 
-## _13.3.2.3.2 Chịu lực cắt_
+###### 13.3.2.3.2 Chịu lực cắt
 
 Sức kháng tính toán của các liên kết hàn có soi rãnh vát ngấu không hoàn toàn chịu cắt song song với trục của đường hàn phải lấy theo trị số nhỏ hơn giữa các trị số tính theo  sức kháng danh định tính toán của vật liệu liên kết quy định trong Điều 13.5, và sức kháng tính toán của kim loại hàn lấy như sau:
 
@@ -7343,9 +7343,9 @@ trong đó:
 
 fe2 = hệ số sức kháng đối với kim loại hàn quy định trong Điều 4.2.
 
-## _13.3.2.4 Các liên k�t  đư�ng hàn góc_
+##### 13.3.2.4 Các liên kết  đường hàn góc
 
-## _13.3.2.4.1 Chịu lực kéo và nén_
+###### 13.3.2.4.1 Chịu lực kéo và nén
 
 Sức kháng tính toán đối với các liên kết hàn dùng đường hàn góc chịu kéo hoặc nén song song với trục của đường hàn phải được lấy theo sức kháng tính toán của kim loại cơ bản.
 
@@ -7357,7 +7357,7 @@ Sức kháng tính toán đối với các liên kết hàn dùng đường hàn
 
 **TCVN 11823 - 6:2017**
 
-## _13.3.2.4.2 Chịu lực cắt_
+###### 13.3.2.4.2 Chịu lực cắt
 
 Sức kháng cắt của đường hàn góc sử dụng kim loại hàn tương xứng hoặc không tương xứng và có kiểu mối hàn thông thường phải được lấy như là tích của diện tích có hiệu theo Điều 13.3.3, với sức kháng tính toán của kim loại hàn, tính như sau:
 
@@ -7509,11 +7509,11 @@ Fu  =  cường độ chịu kéo cực hạn của chi tiết liên kết (MPa)
 
 #### 13.6.1 Mối nối  bulông
 
-## _13.6.1.1 T�ng quát_
+##### 13.6.1.1 Tổng quát
 
 Các mối nối bắt bulông phải được thiết kế để thỏa mãn các yêu cầu quy định trong Điều 13.1. Khi mặt cắt thay đổi tại mối nối, thì mặt cắt nhỏ hơn của hai mặt cắt mối nối  phải được sử dụng trong thiết kế.
 
-## _13.6.1.2 Các c�u ki�n ch�u kéo_
+##### 13.6.1.2 Các cấu kiện chịu kéo
 
 Các mối nối của các cấu kiện chịu kéo phải thỏa mãn các yêu cầu quy định trong Điều 13.5.2. Các mối nối của các cấu kiện chịu kéo phải thiết kế theo mối nối chịu ma sát quy định trong Điều 13.2.1.1.
 
@@ -7525,15 +7525,15 @@ Các mối nối của các cấu kiện chịu kéo phải thỏa mãn các yê
 
 **TCVN 11823 - 6:2017**
 
-## _13.6.1.3 Các c�u ki�n  ch�u nén_
+##### 13.6.1.3 Các cấu kiện  chịu nén
 
 Các mối nối của các cấu kiện chịu nén được bố trí cấu tạo với các đầu được gia công ở nhà máy để  mặt tiếp xúc của các cấu kiện được nối tựa ép hoàn toàn tại vị trí nối, và hồ sơ thiết kế phải quy định kiểm tra trong khi chế tạo và lắp ráp, để có thể đẩm bảo cho đầu tiếp xúc ép tựa này chịu được không nhỏ hơn 50% sức kháng tính toán của mặt cắt ghép nối.
 
 Các mối nối trong các thanh mạ giàn, các bộ phận vòm và cột cần được bố trí càng gần các điểm của khoang càng tốt và thường ở về phía có nội lực nhỏ hơn. Bố trí cấu tạo các bản, thép góc hoặc các chi tiết khác của mối nối phải phù hợp với sự phân bố lực trong các phần cấu thành của các bộ phận ghép nối.
 
-## _13.6.1.4 Các c�u ki�n  ch�u u�n_
+##### 13.6.1.4 Các cấu kiện  chịu uốn
 
-## _13.6.1.4.1 Tổng quát_
+###### 13.6.1.4.1 Tổng quát
 
 Trong các nhịp liên tục, mối nối nên được bố trí tại hoặc gần điểm mô men do tĩnh tải bằng không. Mối nối bản bụng và bản cánh trong vùng ứng suất đổi dấu, phải được kiểm tra cho cả mô men uốn dương và mô men uốn âm.
 
@@ -7547,7 +7547,7 @@ Hệ số sức kháng uốn của bản cánh tại vị trí mối nối phả
 
 Mối nối thép góc vào bản cánh bằng bu lông phải gồm cả hai cánh thép góc, mỗi cánh trên một cạnh của cấu kiện chịu uốn.
 
-## _13.6.1.4.2 Các mối nối bản bụng_
+###### 13.6.1.4.2 Các mối nối bản bụng
 
 Các bản nối bản bụng và liên kết giữa chúng phải được thiết kế chống cắt và mô men do lệch tâm của lực cắt cũng như một phần mô men uốn do bản bụng chịu tại vị trí mối nối. Với tất cả các mặt cắt hộp đơn, và với mặt cắt nhiều hộp trong cầu không thỏa mãn các yêu cầu của Điều 11.2.3, bao gồm cả các cầu cong bằng, hoặc với bản mặt hộp không có hiệu toàn phần theo Điều 11.1.1, lực cắt phải lấy là tổng hợp của cắt do uốn và xoắn St. Venant trong bản cánh chịu lực kết hợp. Với các hộp có thành hộp xiên, mối nối thành hộp phải được thiết kế theo thành phần thẳng đứng của lực cắt trong mặt phẳng của thành hộp.
 
@@ -7587,7 +7587,7 @@ Liên kết bu lông của mối nối bản bụng phải được thiết kế
 
 Mối nối bản bụng phải đối xứng. Bản nối phải kéo dài hết mức có thể trên chiều cao bản bụng.
 
-## _13.6.1.4.3 Các mối nối bản cánh_
+###### 13.6.1.4.3 Các mối nối bản cánh
 
 Ở trạng thái giới hạn cường độ, bản nối và liên kết của nó với bản cánh khống chế phải đủ sức kháng tối thiểu lấy bằng ứng suất thiết kế, Fcf, nhân với giá trị nhỏ hơn của các diện tích có hiệu bản cánh, Ae, ở hai phía cuả mối nối, trong đó Fcf được xác định như sau:
 
@@ -7706,7 +7706,7 @@ Khi tính thiết kế mối nối bu lông bản cánh theo trượt và theo m
 
 Hiệu ứng uốn ngang trong bản cánh dầm lòng máng và dầm I được giằng gián đoạn phải được xét đến khi thiết kế mối nối bu lông bản cánh.
 
-## _13.6.1.5 Các b�n đ�m_
+##### 13.6.1.5 Các bản đệm
 
 Khi các bulông chịu các tải trọng thông qua các bản đệm dày 6,0 mm hoặc hơn trong liên kết chịu lực kéo dọc trục, kể cả mối nối bản cánh dầm, thì cần thỏa mãn một trong các điều kiện sau :
 
@@ -7890,17 +7890,17 @@ Trong các cấu kiện chịu nén có mặt cắt không đối xứng, như c
 
 #### 14.2.7 Giằng khung cổng cầu và chống lắc
 
-## _14.2.7.1 T�ng quát_
+##### 14.2.7.1 Tổng quát
 
 Phải tính kiểm tra để xem xét sự cần thiết bố trí các khung ngang thẳng đứng làm hệ liên kết giằng chống lắc ngang trong các giàn. Bất kỳ sự phân tích kết cấu đầy đủ nào khi có hoặc không có hệ giằng chống lắc ngang trung gian đều có thể được chấp nhận, với điều kiện là sự cân bằng, sự tương thích và sự ổn định đều thỏa mãn tất cả các trạng thái giới hạn.
 
-## _14.2.7.2 Các nh�p giàn ch�y dư�i_
+##### 14.2.7.2 Các nhịp giàn ch�y dưới
 
 Các nhịp giàn chạy dưới phải có hệ giằng ngang khung cổng cầu, hoặc cường độ và độ cứng của hệ giàn phải được chứng minh là đủ sức chịu  khi không có giằng cổng cầu. Nếu hệ giằng khung cổng cầu được sử dụng, thì hệ đó nên là kiểu hai mặt phẳng hoặc kiểu hộp, liên kết cứng vào trụ cổng cầu và các bản cánh của mạ trên, bố tri cấu tạo cho chiều cao tối đa đến mức mà tĩnh không cho phép. Nếu sử dụng khung cổng mặt phẳng đơn, thì cần đặt khung này trong mặt phẳng ngang trung tâm của các thanh cổng cầu, với các vách ngang giữa các bản bụng của các thanh cổng cầu để tạo sự phân bố các ứng suất cổng cầu.
 
 Cổng cầu, có hoặc không có hệ giằng liên kết , phải được thiết kế để tiếp nhận toàn bộ phản lực của hệ nằm ngang của mạ trên và các thanh cổng cầu phải được thiết kế để truyền phản lực này tới  các gối  của giàn.
 
-## _14.2.7.3 Các nh�p giàn ch�y trên_
+##### 14.2.7.3 Các nhịp giàn ch�y trên
 
 Các nhịp giàn chạy trên phải có hệ giằng chống lắc ngang trong mặt phẳng của các thanh đứng đầu dàn, hoặc cường độ và độ cứng của hệ giàn phải được chứng minh là đủ. Ở nơi mà hệ giằng chống lắc ngang được sử dụng, thì hệ này phải kéo dài đủ chiều cao của các giàn ở bên dưới hệ dầm mặt cầu, và hệ liên kết tăng cường chống lắc ngang ở đầu nhịp dàn
 
@@ -8011,7 +8011,7 @@ tg =  chiều dày của bản tiếp điểm (mm.)
 
 Các qui định của Điều này không được áp dụng cho kiểm toán bản nối của thanh mạ chịu nén.
 
-## Hình 8- Ví dụ thể hiện liên kết mặt cắt Whitmore của một thanh chịu nén bắt nguồn từ góc phân bố 30<sup>0</sup> và khoảng cách _Lmid_
+## Hình 8- Ví dụ thể hiện liên kết mặt cắt Whitmore của một thanh chịu nén bắt nguồn từ góc phân bố 30<sup>0</sup> và khoảng cách _Lmid
 
 ##### 14.2.8.5  Sức kháng chịu kéo
 
@@ -8136,15 +8136,15 @@ Khi tính bản trực hướng, phải tổng hợp cả nội lực do hiệu 
 
 #### 14.3.2 Bản mặt cầu chịu nén tổng thể
 
-## _14.3.2.1 T�ng quát_
+##### 14.3.2.1 Tổng quát
 
 Các yếu tố liên quan ổn định tiềm ẩn sau đây cần phải được đánh giá khi thiết kế bản trực hướng: ổn định của bản thép mặt trong phạm vi giữa các sườn, ổn định cục bộ thành hộp của sườn kín, ổn định toàn khoang bản mặt cầu giữa các dầm ngang.
 
-## _14.3.2.2 %n đ�nh c�c b�_
+##### 14.3.2.2 %n định cục bộ
 
 Đối với ổn định cục bộ, độ mảnh của từng chi tiết thành phần cần phải được kiểm tra, như: quan hệ khoảng cách giữa các sườn với tỷ lệ độ dày bản mặt, khoảng cách giữa các sườn kín với tỷ lệ chiều dầy bản mặt và chiều cao sườn với tỷ lệ  chiều dày của thành sườn tăng cứng. Bề rộng có hiệu cho từng chi tiết xác định theo Điều 9.4.2
 
-## _14.3.2.3 %n đ�nh c a khoang_
+##### 14.3.2.3 %n định c a khoang
 
 Khi xét một khoang mặt cầu trực hướng giữa hai dầm ngang có thể đơn giản hóa bằng cách xét một dải mặt trực hướng bao gồm sườn dọc và chiều rộng bản có hiệu như chỉ trên Hình 12
 

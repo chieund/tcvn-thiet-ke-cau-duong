@@ -5,7 +5,7 @@
 > công thức bị vỡ khi trích text (dấu căn, chỉ số, phân số).
 > Trước khi trích dẫn số liệu: mở đúng trang trong PDF gốc để đọc lại.
 >
-> PDF gốc: `tcvn-11823-2017-phan-11-mo-tru-va-tuong-chan.pdf` (71 trang) — https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/releases/download/tcvn-11823-2017/tcvn-11823-2017-phan-11-mo-tru-va-tuong-chan.pdf
+> PDF gốc: `tcvn-11823-2017-phan-11-mo-tru-va-tuong-chan.pdf` (71 trang) — https://chieund.github.io/tieu-chuan-cau-duong-viet-nam/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-11-mo-tru-va-tuong-chan.pdf
 > Quy đổi: trang in = trang PDF + 1. Dấu `〔Trang in N · PDF M〕` đánh dấu đầu mỗi trang.
 
 ---
@@ -1155,7 +1155,7 @@ Lực kéo trong cốt gia cường có thể coi là được neo lại bởi �
 
 Các tấm mặt tường phải được ổn định nghĩa là nó không lệch ngang hay phình quá sai số cho phép.
 
-## _10.2.3.1 T�m m�t t��ng c�ngb�ng bê tông và thép_
+##### 10.2.3.1 Tấm mặt tường cứngbằng bê tông và thép
 
 Các cấu kiện lắp ghép (tấm hoặc khối) của mặt tường phải được thiết kế kết cấu theo qui định của Phần 5, Phần 6 bộ tiêu chuẩn này cho bê tông, thép tương ứng.
 
@@ -1175,7 +1175,7 @@ Phải kiểm tra độ bền kết cấu của các cấu kiện mặt tường
 
 chiều cao tối đa cho phép của mặt tường ở phía trên lớp cốt gia cường gia cường cao nhất, sức kháng cắt giữa các khối, và sức kháng chống phình ra của của mặt bao tường. Khoảng cách tối đa giữa các lớp cốt gia cường phải nhỏ hơn hai lần chiều rộng, Wu được minh họa trong Hình 14, của đơn nguyên khối bê tông hoặc 810 mm, lấy theo giá trị nào nhỏ hơn. Chiều cao tối đa của mặt tường từ lớp cốt gia cường cao nhất đến đỉnh tường chắn phải nhỏ hơn 1,5Wu, minh họa trong Hình 14 hoặc 600 mm, lấy giá trị nào nhỏ hơn, miễn là phần mặt tường phía trên lớp cốt gia cường cao nhất đảm bảo đủ ổn đỉnh chống lật theo kết quả tính toán chi tiết. Chiều dày lớn nhất của mặt bao tường phía dưới lớp cốt gia cường thấp nhất phải nhỏ hơn chiều rộng, Wu, của đơn nguyên khối bê tông.
 
-## _10.2.3.2_ Mặt tường mềm
+## 10.2.3.2_ Mặt tường mềm
 
 Nếu mặt tường làm bằng lưới sợi thép hàn, lưới đan kim loại, hoặc các loại mặt tương tự, chúng phải được thiết kế cấu tạo để ngăn sự xuất hiện phình lồi qúa mức khi đắp đất phía sau mặt bao tường bị nén do ứng suất đầm nén hoặc tải trọng bản thân của đất đắp. Điều này có thể thực hiện bằng cách hạn chế kích thước của các đơn nguyên mảnh mặt tường; hạn chế cự ly theo phương thẳng đứng của các lớp cốt gia cường không nên lớn quá 600 mm, cự ly ngang giữa các cốtgia cường không xa quá 900 mm và yêu cầu bề mặt tường phải có đủ lớp bao dọc và nối chồng giữa các đơn nguyên liền kề.
 
@@ -1183,7 +1183,7 @@ Nếu mặt tường làm bằng lưới sợi thép hàn, lưới đan kim lo�
 
 Nói chung, các đơn nguyên bao mặt tường bằng vật liệu vải địa kỹ thuật không đươc để phơi lộ ra sáng. Nếu các bộ phậnmặt tường này phải tiếp xúc thường xuyên với ánh sáng mặt trời thì vật liệu địa kỹ thuật phải được điều chỉnh để chống bức xạ cực tím. Dữ liệu thử nghiệm sản phẩm cụ thể có thể ngoại suy tuổi thọ mong đợi thiết kế và phải chứng minh rằng sản phẩm có khả năng tiếp xúc với môi trường.
 
-## _10.2.3.3_ Chống gỉ cho tường đất có cốt
+## 10.2.3.3_ Chống gỉ cho tường đất có cốt
 
 Tiếp xúc thép – thép giữa mối liên kết cuả cốt gia cường với thép của tấm mặt tường bê tông không được là loại tiếp xúc của các kim loại không cùng loại, ví dụ thép trần của tấm bao mặt tường và thép mạ kẽm của cốt gia cố đất không được tiếp xúc.
 
@@ -1616,7 +1616,7 @@ _Loại cốt gia cường bằng tấm vải địa kỹ thuật liên tục_
 
 Theo các quy định của Điều 5.1 .
 
-## _10.6.4.2.1 Cốt gia cường bằng thép_
+###### 10.6.4.2.1 Cốt gia cường bằng thép
 
 Thiết kế các cốt gia cường bằng thép trong đất và các chi tiết nối trên cơ sở chiều dày Ec xác định như sau :
 
@@ -1650,11 +1650,11 @@ trong đó:
 
    - Điện trở suất �3000 ohm-cm
 
-   - Clo hóa �  100 ppm
+   - Clo hóa ≤  100 ppm
 
-   - Sun phat � 200 ppm
+   - Sun phat ≤ 200 ppm
 
-   - Hàm lượng chất hữu cơ � 1%
+   - Hàm lượng chất hữu cơ ≤ 1%
 
 Nếu điện trở suất lớn hơn hoặc bằng 5000 ohm-cm,độ clorua và sunphat có thể được bỏ qua. Đối với lưới thanh cốt thép hoặc cốt dạng lưới, chiều dày tổn thất liệt kê ở trên sẽ được áp dụng cho bán kính của sợi hoặc thanh khi tính toán diện tích mặt cắt ngang còn lại của thép sau khi bị tổn thất do ăn mòn.
 
@@ -1662,7 +1662,7 @@ Các lưới cốt thép ngang và dọc sẽ được định kích thước ph
 
 Các lớp mạ tối thiểu là 6.1x10<sup>-7</sup> kg/mm2 hoặc độ dày 0.086 mm, áp dụng phù hợp với tiêu chuẩn AASHTO M 111 (ASTM A 123M) cho cốt dạng dải hoặc ASTM A 641M cho thanh dạng lưới hoặc cốt gia cường bằng thép dạng lưới.
 
-## _10.6.4.2.2 Cốt gia cường bằng vải địa kỹ thuật_
+###### 10.6.4.2.2 Cốt gia cường bằng vải địa kỹ thuật
 
 Trong phạm vi giới hạn cụ thể của dạng tường được lựa chọn thiết kế, điều kiện đất, và loại polyme, sự giảm độ bền do các yếu tố môi trường có thể được dự tính đến mực thấp nhất và liên quan chặt chẽ với từng loại sản phẩm, và tác động của các sự suy giảm sẽ được tối thiểu hóa. Do đó có thể chỉ sử dụng một hệ số chiết giảm mặc định duy nhất, RF, đưa vào tính toán độ bền kéo giới hạn để xét đến sự suy giảm cường độ theo thời gian như qui định trong Điều 10.6.4.3.2
 
@@ -1749,7 +1749,7 @@ của các yếu tố môi trường lên độ bền, và các đặc điểm b
 
 ##### 10.6.4.3 Sức kháng kéo thiết kế
 
-## _10.6.4.3.1 Cốt gia cường bằng thép_
+###### 10.6.4.3.1 Cốt gia cường bằng thép
 
 Sức kháng kéo danh định của cốt được xác định bằng cách nhân giới hạn chảy với diện tích mặt cắt ngang của cốt thép trừ hao do ăn mòn (xem Hình 12). Hao mòn diện tích mặt cắt ngang thép do ăn mòn được xác định theo Điều 10.6.4.2.1. Sức kháng kéo của cốt được xác định như sau:
 
@@ -1766,7 +1766,7 @@ trong đó:
 
 - b **=** Chiều rộng đơn vị của cốt(Hình 12) (mm)
 
-## _10.6.4.3.2 Cốt gia cường bằng vải địa kỹ thuật_
+###### 10.6.4.3.2 Cốt gia cường bằng vải địa kỹ thuật
 
 Sức kháng chịu kéo danh định dài hạn của cốt được xác định như sau:
 
@@ -1808,7 +1808,7 @@ Giá trị cho RFID, RFCR, và RFD được xác định từ kết quả thí n
 
 ##### 10.6.4.4 Sức kháng thiết kế của mối nối mặt tường với cốt gia cường
 
-## _10.6.4.4.1 Cốt gia cường bằng thép_
+###### 10.6.4.4.1 Cốt gia cường bằng thép
 
 Các mối nối được thiết kế để chịu ứng lực của các lực chủ động, To, như qui định trong Điều 10.6.2.2, cũng như lực do chênh lệch chuyển vị giữa khối đất có cốt và các bộ phận mặt tường.
 
@@ -1824,7 +1824,7 @@ Các chi tiết mối nối được chôn vào đơn nguyên mặt tường ph�
 
 Vật liệu liên kết được thiết kế để thích ứng với hao mòn do gỉ theo qui định của Điều 10.6.4.2.1. Phải xem xét sự khác nhau tiềm ẩn giữa môi trường tại vị trí mặt tường so với môi trường trong khối đất có cốt khi đánh giá nguy cơ ăn mòn do gỉ.
 
-## _10.6.4.4.2 Cốt gia cường bằng vải địa kỹ thuật_
+###### 10.6.4.4.2 Cốt gia cường bằng vải địa kỹ thuật
 
 Thiết kế chi tiết liên kết chôn trong mặt bê tông theo Điều 11.3 Phần 5 bộ tiêu chuẩn này
 
@@ -1847,7 +1847,7 @@ Giá trị cho RFCR, và RFD được xác định từ kết quả thí nghiệ
 
 CRcr được xác định theo áp lực thẳng đứngduy trì neo giữ được dự tính trước ở mặt giữa các khối mặt tường. Áp lực thẳng đứng neo giữ được tính bằng cách sử dụng Phương pháp Chiều cao Khớp xoay như thể hiện trong Hình 14 với tường có mặt xiên, ω, lớn hơn 8<sup>o</sup> . Giá trị Tac không nên lớn hơn Tal.
 
-Các loại tường vải địa kỹ thuật có thể được thiết kế sử dụng một tấm vải cốt gia cường mềm như mặt tường cuốn một lớp nối chồng lên cốt gia cường chính trong đất. Các lớp nối chồng sẽ được thiết kế bằng phương pháp lực nhổ. Bằng cách thay thế Tmax bằng To, trong Phương trình 9 có thể xác định chiều dài xếp chồng tối thiểu cần thiết, nhưng trong mọi trường hợp chiều dài xếp chồng phải nhỏ hơn 900 mm. Nếu tan � được xác định bằng thực nghiệm dựa trên tiếp xúc giữa đất với cốt gia cường tan � sẽ được giảm 30% khi cốt gia cường tiếp xúc với cốt gia cường.
+Các loại tường vải địa kỹ thuật có thể được thiết kế sử dụng một tấm vải cốt gia cường mềm như mặt tường cuốn một lớp nối chồng lên cốt gia cường chính trong đất. Các lớp nối chồng sẽ được thiết kế bằng phương pháp lực nhổ. Bằng cách thay thế Tmax bằng To, trong Phương trình 9 có thể xác định chiều dài xếp chồng tối thiểu cần thiết, nhưng trong mọi trường hợp chiều dài xếp chồng phải nhỏ hơn 900 mm. Nếu tan ρ được xác định bằng thực nghiệm dựa trên tiếp xúc giữa đất với cốt gia cường tan ρ sẽ được giảm 30% khi cốt gia cường tiếp xúc với cốt gia cường.
 
 54
 

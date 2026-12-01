@@ -5,7 +5,7 @@
 > công thức bị vỡ khi trích text (dấu căn, chỉ số, phân số).
 > Trước khi trích dẫn số liệu: mở đúng trang trong PDF gốc để đọc lại.
 >
-> PDF gốc: `tcvn-11823-2017-phan-02-tong-the-va-dac-diem-vi-tri-cau.pdf` (26 trang) — https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/releases/download/tcvn-11823-2017/tcvn-11823-2017-phan-02-tong-the-va-dac-diem-vi-tri-cau.pdf
+> PDF gốc: `tcvn-11823-2017-phan-02-tong-the-va-dac-diem-vi-tri-cau.pdf` (26 trang) — https://chieund.github.io/tieu-chuan-cau-duong-viet-nam/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-02-tong-the-va-dac-diem-vi-tri-cau.pdf
 > Quy đổi: trang in = trang PDF + 1. Dấu `〔Trang in N · PDF M〕` đánh dấu đầu mỗi trang.
 
 ---
@@ -315,7 +315,7 @@ Tại nơi thích hợp cần xét trong tương lai có thêm các công trình
 
 #### 3.2.2 An toàn giao thông
 
-## _3.2.2.1 B�o v� k�t c�u_
+##### 3.2.2.1 Bảo vệ kết cấu
 
 Phải xét đến sự đi lại an toàn của xe cộ ở trên và dưới cầu. Cần giảm đến mức tối thiểu rủi ro do xe đi nhầm trong khu lưu không bằng cách đặt những chường ngại với một cự ly an toàn ở ngoài làn xe.
 
@@ -323,7 +323,7 @@ Cột trụ cầu hoặc của các kết cấu khác mức cầu được bố 
 
 Mặt của lan can hoặc kết cấu bảo vệ khác phải đặt ở phía ngoài của lề đường ít nhất là 600mm.
 
-## _3.2.2.2 B�o v� ng��i s� d�ng_
+##### 3.2.2.2 Bảo vệ người sử dụng
 
 Lan can phải đặt dọc theo mép kết cấu phù hợp với những yêu cầu ở Phần 13 của bộ tiêu chuẩn này.
 
@@ -341,15 +341,15 @@ Trong trường hợp cầu di động, các biển báo nguy hiểm, đèn, chu
 
 **TCVN 11823 -2: 2017**
 
-## _3.2.2.3 Tiêu chu�n hình h�c_
+##### 3.2.2.3 Tiêu chu�n hình h�c
 
 Tiêu chuẩn hình học phải theo qui định của TCVN 4054: 2005, trường hợp đặc biệt, có thay đổi phải được chứng minh với luận cứ rõ ràng. Chiều rộng của lề đường và kích thước của rào chắn giao thông phải đáp ứng các yêu cầu của TCVN 4054: 2005.
 
-## _3.2.2.4 M�t đ��ng_
+##### 3.2.2.4 Mặt đường
 
 Mặt đường trên cầu phải có đặc tính chống trượt, có sống đường, thoát nước và siêu cao phải phù hợp với TCVN 4054: 2005
 
-## _3.2.2.5 Va tàu th�y_
+##### 3.2.2.5 Va tàu thủy
 
 Kết cấu cầu phải được bảo vệ chống lực va tàu bằng bệ chống va đập hoặc ụ bảo vệ như yêu cầu ở Điều 13.15 của Phần 3 bộ tiêu chuẩn này hoặc phải được thiết kế để chịu được ứng lực va tàu như yêu cầu ở Điều 13.14 của Phần 3 bộ tiêu chuẩn này. 3.3 TỊNH KHÔNG
 
@@ -463,7 +463,7 @@ Công tác thiết kế phải sáng tạo được một công trình cầu đ�
 
 #### 5.2.1 Đảm bảo độ bền kết cấu theo thời gian
 
-## _5.2.1.1 V�t li�u_
+##### 5.2.1.1 Vật liệu
 
 Hồ sơ thiết kê phải qui định vật liệu có chất lượng theo các tiêu chuẩn vật liệu qui định trong Phần 5, 6 Bộ tiêu chuẩn này và việc chế tạo và lắp đặt với tiêu chuẩn cao để đảm bảo công trình cầu bền vững tương ứng với tuổi thọ của công trình cầu.
 
@@ -479,7 +479,7 @@ Các sản phẩm bằng nhôm phải được cách ly về điện với các 
 
 Phải xét đến tính bền của vật liệu tiếp xúc trực tiếp với đất và nước.
 
-## _5.2.1.2 B� trí c�u t�o các chi ti�t t� b�o v� k�t c�u_
+##### 5.2.1.2 Bố trí cấu tạo các chi tiết tự bảo vệ kết cấu
 
 Cần làm những rãnh xoi cắt nước liên tục ở mặt dưới của mặt cầu bê tông và cách đầu mút bản không quá 250mm. Nơi mặt cầu bị ngắt quãng bởi các khe co giãn được bịt kín thì mặt đỉnh mố trụ, trừ bệ gối cần làm dốc ít nhất là 5% ra phía mép. Với các khe co giãn kiểu hở, dốc này phải không nhỏ hơn 15%. Trường hợp dùng khe co giãn kiểu hở, gối cầu phải được bảo vệ chống tiếp xúc với nước mặn và rác rưởi.
 
@@ -537,7 +537,7 @@ Mặt cầu bê tông không có lớp phủ ban đầu cần tăng chiều dày
 
 #### 5.2.6  Biến dạng
 
-## _5.2.6.1 T�ng quát_
+##### 5.2.6.1 Tổng quát
 
 Phải thiết kế công trình cầu tránh xuất hiện các biến dạng gây ra những hiệu ứng không mong muốn về kết cấu hoặc gây tâm lý lo ngại cho người sử dụng. Khi các giới hạn về độ võng và chiều cao được tùy chọn thì trừ các bản mặt cầu trực hướng, bất cứ sự sai khác quá lớn nào so với kết cấu thực tế đã hoàn thành trước đó liên quan đến độ mảnh và độ võng đều cần được rà soát lại thiết kế để xác định xem có thực hiện thích hợp không.
 
@@ -551,7 +551,7 @@ Với cầu thép chéo thẳng, cầu thép cong trên mặt bằng với các 
 
 Biểu đồ độ vồng phải thỏa mãn các yêu cầu ở Điều 7.2 Phần 6 của bộ tiêu chuẩn này và có thể phản ánh độ võng cộng dồn theo giai đoạn thi công đã qui định trong thiết kế .
 
-## _5.2.6.2 Tiêu chu�n v� đ� võng_
+##### 5.2.6.2 Tiêu chu�n về độ võng
 
 Các tiêu chuẩn ở phần này được xem như là tuỳ chọn, trừ các trường hợp sau:
 
@@ -621,7 +621,7 @@ Các quy định sau đây được dùng cho mặt cầu bằng bản trực h�
 
 - lớn nhất giữa 2 sườn cạnh nhau) .......................................................................... 2,5mm
 
-## _5.2.6.3 Tiêu chu�n tùy ch�n cho t� l� chi�u dài nh�p v�i chi�u cao d�m_
+##### 5.2.6.3 Tiêu chu�n tùy ch�n cho tỷ lệ chiều dài nhịp với chiều cao dầm
 
 Trừ khi được quy định khác trong tiêu chuẩn này, nếu có yêu cầu kiểm soát tỷ lệ chiều dài nhịp với chiều cao dầm, có thể xem xét dùng các giới hạn ở Bảng 2 Tiêu chuẩn này khi thiếu các tiêu chuẩn khác, trong đó S là chiều dài nhịp của bản và L là chiều dài của nhịp, đơn vị đều là mm. Nếu dùng, các giới hạn trong Bảng 2  phải tính cho toàn chiều cao, nếu không có ghi chú.
 
@@ -674,11 +674,11 @@ Las =   Chiều dài cung tròn của dầm xác định như sau (mm):
 
 #### 5.2.7 Xét đến việc mở rộng  cầu trong tương lai
 
-## _5.2.7.1 D�m biên trong c�u nhi�u d�m_
+##### 5.2.7.1 Dầm biên trong cầu nhiều dầm
 
 Dù không xét đến việc mở rộng trong tương lai thì năng lực chịu tải của dầm biên cũng không được thấp hơn năng lực chịu tải của dầm bên trong.
 
-## _5.2.7.2 K�t c�u ph�n d��i_
+##### 5.2.7.2 Kết cấu phần dưới
 
 Khi dự kiến sẽ mở rộng cầu trong tương lai thì cần xem xét thiết kế kết cấu phần dưới để có thể mở rộng được.
 
@@ -884,11 +884,11 @@ Trong trường hợp dòng lũ có mang theo số lượng lớn các vật tr�
 
 #### 6.4.4 Móng cầu
 
-## _6.4.4.1 T�ng quát_
+##### 6.4.4.1 Tổng quát
 
 Những vấn đề về kết cấu, thuỷ lực và địa kỹ thuật của thiết kế móng phải được phối hợp nghiên cứu và giải quyết khi thiết kế so sánh bố trí chung cầu .
 
-## _6.4.4.2 Xói l� c�u_
+##### 6.4.4.2 Xói lở cầu
 
 Như các qui định ở Điều 7.5, Phần 3 bộ tiêu chuẩn này, xói ở móng cầu được nghiên cứu cho 2 điều kiện:
 

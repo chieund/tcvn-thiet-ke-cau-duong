@@ -5,7 +5,7 @@
 > công thức bị vỡ khi trích text (dấu căn, chỉ số, phân số).
 > Trước khi trích dẫn số liệu: mở đúng trang trong PDF gốc để đọc lại.
 >
-> PDF gốc: `tcvn-11823-2017-phan-03-tai-trong-va-he-so-tai-trong.pdf` (97 trang) — https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/releases/download/tcvn-11823-2017/tcvn-11823-2017-phan-03-tai-trong-va-he-so-tai-trong.pdf
+> PDF gốc: `tcvn-11823-2017-phan-03-tai-trong-va-he-so-tai-trong.pdf` (97 trang) — https://chieund.github.io/tieu-chuan-cau-duong-viet-nam/tcvn-11823-2017/pdf/tcvn-11823-2017-phan-03-tai-trong-va-he-so-tai-trong.pdf
 > Quy đổi: trang in = trang PDF + 1. Dấu `〔Trang in N · PDF M〕` đánh dấu đầu mỗi trang.
 
 ---
@@ -635,7 +635,7 @@ DC + DW + EH + EV + ES + WA + CR + SH + TG + EL + PS                            
 |<br>`o`<br>Các loại khác|1,95|0,90|
 |ES: Tải trọng đất chất thêm|1,50|0,75|
 
-## Bảng 5 - Hệ số tải trọng cho tải trọng thường xuyên do tích lũy biến dạng, γ _P_
+## Bảng 5 - Hệ số tải trọng cho tải trọng thường xuyên do tích lũy biến dạng, γ _P
 
 |**Cấu kiện cầu **|**PS**|**CR,, SH**|
 |---|---|---|
@@ -752,13 +752,13 @@ Tĩnh tải bao gồm trọng lượng của tất cả cấu kiện của kết
 
 #### 6.1.1 Hoạt tải xe
 
-## _6.1.1.1 S� làn xe thi�t k�_
+##### 6.1.1.1 Số làn xe thiết kế
 
 Số làn xe thiết kế được xác định bởi phần số nguyên của tỷ số w/3600, ở đây w là bề rộng khoảng trống của lòng đường giữa hai đá vỉa hoặc hai rào chắn, đơn vị là mm. Cần  xét đến khả năng thay đổi trong tương lai về vật lý hoặc chức năng của bề rộng trống của lòng đường của cầu .
 
 Trong trường hợp bề rộng làn xe nhỏ hơn 3600mm thì số làn xe thiết kế lấy bằng số làn giao thông và bề rộng làn xe thiết kế phải lấy bằng bề rộng làn giao thông. Lòng đường rộng từ 6000 mm đến 7200 mm phải có 2 làn xe thiết kế, mỗi làn bằng một nửa bề rộng lòng đường.
 
-## _6.1.1.2 H� s� làn xe_
+##### 6.1.1.2 Hệ số làn xe
 
 Những quy định của Điều này không được áp dụng  cho trạng thái giới hạn mỏi, trong trường hợp đó chỉ dùng với một xe tải thiết kế, bất kể số làn xe thiết kế. Khi dùng hệ số phân phối gần đúng của 1 làn xe đơn như qui định trong Điều 6.2.2 và 6.2.3, Phần 4 của bộ tiêu chuẩn này  với quy tắc đòn bẩy và phương pháp tĩnh học, ứng lực  phải được chia cho 1,20.
 
@@ -791,7 +791,7 @@ Hệ số trong Bảng 7 không được áp dụng kết hợp với hệ số 
 
 #### 6.1.2 Hoạt tải xe ôtô thiết kế
 
-## _6.1.2.1 T�ng quát_
+##### 6.1.2.1 Tổng quát
 
 Hoạt tải xe ôtô trên mặt cầu hay kết cấu phụ trợ được đặt tên là HL-93 sẽ gồm một tổ hợp của:
 
@@ -801,7 +801,7 @@ Hoạt tải xe ôtô trên mặt cầu hay kết cấu phụ trợ được đ�
 
 Trừ trường hợp được điều chỉnh trong Điều 6.1.3.1, mỗi làn thiết kế được xem xét phải được bố trí hoặc xe tải thiết kế hoặc xe hai trục chồng với tải trọng làn khi áp dụng được. Các tải trọng này được coi là chiếm 3000mm theo chiều ngang trong một làn xe thiết kế.
 
-## _6.1.2.2  Xe t�i thi�t k�_
+##### 6.1.2.2  Xe tải thiết kế
 
 Trọng lượng và khoảng cách các trục và bánh xe của xe tải thiết kế phải lấy theo Hình 1. Độ gia tăng lực do xung kích của hoạt tải lấy theo Điều 6.2.
 
@@ -814,7 +814,7 @@ Trừ quy định trong Điều 6.1.3.1 và 6.1.4.1, cự ly giữa 2 trục 145
 
 **Hình 1- Các đặc trưng của xe tải thiết kế**
 
-## _6.1.2.3 Xe hai tr�c thi�t k�_
+##### 6.1.2.3 Xe hai trục thiết kế
 
 Xe hai trục gồm một cặp trục 110.000N cách nhau 1200mm. Cự ly chiều ngang của các bánh xe lấy bằng 1800mm. Độ gia tăng lực do xung kích của hoạt tải lấy theo Điều 6.2
 
@@ -828,11 +828,11 @@ Xe hai trục gồm một cặp trục 110.000N cách nhau 1200mm. Cự ly chi�
 
 Đối với các cầu trên các tuyến đường cấp IV và thấp hơn, có thể điều chỉnh  tải trọng xe hai trục nói trên nhân với hệ số 0,50 hoặc 0,65 nếu có yêu cầu.
 
-## _6.1.2.4 T�i tr�ng làn thi�t k�_
+##### 6.1.2.4 Tải trọng làn thiết kế
 
 Tải trọng làn thiết kế gồm tải trọng 9,3N/mm phân bố đều theo chiều dọc. Theo chiều ngang cầu được giả thiết là phân bố đều  trên chiều rộng 3000mm. Ứng lực của tải trọng làn thiết kế không xét lực xung kích.
 
-## _6.1.2.5 Di�n tích ti�p xúc c�a l�p xe_
+##### 6.1.2.5 Diện tích tiếp xúc của lốp xe
 
 Diện tích tiếp xúc của lốp xe của một bánh xe có một hay hai lốp được giả thiết là một hình chữ nhật có chiều rộng là 510mm và chiều dài là 250mm
 
@@ -844,9 +844,9 @@ Trên bề mặt bị gián đoạn, phân bố đều trên diện tích tiếp
 
 Đối với thiết kế mặt cầu bản trực hướng và lớp phủ mặt cầu bản trực hướng, các bánh xe phía trước phải được giả định là một hình chữ nhật đơn có chiều rộng và chiều dài là 250 mm quy định tại Điều 6.1.4.1.
 
-## _6.1.2.6 Phân b� t�i tr�ng bánh xe qua đ�t đ�p_
+##### 6.1.2.6 Phân bố tải trọng bánh xe qua đ�t đắp
 
-## _6.1.2.6.1  Tổng quát_
+###### 6.1.2.6.1  Tổng quát
 
 Đối với cống đơn, khi chiều dầy lớp đất đắp lớn hơn 2400mm và lớn hơn chiều dài nhịp cống thì có thể bỏ qua tác dụng của hoạt tải; đối với cống nhiều nhịp có thể bỏ qua tác dụng của hoạt tải khi bề dầy đất đắp lơn hơn khoảng cách giữa các bề mặt phía trong của hai tường biên của cống.
 
@@ -944,13 +944,13 @@ m   =  hệ số làn xe theo qui định Điều 6.1.1.2.
 
 ALL =   diện tích hình chữ nhật ở độ sâu H (mm<sup>2</sup> ).
 
-## _6.1.2.6.3 .Hướng xe chạy vuông góc với nhịp của cống_
+###### 6.1.2.6.3 .Hướng xe chạy vuông góc với nhịp của cống
 
 Áp dụng các qui định của Điều 6.1.2.6.2 bằng cách thay các hạng thức wt và sw trong các Phương trình từ 4 đến 6 bằng lt và sa tương ứng, và các hạng thức lt và sa trong các Phương trình từ 7 đến 9 bằng các hạng thức wt và sw tương ứng.
 
 #### 6.1.3 Vận dụng xếp hoạt tải xe thiết kế
 
-## _6.1.3.1 T�ng quát_
+##### 6.1.3.1 Tổng quát
 
 Trừ khi có quy định khác, ứng lực lớn nhất phải được lấy theo giá trị lớn hơn của các trường hợp sau:
 
@@ -978,7 +978,7 @@ Cả tải trọng làn và vị trí của bề rộng 3000mm của mỗi làn 
 
 Trừ khi có quy định khác, chiều dài của làn xe thiết kế hoặc  một phần của nó mà gây ra ứng lực lớn nhất phải được chất tải trọng làn thiết kế.
 
-## _6.1.3.2 Ch�t t�i đ� đánh giá đ� võng do ho�t t�i_
+##### 6.1.3.2 Ch�t tải để đánh giá độ võng do hoạt tải
 
 Nếu có yêu cầu kiểm soát độ võng do hoạt tải theo qui định của Điều 5.2.6.2 Phần 2 bộ tiêu chuẩn này thì độ võng cần  lấy theo trị số lớn hơn của:
 
@@ -986,7 +986,7 @@ Nếu có yêu cầu kiểm soát độ võng do hoạt tải theo qui định c
 
 - Kết quả tính toán của 25% xe tải thiết kế cùng với tải trọng làn thiết kế.
 
-## _6.1.3.3 T�i tr�ng thi�t k� m�t c�u, h� m�t c�u và b�n đ�nh c�a c�ng h�p_
+##### 6.1.3.3 Tải trọng thiết kế mặt cầu, hệ mặt cầu và bản đỉnh của cống hộp
 
 Những quy định trong điều này không được áp dụng cho mặt cầu được thiết kế theo quy định của Điều 7.2 Phần 9 bộ tiêu chuẩn này qui định phương pháp thiết kế theo kinh nghiệm.
 
@@ -1016,7 +1016,7 @@ Khi dùng phương pháp tính chính xác để phân tích bản mặt cầu, 
 
 Tải trọng bánh xe phải được giả thiết là bằng nhau trong phạm vi một đơn vị trục xe và sự tăng tải trọng bánh xe do các lực ly tâm và lực hãm không cần đưa vào tính toán bản mặt cầu.
 
-## _6.1.3.4 T�i tr�ng trên b�n h�ng_
+##### 6.1.3.4 Tải trọng trên bản hẫng
 
 Khi thiết kế bản mặt cầu hẫng có chiều dài hẫng không quá 1800mm tính từ trục tim của dầm ngoài cùng đến măt của lan can bằng bê tông liên tục theo kết cấu, tải trọng bánh xe dãy ngoài cùng có thể được thay bằng một tải trọng tuyến phân bố đều với cường độ 14,6 N/mm đặt cách bề mặt lan can 300mm.
 
@@ -1024,7 +1024,7 @@ Tải trọng ngang trên bản hẫng do lực va của xe với rào chắn ph
 
 #### 6.1.4 Tải trọng mỏi
 
-## _6.1.4.1  Đ� l�n và d�ng ho�t t�i_
+##### 6.1.4.1  Độ lớn và dạng hoạt tải
 
 Tải trọng tính mỏi là một xe tải thiết kế hoặc là các trục của nó được quy định trong Điều 6.1.2.2 nhưng với một khoảng cách không đổi là 9000 mm giữa các trục 145.000N.
 
@@ -1034,7 +1034,7 @@ Khi thiết kế mặt cầu bản trực hướng và lớp phủ mặt cầu b
 
 **Hình 2- Vệt xe tải thiết kế để tính thiết kế mỏi bản mặt cầu trực hướng**
 
-## _6.1.4.2 T�n s� l�p_
+##### 6.1.4.2 Tần số lặp
 
 Tần số của tải trọng mỏi phải được lấy theo lưu lượng xe tải trung bình ngày của làn xe đơn (ADTTSL). Tần số này phải được áp dụng cho tất cả các cấu kiện của cầu, dù cho chúng nằm dưới làn xe có số xe tải ít hơn.
 
@@ -1065,13 +1065,13 @@ ADTTSL =     số xe tải / ngày trong một làn xe đơn tính trung bình t
 |2|0, 85|
 |≥3|0, 80|
 
-## _6.1.4.3 Phân b� t�i tr�ng khi tính m�i_
+##### 6.1.4.3 Phân bố tải trọng khi tính mỏi
 
-## _6.1.4.3.1 Các phương pháp chính xác_
+###### 6.1.4.3.1 Các phương pháp chính xác
 
 Khi cầu được tính toán theo bất kỳ phương pháp chính xác nào được quy định trong Điều 6.3 Phần 4 bộ tiêu chuẩn này thì một xe tải đơn chiếc phải được bố trí theo chiều ngang và chiều dọc sao cho phạm vi ứng suất trong chi tiết đang xét là lớn nhất, bất kể vị trí dòng xe hay làn xe thiết kế trên mặt cầu.
 
-## _6.1.4.3.2 Các phương pháp gần đúng_
+###### 6.1.4.3.2 Các phương pháp gần đúng
 
 Khi cầu được tính toán theo sự phân bố gần đúng của tải trọng như quy định trong Điều 6.2 Phần 4 bộ tiêu chuẩn này, phải sử dụng hệ số phân bố cho một làn xe.
 
@@ -1371,7 +1371,7 @@ trong đó :
 
 #### 8.1.2 Tải trọng gió tác động lên công trình : WS
 
-## _8.1.2.1 T�i tr�ng gió ngang_
+##### 8.1.2.1 Tải trọng gió ngang
 
 Tải trọng gió ngang PD phải được lấy theo phương tác dụng nằm ngang và đặt tại trọng tâm của các phần diện tích thích hợp, và được tính như sau:
 
@@ -1448,7 +1448,7 @@ c) Tính tải trọng gió tổng cộng bằng cách dùng hệ số cản th�
 
 **TCVN 11823-3: 2017**
 
-## _8.1.2.2 T�i tr�ng gió d�c_
+##### 8.1.2.2 Tải trọng gió dọc
 
 Đối với mố, trụ, kết cấu phần trên là giàn hay các dạng kết cấu khác có một bề mặt  cản gió lớn song song với tim dọc của kết cấu thì phải xét tải trọng gió dọc. Phải tính tải trọng gió dọc theo cách tương tự với tải trọng gió ngang theo Điều 8.1.2.1.
 
@@ -1794,7 +1794,7 @@ Khi có một nhóm tải trọng không phải loại Đặc biệt I quy đị
 
 #### 9.9.4 Vùng động đất 3
 
-## _9.9.4.1 T�ng quát_
+##### 9.9.4.1 Tổng quát
 
 Các kết cấu trong vùng động đất 3 phải được tính toán phù hợp với yêu cầu tối thiểu ghi trong các Điều 7.4.1 và 7.4.3 Phần 4 bộ tiêu chuẩn này.
 
@@ -1806,13 +1806,13 @@ Lực thiết kế của mỗi thành phần phải lấy giá trị nhỏ hơn 
 
 cho tất cả các cấu kiện của một cột, xà mũ và móng cũng như liên kết của chúng.
 
-## _9.9.4.2 L�c thi�t k� đi�u ch�nh_
+##### 9.9.4.2 Lực thiết kế điều chỉnh
 
 Lực thiết kế điều chỉnh phải được xác định như qui định trong Điều 9.9.3, trừ trường hợp tính móng phải lấy hệ số R bằng 1,0.
 
-## _9.9.4.3 L�c kh�p d�o_
+##### 9.9.4.3 Lực khớp dẻo
 
-## _9..9.4.3.1 Tổng quát_
+## 9..9.4.3.1 Tổng quát
 
 Khi áp dụng sơ đồ tính theo giả thiết hình thành khớp dẻo làm cơ sở để thiết kế động đất, các ứng lực tổng hợp do khớp dẻo ở đỉnh và đáy cột phải được tính toán sau khi thiết kế sơ bộ của cột đó hoàn thành theo các lực thiết kế được điều chỉnh qui định trong Điều 9.9.4.2 như là các tải trọng động đất. Các lưc thu được từ khớp dẻo sau đó phải được dùng để xác định lực thiết kế cho hầu hết các bộ phận như qui định tại Điều này. Phương pháp để tính toán các lực cho cột trụ đơn và trụ khung với nhiều hơn hai cột phải lấy theo các quy định trong các Điều tiếp sau.
 
@@ -1822,7 +1822,7 @@ Cấu kiện và bộ phận liên kết với cột trong kết cấu phần tr
 
 Các lực cắt phát sinh, được tính trên cơ sở khớp dẻo, có thể coi như lực động đất cực hạn mà cầu có thể khai thác được.
 
-## _9.9.4.3.2 Các cột và trụ đơn_
+###### 9.9.4.3.2 Các cột và trụ đơn
 
 Các hiệu ứng lực phải được xác định theo hai trục chính của cột và trục yếu của trụ hoặc trụ khung như sau:
 
@@ -1884,7 +1884,7 @@ Lực thiết kế cho cột và trụ cọc nạng chống phải được lấ
 
 - Lực cắt – giá trị nhỏ hơn giữa giá trị thiết kế đàn hồi trong tổ hợp tải trọng đặc biệt I tổ hợp với tải trọng động đất theo Điều 9.8 và sử dụng hệ số R bằng 1 cho cột, hoặc giá trị tương ứng cho khớp dẻo của cột
 
-## _9.9.4.3.5 Lực thiết kế trụ_
+###### 9.9.4.3.5 Lực thiết kế trụ
 
 Lực thiết kế phải lấy theo tổ hợp tải trọng đặc biệt I, trừ khi trụ được thiết kế như một cột theo phương yếu. Nếu trụ được thiết kế như một cột, lực thiết kế theo phương yếu phải được xác định theo Điều 9.9.4.3.4 và phải áp dụng tất cả các yêu cầu thiết kế của trụ theo qui định của Phần 5 của bộ tiêu chuẩn nầy. Khi các lực phát sinh do chốt dẻo được dùng trong phương yếu, phải áp dụng tổ hợp các lực theo Điều 9.8, để xác định mô men đàn hồi sau đó chiết giảm bằng hệ số R thích hợp.
 
@@ -2330,7 +2330,7 @@ Với tường neo vòng vây hố đào, thi công theo phương pháp từ tr�
 
 Khi xác định các mức áp lực đất thiết kế cho tường neo, phải xét đến chuyển vị tường có thể ảnh hưởng đến công trình lân cận hoặc các tiện ích ngầm.
 
-## _10.5.7.1 Đ�t r�i_
+##### 10.5.7.1 Đ�t rời
 
 Áp lực đất lên tường chắn neo tạm hoặc vĩnh cửu trong đất rời có thể xác định theo Hình 16, trong đó giá trị lớn nhất, Pa, trên biểu đồ áp lực có thể tính như sau:
 
@@ -2386,7 +2386,7 @@ Thi
 
 **Hình 16 - Phân bố áp lực đất bề ngoài cho tường neo thi công theo phương pháp từ trên xuống (top-down)**
 
-## _10.5.7.2 Đ�t dính_
+##### 10.5.7.2 Đ�t dính
 
 Phân bố áp lực đất biểu kiến cho đất dính liên quan đến số ổn định, Ns, xác định như sau:
 
@@ -2480,7 +2480,7 @@ Giá trị của d được lấy như bề dày của lớp đất dính mềm 
 
 #### 10.5.8. Áp lực ngang đất trong tường chắn đất có cốt (MSE)
 
-## _10.5.8.1 T�ng quát_
+##### 10.5.8.1 Tổng quát
 
 Tổng hợp lực cho mỗi đơn vị chiều dài sau tường MSE, thể hiện trên Hình 18, 19 và 20 tác dụng ở khoảng một phần ba chiều cao h tính từ chân tường, phải được lấy như sau:
 
@@ -2518,7 +2518,7 @@ trong đó:
 
 **Hình 20 - Phân bố áp lực đất cho tường MSE với nền đắp gãy khúc**
 
-## _10.5.8.2 �n đ�nh n�i t�i_
+##### 10.5.8.2 Ổn định nội tại
 
 Hệ số tải trọng γp, áp dụng cho tải trọng lớn nhất  Tmax do cốt trong đất chịu, để tính cường dộ cốt tăng cường, cường độ liên kết, và lực nhổ (xem Điều 10.6.2 Phần 11 bộ tiêu chuẩn này) phải lấy theo EV, cho áp lực đất thẳng đứng.
 
@@ -3080,15 +3080,15 @@ Phải đánh giá và xác định số lượng tàu thuyền có ảnh hưở
 
 #### 13.5.2 Xác suất của tàu đi sai luồng
 
-## _13.5.2.1 T�ng quát_
+##### 13.5.2.1 Tổng quát
 
 Có thể xác định xác suất của tàu đi sai luồng, PA, bằng thống kê hoặc phương pháp gần đúng.
 
-## _13.5.2.2 Ph�ơng pháp th�ng kê_
+##### 13.5.2.2 Phương pháp thống kê
 
 Có thể tính toán xác suất của tàu đi chệch luồng trên cơ sở phân tích thống kê các dữ liệu trong lịch sử về va tàu, đâm, và quệt trên đường thủy và trên số tàu đi qua trong suốt khoảng thời gian báo cáo tai nạn.
 
-## _13.5.2.3 Ph�ơng pháp g�n đúng_
+##### 13.5.2.3 Phương pháp gần đúng
 
 Xác suất của tàu sai luồng có thể lấy như sau:
 

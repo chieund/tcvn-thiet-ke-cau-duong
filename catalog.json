@@ -8,7 +8,8 @@
       "status": "Còn hiệu lực",
       "files": 12,
       "manifest": "tcvn-11823-2017/standards.json",
-      "release_tag": "tcvn-11823-2017"
+      "folder": "tcvn-11823-2017/"
     }
-  ]
+  ],
+  "site": "https://chieund.github.io/tieu-chuan-cau-duong-viet-nam"
 }
