@@ -18,6 +18,15 @@
       "files": 1,
       "manifest": "tcvn-4054-2005/standards.json",
       "folder": "tcvn-4054-2005/"
+    },
+    {
+      "id": "tcvn-13592-2022",
+      "code": "TCVN 13592:2022",
+      "title": "Đường đô thị – Yêu cầu thiết kế",
+      "status": "Còn hiệu lực",
+      "files": 1,
+      "manifest": "tcvn-13592-2022/standards.json",
+      "folder": "tcvn-13592-2022/"
     }
   ],
   "site": "https://chieund.github.io/tcvn-thiet-ke-cau-duong"

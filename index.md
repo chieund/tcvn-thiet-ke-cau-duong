@@ -19,6 +19,7 @@ Mỗi tiêu chuẩn có:
 | Mã | Tên | Số Phần |
 |---|---|---|
 | [TCVN 4054:2005](tcvn-4054-2005/) | Đường ô tô – Yêu cầu thiết kế | 1 |
+| [TCVN 13592:2022](tcvn-13592-2022/) | Đường đô thị – Yêu cầu thiết kế | 1 |
 | [TCVN 11823:2017](tcvn-11823-2017/) | Thiết kế cầu đường bộ | 12 |
 
 ## TCVN 11823:2017 Thiết kế cầu đường bộ
@@ -45,9 +46,11 @@ Tiêu chuẩn yêu cầu thiết kế đường ô tô. Thay thế TCVN 4054:199
 
 - [Đọc tiêu chuẩn và mục lục từng Điều](tcvn-4054-2005/duong-o-to.html)
 
+## TCVN 13592:2022 Đường đô thị – Yêu cầu thiết kế
 
-Tiêu chuẩn yêu cầu thiết kế đường đô thị. Xuất bản lần 6, năm 2022.
+Tiêu chuẩn yêu cầu thiết kế đường đô thị. Xuất bản lần 1, năm 2022.
 
+- [Đọc tiêu chuẩn và mục lục từng Điều](tcvn-13592-2022/duong-do-thi-yeu-cau-thiet-ke.html)
 
 ## Dùng cùng skill AI
 
