@@ -1,0 +1,94 @@
+{
+  "id": "tcvn-11823-2017",
+  "standard": "TCVN 11823:2017",
+  "title": "Thiết kế cầu đường bộ",
+  "release_tag": "tcvn-11823-2017",
+  "release_base_url": "https://github.com/chieund/tieu-chuan-cau-duong-viet-nam/releases/download/tcvn-11823-2017/",
+  "downloaded": "2026-12-01",
+  "parts": [
+    {
+      "part": 1,
+      "title": "Yêu cầu chung",
+      "file": "tcvn-11823-2017-phan-01-yeu-cau-chung.pdf",
+      "pages": 10,
+      "sha256": "eac1afeef9d965015485be05afe837e9c32b89fce57c92025ce9c67c0b9e1d9f"
+    },
+    {
+      "part": 2,
+      "title": "Tổng thể và đặc điểm vị trí cầu",
+      "file": "tcvn-11823-2017-phan-02-tong-the-va-dac-diem-vi-tri-cau.pdf",
+      "pages": 26,
+      "sha256": "bfb3d1f351cca8b42fbd4937733676e51b6e229ea251be910b0d80ae0bebc56c"
+    },
+    {
+      "part": 3,
+      "title": "Tải trọng và hệ số tải trọng",
+      "file": "tcvn-11823-2017-phan-03-tai-trong-va-he-so-tai-trong.pdf",
+      "pages": 97,
+      "sha256": "1f75d382a6918d3b2aabef22ac23f0cd775e98a49824e055665de7783135f11b"
+    },
+    {
+      "part": 4,
+      "title": "Phân tích và đánh giá kết cấu",
+      "file": "tcvn-11823-2017-phan-04-phan-tich-va-danh-gia-ket-cau.pdf",
+      "pages": 79,
+      "sha256": "c673c747d97ef8eb524e84a54adfdd2469a41358f4ada84e936945d8879668e7"
+    },
+    {
+      "part": 5,
+      "title": "Kết cấu bê tông",
+      "file": "tcvn-11823-2017-phan-05-ket-cau-be-tong.pdf",
+      "pages": 192,
+      "sha256": "89e818252ae259a1c58e7b489765a23a97fe1c013425fa9e3ed94661565c37bc"
+    },
+    {
+      "part": 6,
+      "title": "Kết cấu thép",
+      "file": "tcvn-11823-2017-phan-06-ket-cau-thep.pdf",
+      "pages": 243,
+      "sha256": "9a8f0b9ba064a28b99be8e5b3c3a846eee9ea4b85d7fc5bd2fed64222d0a3965"
+    },
+    {
+      "part": 9,
+      "title": "Mặt cầu và hệ mặt cầu",
+      "file": "tcvn-11823-2017-phan-09-mat-cau-va-he-mat-cau.pdf",
+      "pages": 29,
+      "sha256": "a2efd1f4e7cff04e9bae59da3f881ace5dff5b90d2b0503c307b130a6043c88f"
+    },
+    {
+      "part": 10,
+      "title": "Nền móng",
+      "file": "tcvn-11823-2017-phan-10-nen-mong.pdf",
+      "pages": 150,
+      "sha256": "efe8bad4bf7f84073eaf8b6d6dc15b46677219f0e3d4e3718eb5e0dfda7f06fc"
+    },
+    {
+      "part": 11,
+      "title": "Mố, trụ và tường chắn",
+      "file": "tcvn-11823-2017-phan-11-mo-tru-va-tuong-chan.pdf",
+      "pages": 71,
+      "sha256": "0781258e47aa32bb6caef59c6a0624e8f2cadcee221e9612ede74aab54be7e70"
+    },
+    {
+      "part": 12,
+      "title": "Kết cấu vùi và áo hầm",
+      "file": "tcvn-11823-2017-phan-12-ket-cau-vui-va-ao-ham.pdf",
+      "pages": 83,
+      "sha256": "d250c65ac901521fd190553c484aa33da706bc4c84aeebaaa57046786e5ccac7"
+    },
+    {
+      "part": 13,
+      "title": "Lan can",
+      "file": "tcvn-11823-2017-phan-13-lan-can.pdf",
+      "pages": 28,
+      "sha256": "fc92ca8c7b21ebdb8f90202b2de31e3e76fcb9b025794a2eac2fbc83fecf779f"
+    },
+    {
+      "part": 14,
+      "title": "Khe co giãn và gối cầu",
+      "file": "tcvn-11823-2017-phan-14-khe-co-gian-va-goi-cau.pdf",
+      "pages": 64,
+      "sha256": "9687ee1e9438249eb3f83518800a52379dafd953e125d7f31fde63f49f9a647a"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "repo": "https://github.com/chieund/tieu-chuan-cau-duong-viet-nam",
+  "standards": [
+    {
+      "id": "tcvn-11823-2017",
+      "code": "TCVN 11823:2017",
+      "title": "Thiết kế cầu đường bộ",
+      "status": "Còn hiệu lực",
+      "files": 12,
+      "manifest": "tcvn-11823-2017/standards.json",
+      "release_tag": "tcvn-11823-2017"
+    }
+  ]
+}
