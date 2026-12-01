@@ -18,6 +18,7 @@ Mỗi tiêu chuẩn có:
 
 | Mã | Tên | Số Phần |
 |---|---|---|
+| [TCVN 4054:2005](tcvn-4054-2005/) | Đường ô tô – Yêu cầu thiết kế | 1 |
 | [TCVN 11823:2017](tcvn-11823-2017/) | Thiết kế cầu đường bộ | 12 |
 
 ## TCVN 11823:2017 Thiết kế cầu đường bộ
@@ -37,6 +38,16 @@ Công bố theo Quyết định 3859/QĐ-BKHCN, ngày 29-12-2017.
 - [Phần 12 — Kết cấu vùi và áo hầm](tcvn-11823-2017/phan-12-ket-cau-vui-va-ao-ham.html)
 - [Phần 13 — Lan can](tcvn-11823-2017/phan-13-lan-can.html)
 - [Phần 14 — Khe co giãn và gối cầu](tcvn-11823-2017/phan-14-khe-co-gian-va-goi-cau.html)
+
+## TCVN 4054:2005 Đường ô tô – Yêu cầu thiết kế
+
+Tiêu chuẩn yêu cầu thiết kế đường ô tô. Thay thế TCVN 4054:1998.
+
+- [Đọc tiêu chuẩn và mục lục từng Điều](tcvn-4054-2005/duong-o-to.html)
+
+
+Tiêu chuẩn yêu cầu thiết kế đường đô thị. Xuất bản lần 6, năm 2022.
+
 
 ## Dùng cùng skill AI
 

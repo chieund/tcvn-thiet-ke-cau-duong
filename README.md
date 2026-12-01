@@ -27,6 +27,7 @@ sha256sum -c ../SHA256SUMS
 
 | Mã | Tên | Số file | Tình trạng | Thư mục |
 |---|---|---|---|---|
+| TCVN 4054:2005 | Đường ô tô – Yêu cầu thiết kế (1 file) | 1 | Còn hiệu lực | [tcvn-4054-2005](tcvn-4054-2005/) |
 | TCVN 11823:2017 | Thiết kế cầu đường bộ (12 Phần) | 12 | Còn hiệu lực | [tcvn-11823-2017](tcvn-11823-2017/) |
 
 `catalog.json` ghi cùng danh mục dạng máy đọc được. Script và agent dùng file này.

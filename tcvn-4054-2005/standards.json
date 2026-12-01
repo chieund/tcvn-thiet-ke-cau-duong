@@ -1,0 +1,18 @@
+{
+  "id": "tcvn-4054-2005",
+  "standard": "TCVN 4054:2005",
+  "title": "Đường ô tô - Yêu cầu thiết kế",
+  "base_url": "https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-4054-2005/pdf/",
+  "md_base_url": "https://chieund.github.io/tcvn-thiet-ke-cau-duong/tcvn-4054-2005/md/",
+  "downloaded": "2026-12-02",
+  "parts": [
+    {
+      "title": "Đường ô tô - Yêu cầu thiết kế",
+      "file": "duong-o-to.pdf",
+      "pages": 64,
+      "sha256": "eea1fe72b32797231de23606a2a63b4285c459f12d02753bb3bd1987863c88fe"
+    }
+  ],
+  "extractor": "plain",
+  "page_offset": 0
+}

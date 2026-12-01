@@ -35,7 +35,7 @@ def std_dir(std_id: str) -> pathlib.Path:
     return REPO / next(s["folder"] for s in CATALOG["standards"] if s["id"] == std_id)
 
 HEADER = """\
-# {code} Phần {part}: {title} — bản text để tra tìm
+# {heading} — bản text để tra tìm
 
 > SINH TỰ ĐỘNG bởi `tools/pdf_to_md.py`. Không sửa tay. Sửa thì sinh lại.
 > Chỉ dùng để TÌM vị trí (Điều, Bảng, từ khóa). KHÔNG dùng làm nguồn số liệu:
@@ -123,6 +123,22 @@ def printed_page_ok(text: str, printed: int) -> bool:
     return str(printed) in lines[:4] + lines[-3:]
 
 
+CLAUSE_LINE = re.compile(r"^(\d+(?:\.\d+)+)\.?\s+(\S.{1,})$")
+
+
+def plain_page(page) -> str:
+    """Text thuần của trang (không sửa lỗi dấu). Dòng bắt đầu bằng số Điều thì thành tiêu đề."""
+    out = []
+    for line in page.get_text().splitlines():
+        s = line.strip()
+        m = CLAUSE_LINE.match(s)
+        if m and "...." not in s and "…" not in s:
+            level = min(6, 2 + m.group(1).count("."))
+            s = "#" * level + " " + s
+        out.append(s)
+    return "\n".join(out)
+
+
 def convert(std_id: str) -> int:
     man = json.loads((std_dir(std_id) / "standards.json").read_text(encoding="utf-8"))
     offset = man.get("page_offset", 1)
@@ -140,7 +156,9 @@ def convert(std_id: str) -> int:
     for p in man["parts"]:
         pdf = src / p["file"]
         doc = pymupdf.open(pdf)
-        chunks = [HEADER.format(code=man["standard"], part=p["part"], title=p["title"],
+        heading = (f"{man['standard']} Phần {p['part']}: {p['title']}" if p.get("part")
+                   else f"{man['standard']}: {p['title']}")
+        chunks = [HEADER.format(heading=heading, code=man["standard"], title=p["title"],
                                 pdf=p["file"], pages=len(doc), offset=offset,
                                 url=man["base_url"] + p["file"])]
         mismatch = [i + 1 for i, pg in enumerate(doc)
@@ -151,7 +169,10 @@ def convert(std_id: str) -> int:
         for bad, good in (x for pp in page_pairs for x in pp):
             seen.setdefault(bad, set()).add(good)
         fallback = {b: next(iter(g)) for b, g in seen.items() if len(g) == 1}
-        pages = pymupdf4llm.to_markdown(doc, page_chunks=True, show_progress=False)
+        if man.get("extractor") == "plain":
+            pages = [{"text": plain_page(pg)} for pg in doc]
+        else:
+            pages = pymupdf4llm.to_markdown(doc, page_chunks=True, show_progress=False)
         left = 0
         for i, chunk in enumerate(pages):
             printed = i + 1 + offset

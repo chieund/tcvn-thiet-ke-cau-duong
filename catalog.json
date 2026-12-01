@@ -9,6 +9,15 @@
       "files": 12,
       "manifest": "tcvn-11823-2017/standards.json",
       "folder": "tcvn-11823-2017/"
+    },
+    {
+      "id": "tcvn-4054-2005",
+      "code": "TCVN 4054:2005",
+      "title": "Đường ô tô - Yêu cầu thiết kế",
+      "status": "Còn hiệu lực",
+      "files": 1,
+      "manifest": "tcvn-4054-2005/standards.json",
+      "folder": "tcvn-4054-2005/"
     }
   ],
   "site": "https://chieund.github.io/tcvn-thiet-ke-cau-duong"

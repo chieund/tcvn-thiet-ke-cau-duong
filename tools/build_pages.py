@@ -49,10 +49,15 @@ def yaml_str(s: str) -> str:
 
 
 def part_page(man: dict, p: dict, items: list) -> str:
-    code = f"TCVN 11823-{p['part']}:2017" if man["id"] == "tcvn-11823-2017" else man["standard"]
-    title = f"{code} {p['title']} — {man['title']} (PDF)"
+    code = (f"TCVN 11823-{p['part']}:2017" if man["id"] == "tcvn-11823-2017" and p.get("part")
+            else man["standard"])
+    single = not p.get("part")
+    title = (f"{man['standard']} {man['title']} (PDF)" if single
+             else f"{code} {p['title']} — {man['title']} (PDF)")
     top = list(dict.fromkeys(t.capitalize() for n, t, *_ in items if n.count(".") == 1))[:6]
-    desc = (f"{code} {p['title']}, bộ {man['standard']} {man['title']}. "
+    lead = (f"{man['standard']} {man['title']}. " if single
+            else f"{code} {p['title']}, bộ {man['standard']} {man['title']}. ")
+    desc = (lead +
             f"PDF {p['pages']} trang, mục lục các Điều kèm số trang"
             + (f": {', '.join(top)}." if top else "."))
     pdf = man["base_url"] + p["file"]
@@ -65,7 +70,7 @@ def part_page(man: dict, p: dict, items: list) -> str:
         "",
         f"# {code} {p['title']}",
         "",
-        f"Thuộc bộ **{man['standard']} {man['title']}**. Bản PDF {p['pages']} trang. "
+        (f"Tiêu chuẩn **{man['standard']} {man['title']}**. " if single else f"Thuộc bộ **{man['standard']} {man['title']}**. ") + f"Bản PDF {p['pages']} trang. "
         f"Trang in = trang PDF + {man.get('page_offset', 1)}.",
         "",
         f"- [Mở PDF]({pdf})",
@@ -89,10 +94,15 @@ def standard_index(man: dict) -> str:
     rows = []
     for p in man["parts"]:
         page = pathlib.Path(p["file"]).stem + ".html"
-        rows.append(f"| {p['part']} | [{p['title']}]({page}) | {p['pages']} | "
+        part_label = p["part"] if p.get("part") else "—"
+        rows.append(f"| {part_label} | [{p['title']}]({page}) | {p['pages']} | "
                     f"[PDF]({man['base_url'] + p['file']}) |")
-    desc = (f"{man['standard']} {man['title']}: bản PDF đủ {len(man['parts'])} Phần, "
-            "mục lục từng Điều kèm số trang, bản text để tra tìm.")
+    if all(not p.get("part") for p in man["parts"]):
+        desc = (f"{man['standard']} {man['title']}: bản PDF một file, "
+                "mục lục từng Điều kèm số trang, bản text để tra tìm.")
+    else:
+        desc = (f"{man['standard']} {man['title']}: bản PDF đủ {len(man['parts'])} Phần, "
+                "mục lục từng Điều kèm số trang, bản text để tra tìm.")
     return "\n".join([
         "---",
         f"title: {yaml_str(man['standard'] + ' ' + man['title'] + ' (PDF đủ ' + str(len(man['parts'])) + ' Phần)')}",
