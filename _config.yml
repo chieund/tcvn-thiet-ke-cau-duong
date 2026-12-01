@@ -6,7 +6,6 @@ url: https://chieund.github.io
 baseurl: /tcvn-thiet-ke-cau-duong
 lang: vi
 locale: vi_VN
-theme: jekyll-theme-cayman
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
